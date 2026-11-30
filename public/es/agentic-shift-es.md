@@ -27,10 +27,6 @@ Estos cambios no son una lista de verificación. No todas las organizaciones nec
 
 Revisa tus decisiones a medida que aprendes. Así lideras el Agentic Shift y lo haces realidad en tus propios términos, en beneficio de tu negocio.
 
-## ¿Qué sigue?
-
-**¿Quieres contribuir?** [Propón mejoras](https://github.com/krivitsky/agentic-shift). Comparte esta página. Pon estas ideas a trabajar en tu organización.
-
 ---
 
 creado y mantenido por [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/es/

@@ -61,13 +61,6 @@
     "Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko pójdziesz z każdą, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.",
     "Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift i przeprowadzasz go na własnych warunkach, z korzyścią dla swojej firmy."
   ],
-  "qaHead": "Co dalej?",
-  "qa": [
-    {
-      "q": "Chcesz współtworzyć?",
-      "a": "<a href=\"https://github.com/krivitsky/agentic-shift\" target=\"_blank\" rel=\"noopener\">Zaproponuj ulepszenia</a>. Udostępnij tę stronę. Wprowadź te idee w życie w swojej organizacji."
-    }
-  ],
   "foot": {
     "by": "stworzone i rozwijane przez"
   },

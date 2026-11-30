@@ -34,10 +34,6 @@ These shifts are not a checklist. Not every organization needs all six, and not 
 
 Revisit your choices as you learn. That is how you lead the agentic shift and make it happen on your terms, for the benefit of your business.
 
-### What's Next?
-
-**Want to contribute?** Propose improvements (https://github.com/krivitsky/agentic-shift). Share this page. Put these ideas to work in your organization.
-
 ## Manifesto (Deutsch)
 
 **Agentic Shift** — Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?
@@ -66,10 +62,6 @@ Im Folgenden die Shifts, die wir in Organisationen sehen, die echten Nutzen aus 
 Diese Shifts sind keine Checkliste. Nicht jede Organisation braucht alle sechs, und nicht alle in derselben Tiefe. Welche zählen und wie weit und wie schnell du jeden einzelnen treibst, hängt davon ab, wie mutig deine Organisation ihren Wettbewerbsvorteil verstärken will.
 
 Überprüfe deine Entscheidungen, während du lernst. So treibst du den Agentic Shift voran und setzt ihn zu deinen Bedingungen um, zum Nutzen deines Unternehmens.
-
-### Was kommt als Nächstes?
-
-**Mitmachen?** Verbesserungen vorschlagen (https://github.com/krivitsky/agentic-shift). Diese Seite teilen. Diese Ideen in deiner Organisation wirksam machen.
 
 ## Manifesto (Nederlands)
 
@@ -100,10 +92,6 @@ Deze shifts zijn geen checklist. Niet elke organisatie heeft ze alle zes nodig, 
 
 Herzie je keuzes terwijl je leert. Zo geef je richting aan de agentic shift en maak je hem waar op jouw voorwaarden, in het belang van je bedrijf.
 
-### Wat nu?
-
-**Wil je bijdragen?** Stel verbeteringen voor (https://github.com/krivitsky/agentic-shift). Deel deze pagina. Zet deze ideeën aan het werk in je eigen organisatie.
-
 ## Manifesto (Français)
 
 **Agentic Shift** — La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ?
@@ -132,10 +120,6 @@ Voici les virages que nous observons dans les organisations qui tirent un réel 
 Ces virages ne sont pas une liste de contrôle. Toutes les organisations n'ont pas besoin des six, ni de tous à la même profondeur. Lesquels comptent, et jusqu'où et à quel rythme vous poussez chacun, dépend de l'audace avec laquelle votre organisation veut amplifier son avantage concurrentiel.
 
 Revoyez vos choix à mesure que vous apprenez. C'est ainsi que vous menez le virage agentique et le faites advenir à vos conditions, au bénéfice de votre entreprise.
-
-### Et maintenant ?
-
-**Envie de contribuer ?** Proposez des améliorations (https://github.com/krivitsky/agentic-shift). Partagez cette page. Mettez ces idées en œuvre dans votre organisation.
 
 ## Manifesto (Italiano)
 
@@ -166,10 +150,6 @@ Questi cambiamenti non sono una checklist. Non tutte le organizzazioni hanno bis
 
 Rivedi le tue scelte man mano che impari. È così che guidi il cambiamento agentico e lo realizzi alle tue condizioni, a beneficio della tua azienda.
 
-### E adesso?
-
-**Vuoi contribuire?** Proponi miglioramenti (https://github.com/krivitsky/agentic-shift). Condividi questa pagina. Metti al lavoro queste idee nella tua organizzazione.
-
 ## Manifesto (Español)
 
 **Agentic Shift** — La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido?
@@ -198,10 +178,6 @@ A continuación, los cambios que vemos en las organizaciones que obtienen un ben
 Estos cambios no son una lista de verificación. No todas las organizaciones necesitan los seis, ni todos con la misma profundidad. Cuáles importan, y hasta dónde y a qué ritmo llevas cada uno, depende de con cuánta audacia quiere tu organización amplificar su ventaja competitiva.
 
 Revisa tus decisiones a medida que aprendes. Así lideras el Agentic Shift y lo haces realidad en tus propios términos, en beneficio de tu negocio.
-
-### ¿Qué sigue?
-
-**¿Quieres contribuir?** Propón mejoras (https://github.com/krivitsky/agentic-shift). Comparte esta página. Pon estas ideas a trabajar en tu organización.
 
 ## Manifesto (Português)
 
@@ -232,10 +208,6 @@ Estas mudanças não são uma lista de verificação. Nem todas as organizaçõe
 
 Reveja as suas escolhas à medida que aprende. É assim que lidera o Agentic Shift e o concretiza nos seus próprios termos, em benefício do seu negócio.
 
-### O que se segue?
-
-**Quer contribuir?** Proponha melhorias (https://github.com/krivitsky/agentic-shift). Partilhe esta página. Ponha estas ideias a trabalhar na sua organização.
-
 ## Manifesto (Polski)
 
 **Agentic Shift** — Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać?
@@ -264,10 +236,6 @@ Poniżej opisujemy zmiany, które widzimy w organizacjach czerpiących z AI real
 Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko pójdziesz z każdą, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.
 
 Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift i przeprowadzasz go na własnych warunkach, z korzyścią dla swojej firmy.
-
-### Co dalej?
-
-**Chcesz współtworzyć?** Zaproponuj ulepszenia (https://github.com/krivitsky/agentic-shift). Udostępnij tę stronę. Wprowadź te idee w życie w swojej organizacji.
 
 ## Manifesto (Čeština)
 
@@ -298,10 +266,6 @@ Tyto posuny nejsou kontrolní seznam. Ne každá organizace potřebuje všech š
 
 Své volby průběžně revidujte podle toho, co se naučíte. Tak řídíte Agentic Shift a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy.
 
-### Co dál?
-
-**Chcete přispět?** Navrhněte vylepšení (https://github.com/krivitsky/agentic-shift). Sdílejte tuto stránku. Uveďte tyto myšlenky do praxe ve své organizaci.
-
 ## Manifesto (Dansk)
 
 **Agentic Shift** — Teknologien er her. Men er vores organisationer formet til at få gavn af den?
@@ -330,10 +294,6 @@ Nedenfor er de skifter, vi ser i organisationer, der får reel gavn af AI. Hvert
 Disse skift er ikke en tjekliste. Ikke alle organisationer har brug for alle seks, og ikke alle i samme dybde. Hvilke der betyder noget, og hvor langt og hvor hurtigt du går med hvert enkelt, afhænger af, hvor modigt din organisation vil forstærke sin konkurrencefordel.
 
 Revurder dine valg, efterhånden som du lærer. Sådan leder du agentic shift og får det til at ske på dine præmisser, til gavn for din forretning.
-
-### Hvad nu?
-
-**Vil du bidrage?** Foreslå forbedringer (https://github.com/krivitsky/agentic-shift). Del denne side. Sæt disse idéer i spil i din organisation.
 
 ## Manifesto (Norsk)
 
@@ -364,10 +324,6 @@ Disse skiftene er ingen sjekkliste. Ikke alle organisasjoner trenger alle seks, 
 
 Vurder valgene dine på nytt etter hvert som du lærer. Slik leder du agentic shift og får det til å skje på dine premisser, til beste for virksomheten din.
 
-### Hva nå?
-
-**Vil du bidra?** Foreslå forbedringer (https://github.com/krivitsky/agentic-shift). Del denne siden. Sett disse ideene ut i livet i organisasjonen din.
-
 ## Manifesto (Svenska)
 
 **Agentic Shift** — Tekniken är här. Men är våra organisationer formade för att dra nytta av den?
@@ -396,10 +352,6 @@ Nedan följer de skiften vi ser i organisationer som får verklig nytta av AI. V
 Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, och inte alla på samma djup. Vilka som spelar roll, och hur långt och hur snabbt du tar vart och ett, beror på hur djärvt din organisation vill förstärka sin konkurrensfördel.
 
 Se över dina val allteftersom du lär dig. Så leder du agentic shift och får det att hända på dina villkor, till nytta för din verksamhet.
-
-### Vad härnäst?
-
-**Vill du bidra?** Föreslå förbättringar (https://github.com/krivitsky/agentic-shift). Dela den här sidan. Omsätt de här idéerna i praktiken i din organisation.
 
 ## Manifesto (Українська)
 
@@ -430,10 +382,6 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 Переглядайте свій вибір у міру того, як навчаєтеся. Так ви очолюєте Agentic Shift і здійснюєте його на власних умовах — на користь вашого бізнесу.
 
-### Що далі?
-
-**Хочете долучитися?** Запропонуйте покращення (https://github.com/krivitsky/agentic-shift). Поділіться цією сторінкою. Застосуйте ці ідеї у своїй організації.
-
 ## Manifesto (Русский)
 
 **Agentic Shift** — Технология уже здесь. Но устроены ли наши организации так, чтобы извлечь из неё пользу?
@@ -462,10 +410,6 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 Эти сдвиги — не чек-лист. Не каждой организации нужны все шесть, и не все в одинаковой степени. Какие из них важны и насколько далеко и быстро вы зайдёте в каждом, зависит от того, насколько смело ваша организация хочет усилить своё конкурентное преимущество.
 
 Пересматривайте свой выбор по мере того, как учитесь. Так вы возглавляете Agentic Shift и осуществляете его на собственных условиях — на благо вашего бизнеса.
-
-### Что дальше?
-
-**Хотите внести вклад?** Предложите улучшения (https://github.com/krivitsky/agentic-shift). Поделитесь этой страницей. Примените эти идеи в своей организации.
 
 ## Manifesto (中文)
 
@@ -496,10 +440,6 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 随着学习不断深入，重新审视你的选择。这样，你才能主导 Agentic Shift，按你自己的条件推动它发生，并让它为你的业务创造价值。
 
-### 下一步是什么？
-
-**想要参与贡献？** 提出改进建议 (https://github.com/krivitsky/agentic-shift)。分享此页。把这些理念在你的组织中付诸实践。
-
 ## Manifesto (日本語)
 
 **Agentic Shift** — テクノロジーはすでに到来しました。しかし、私たちの組織は、その恩恵を受けられる形になっているでしょうか。
@@ -528,10 +468,6 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 これらのシフトはチェックリストではありません。すべての組織に六つすべてが必要なわけではなく、すべてを同じ深さで進める必要もありません。どれが重要で、それぞれをどこまで、どれほどの速さで進めるかは、組織が自らの競争優位をどれだけ大胆に増幅したいかによって決まります。
 
 学びに応じて、選択を見直してください。そうしてこそ、Agentic Shift を主導し、自分たちの条件で実現して、ビジネスの成果につなげることができます。
-
-### 次は？
-
-**参加しませんか？** 改善を提案してください (https://github.com/krivitsky/agentic-shift)。このページを共有してください。これらの考えを、あなたの組織で実践してください。
 
 <!-- MANIFESTO:END -->
 

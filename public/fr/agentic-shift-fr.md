@@ -27,10 +27,6 @@ Ces virages ne sont pas une liste de contrôle. Toutes les organisations n'ont p
 
 Revoyez vos choix à mesure que vous apprenez. C'est ainsi que vous menez le virage agentique et le faites advenir à vos conditions, au bénéfice de votre entreprise.
 
-## Et maintenant ?
-
-**Envie de contribuer ?** [Proposez des améliorations](https://github.com/krivitsky/agentic-shift). Partagez cette page. Mettez ces idées en œuvre dans votre organisation.
-
 ---
 
 créé et maintenu par [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/fr/

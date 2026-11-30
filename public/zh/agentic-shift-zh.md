@@ -27,10 +27,6 @@ _技术已经到来。但我们的组织，是否已塑造成能从中获益的�
 
 随着学习不断深入，重新审视你的选择。这样，你才能主导 Agentic Shift，按你自己的条件推动它发生，并让它为你的业务创造价值。
 
-## 下一步是什么？
-
-**想要参与贡献？** [提出改进建议](https://github.com/krivitsky/agentic-shift)。分享此页。把这些理念在你的组织中付诸实践。
-
 ---
 
 创建与维护： [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/zh/

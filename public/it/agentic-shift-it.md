@@ -27,10 +27,6 @@ Questi cambiamenti non sono una checklist. Non tutte le organizzazioni hanno bis
 
 Rivedi le tue scelte man mano che impari. È così che guidi il cambiamento agentico e lo realizzi alle tue condizioni, a beneficio della tua azienda.
 
-## E adesso?
-
-**Vuoi contribuire?** [Proponi miglioramenti](https://github.com/krivitsky/agentic-shift). Condividi questa pagina. Metti al lavoro queste idee nella tua organizzazione.
-
 ---
 
 creato e mantenuto da [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/it/

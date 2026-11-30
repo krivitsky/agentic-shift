@@ -27,10 +27,6 @@ Disse skift er ikke en tjekliste. Ikke alle organisationer har brug for alle sek
 
 Revurder dine valg, efterhånden som du lærer. Sådan leder du agentic shift og får det til at ske på dine præmisser, til gavn for din forretning.
 
-## Hvad nu?
-
-**Vil du bidrage?** [Foreslå forbedringer](https://github.com/krivitsky/agentic-shift). Del denne side. Sæt disse idéer i spil i din organisation.
-
 ---
 
 skabt og vedligeholdt af [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/da/

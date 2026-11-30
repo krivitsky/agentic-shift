@@ -27,10 +27,6 @@ Diese Shifts sind keine Checkliste. Nicht jede Organisation braucht alle sechs, 
 
 Überprüfe deine Entscheidungen, während du lernst. So treibst du den Agentic Shift voran und setzt ihn zu deinen Bedingungen um, zum Nutzen deines Unternehmens.
 
-## Was kommt als Nächstes?
-
-**Mitmachen?** [Verbesserungen vorschlagen](https://github.com/krivitsky/agentic-shift). Diese Seite teilen. Diese Ideen in deiner Organisation wirksam machen.
-
 ---
 
 erstellt und gepflegt von [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/de/

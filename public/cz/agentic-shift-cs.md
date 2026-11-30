@@ -27,10 +27,6 @@ Tyto posuny nejsou kontrolní seznam. Ne každá organizace potřebuje všech š
 
 Své volby průběžně revidujte podle toho, co se naučíte. Tak řídíte Agentic Shift a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy.
 
-## Co dál?
-
-**Chcete přispět?** [Navrhněte vylepšení](https://github.com/krivitsky/agentic-shift). Sdílejte tuto stránku. Uveďte tyto myšlenky do praxe ve své organizaci.
-
 ---
 
 vytvořil a spravuje [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/cz/

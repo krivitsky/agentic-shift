@@ -35,10 +35,6 @@ These shifts are not a checklist. Not every organization needs all six, and not 
 
 Revisit your choices as you learn. That is how you lead the agentic shift and make it happen on your terms, for the benefit of your business.
 
-## What's Next?
-
-**Want to contribute?** [Propose improvements](https://github.com/krivitsky/agentic-shift). Share this page. Put these ideas to work in your organization.
-
 <!-- MANIFESTO:END -->
 
 Live at **[agenticshift.org](https://agenticshift.org)**.

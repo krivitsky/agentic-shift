@@ -27,10 +27,6 @@ Deze shifts zijn geen checklist. Niet elke organisatie heeft ze alle zes nodig, 
 
 Herzie je keuzes terwijl je leert. Zo geef je richting aan de agentic shift en maak je hem waar op jouw voorwaarden, in het belang van je bedrijf.
 
-## Wat nu?
-
-**Wil je bijdragen?** [Stel verbeteringen voor](https://github.com/krivitsky/agentic-shift). Deel deze pagina. Zet deze ideeën aan het werk in je eigen organisatie.
-
 ---
 
 gemaakt en onderhouden door [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/nl/

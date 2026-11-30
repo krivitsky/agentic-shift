@@ -27,10 +27,6 @@ _テクノロジーはすでに到来しました。しかし、私たちの組�
 
 学びに応じて、選択を見直してください。そうしてこそ、Agentic Shift を主導し、自分たちの条件で実現して、ビジネスの成果につなげることができます。
 
-## 次は？
-
-**参加しませんか？** [改善を提案してください](https://github.com/krivitsky/agentic-shift)。このページを共有してください。これらの考えを、あなたの組織で実践してください。
-
 ---
 
 作成・維持： [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/ja/

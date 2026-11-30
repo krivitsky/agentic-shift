@@ -27,10 +27,6 @@ Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich s
 
 Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift i przeprowadzasz go na własnych warunkach, z korzyścią dla swojej firmy.
 
-## Co dalej?
-
-**Chcesz współtworzyć?** [Zaproponuj ulepszenia](https://github.com/krivitsky/agentic-shift). Udostępnij tę stronę. Wprowadź te idee w życie w swojej organizacji.
-
 ---
 
 stworzone i rozwijane przez [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/pl/

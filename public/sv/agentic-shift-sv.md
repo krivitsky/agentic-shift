@@ -27,10 +27,6 @@ Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, 
 
 Se över dina val allteftersom du lär dig. Så leder du agentic shift och får det att hända på dina villkor, till nytta för din verksamhet.
 
-## Vad härnäst?
-
-**Vill du bidra?** [Föreslå förbättringar](https://github.com/krivitsky/agentic-shift). Dela den här sidan. Omsätt de här idéerna i praktiken i din organisation.
-
 ---
 
 skapad och underhållen av [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/sv/

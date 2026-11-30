@@ -221,8 +221,6 @@ function render(c) {
     ROWS: rows(c),
     USE_HEAD: c.useHead,
     USE: p(c.use),
-    QA_HEAD: c.qaHead,
-    QA: c.qa.map((x) => `          <p class="q">${esc(x.q)}</p>\n          <p>${x.a}</p>`).join('\n'),
     FOOT_BY: esc(c.foot.by),
     UI_DOWNLOAD: esc(c.ui.download),
     UI_THEME_LIGHT: esc(c.ui.themeToLight),
@@ -255,8 +253,6 @@ function pageMd(c, fmt, level) {
   c.shifts.forEach((s, i) => L.push(`- **${s.from} → ${s.to}**${glossOf(c, i)} — ${fmt(s.note)}`));
   L.push('', `${h} ${fmt(c.useHead)}`, '');
   c.use.forEach((x) => L.push(fmt(x), ''));
-  L.push(`${h} ${fmt(c.qaHead)}`, '');
-  c.qa.forEach((x) => L.push(`**${fmt(x.q)}** ${fmt(x.a)}`, ''));
   while (L[L.length - 1] === '') L.pop();
   return L.join('\n');
 }
@@ -379,7 +375,7 @@ function writeMarked(rel, block) {
 // exits non-zero; the files are still written, so you can keep iterating while
 // the translations catch up.
 function parityDrift() {
-  const COUNTED = ['shiftIntro', 'shifts', 'use', 'qa'];
+  const COUNTED = ['shiftIntro', 'shifts', 'use'];
   const NESTED = ['meta', 'hero', 'foot', 'ui'];
   const filled = (v) => typeof v === 'string' && v.trim() !== '';
   const drift = [];
@@ -400,7 +396,7 @@ function parityDrift() {
     });
     // Length alone is not parity: a shift missing its `note`, or a Q&A missing
     // its answer, renders the string "undefined" and would otherwise pass.
-    [['shifts', ['from', 'to', 'note']], ['qa', ['q', 'a']]]
+    [['shifts', ['from', 'to', 'note']]]
       .forEach(([k, fields]) => (c[k] || []).forEach((item, i) => {
         fields.filter((f) => !filled(item[f])).forEach((f) => gaps.push(`${k}[${i}].${f}`));
       }));
