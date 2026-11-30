@@ -224,6 +224,33 @@
     .prose p + p { margin-top: 20px; }
     .prose .q { font-weight: 800; }
 
+    .sec.ev-sec { display: block; }
+    .ev-sec > h2 { margin: 0 0 28px; }
+    .ev-cols { display: grid; gap: 24px; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    @media (max-width: 820px) { .ev-cols { grid-template-columns: minmax(0, 1fr); } }
+    .ev-box {
+      display: flex; flex-direction: column; height: 100%; padding: 26px 26px 24px;
+      background: var(--panel); border: 1px solid var(--line); color: var(--text); text-decoration: none;
+    }
+    .ev-box:hover { border-color: var(--accent); }
+    .ev-box:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .ev-k { color: var(--accent); font-weight: 800; font-size: 12px; letter-spacing: .14em; text-transform: uppercase; }
+    .ev-t { margin: 14px 0 0; color: var(--text); font-weight: 800; font-size: clamp(34px, 3.6vw, 44px); line-height: .95; letter-spacing: -.04em; }
+    .ev-txt { flex: 1; margin: 14px 0 18px; font-size: 16px; line-height: 1.45; }
+    .ev-lnk { color: var(--accent); font-weight: 800; font-size: 16px; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* Header Events button: English on every locale (AK 2026-11-30 21:39). */
+    .cta-top {
+      margin-left: auto; margin-right: -8px; height: 48px; padding: 0 18px;
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      background: var(--fill); color: #05090D; border: 2px solid var(--fill);
+      font-size: 16px; font-weight: 800; text-decoration: none; white-space: nowrap;
+    }
+    .cta-top:hover { background: transparent; color: var(--text); }
+    @media (max-width: 640px) {
+      .topbar { flex-wrap: wrap; }
+      .cta-top { order: 3; flex: 1 1 100%; margin: 4px 0 0; }
+    }
     /* ── Own your shift ─────────────────────────────────── */
     .band { background: var(--fill); color: #05090D; }
     .band h2 {
@@ -317,6 +344,7 @@
   <header class="wrap top">
     <div class="topbar">
       <div class="mark" aria-hidden="true"><i></i></div>
+      <a class="cta-top" href="#events" lang="en">Events</a>
       <div class="tools">
         <details class="langs">
           <summary aria-label="Språk">NO</summary>
@@ -469,6 +497,31 @@
         <div class="prose">
           <p>Disse skiftene er ingen sjekkliste. Ikke alle organisasjoner trenger alle seks, og ikke alle i samme dybde. Hvilke som betyr noe, og hvor langt og hvor raskt du tar hvert av dem, avhenger av hvor modig organisasjonen din vil forsterke konkurransefortrinnet sitt.</p>
           <p>Vurder valgene dine på nytt etter hvert som du lærer. Slik leder du agentic shift og får det til å skje på dine premisser, til beste for virksomheten din.</p>
+        </div>
+      </section>
+
+      <section class="sec ev-sec" id="events" lang="en" aria-labelledby="events-head">
+        <h2 id="events-head">Events</h2>
+        <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Event","name":"Org Design Summit 2027","startDate":"2027-10-08","endDate":"2027-10-09","eventStatus":"https://schema.org/EventScheduled","eventAttendanceMode":"https://schema.org/OfflineEventAttendanceMode","description":"Org Design Summit: meet others who lead the shift.","location":{"@type":"Place","name":"Leonardo Royal Hotel Amsterdam","address":{"@type":"PostalAddress","streetAddress":"Paul van Vlissingenstraat 24","addressLocality":"Amsterdam","addressCountry":"NL"}},"url":"https://www.orgdesignconf.com/","organizer":{"@type":"Organization","name":"Org Topologies","url":"https://www.orgtopologies.com/"}},{"@type":"EventSeries","name":"Agentic Shift Open Rooms","description":"Live exchanges on the org models for the agentic age. Hosted by Alexey Krivitsky.","eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode","location":{"@type":"VirtualLocation","url":"https://luma.com/agentic-shift"},"url":"https://luma.com/agentic-shift","organizer":{"@type":"Person","name":"Alexey Krivitsky","url":"https://krivitsky.com"}}]}</script>
+        <div class="ev-cols">
+          <a class="ev-box" id="open-rooms" href="https://luma.com/agentic-shift" title="Agentic Shift Open Rooms on Luma" target="_blank" rel="noopener">
+            <span class="ev-k">Online · live</span>
+            <h3 class="ev-t">Open Rooms</h3>
+            <span class="ev-txt">Live exchanges on the org models for the agentic age. Hosted by Alexey Krivitsky.</span>
+            <span class="ev-lnk">Join on Luma ↗</span>
+          </a>
+          <a class="ev-box" id="workshops" href="https://www.orgtopologies.com/academy" title="Org Topologies Academy: workshops and classes" target="_blank" rel="noopener">
+            <span class="ev-k">Org Topologies Academy</span>
+            <h3 class="ev-t">Workshops</h3>
+            <span class="ev-txt">Online and in person: map, design and elevate your org.</span>
+            <span class="ev-lnk">See classes and dates ↗</span>
+          </a>
+          <a class="ev-box" id="summit" href="https://www.orgdesignconf.com/" title="Org Design Summit 2027, Amsterdam" target="_blank" rel="noopener">
+            <span class="ev-k">8–9 Oct 2027 · Amsterdam</span>
+            <h3 class="ev-t">Summit 2027</h3>
+            <span class="ev-txt">Org Design Summit: meet others who lead the shift.</span>
+            <span class="ev-lnk">orgdesignconf.com ↗</span>
+          </a>
         </div>
       </section>
 
