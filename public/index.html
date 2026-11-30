@@ -221,6 +221,27 @@
     .prose p + p { margin-top: 20px; }
     .prose .q { font-weight: 800; }
 
+    /* ── Events (Luma calendar) ───────────────────────────── */
+    /* AK TG #28934 (2026-11-30): all upcoming events from the Luma calendar
+       cal-MbzaaU1GVYLS8TM. Lazy iframe; the script below picks Luma's light or
+       dark theme to match the page and follows the theme toggle. */
+    .prose .ev-link { margin-top: 12px; font-size: 16px; }
+    .ev-card {
+      margin-top: 28px; display: flex; gap: 16px; align-items: center; max-width: 560px;
+      padding: 12px; border: 2px solid var(--line); text-decoration: none; color: var(--text);
+    }
+    .ev-card:hover { border-color: var(--accent); }
+    .ev-card img { flex: 0 0 168px; width: 168px; height: auto; display: block; }
+    .ev-card-text { min-width: 0; display: flex; flex-direction: column; gap: 2px; font-size: 15px; line-height: 1.4; }
+    .ev-card-label { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+    .ev-card-title { font-size: 17px; font-weight: 800; }
+    .ev-card-meta { color: var(--muted); }
+    .ev-card-go { color: var(--accent); font-weight: 600; }
+    @media (max-width: 480px) { .ev-card { flex-direction: column; align-items: stretch; } .ev-card img { width: 100%; flex: none; } }
+    .cal-embed { margin-top: 0; border: 2px solid var(--line); background: var(--panel); }
+    .cal-embed iframe { display: block; width: 100%; height: 440px; border: 0; }
+    @media (max-width: 640px) { .cal-embed iframe { height: 480px; } }
+
     /* ── Own your shift ─────────────────────────────────── */
     .band { background: var(--fill); color: #05090D; }
     .band h2 {
@@ -350,7 +371,7 @@
   <header class="wrap top">
     <div class="topbar">
       <div class="mark" aria-hidden="true"><i></i></div>
-      <a class="cta-top" href="https://www.orgtopologies.com/academy/c-otp" target="_blank" rel="noopener" title="Leading the Agentic Shift: Org Topologies Practitioner workshop" aria-label="Learn it in a workshop: Leading the Agentic Shift (opens in a new tab)">Learn it in a workshop <span aria-hidden="true">↗</span></a>
+      <a class="cta-top" href="#events">Events</a>
       <div class="tools">
         <details class="langs">
           <summary aria-label="Language">EN</summary>
@@ -540,6 +561,26 @@
           <p>Revisit your choices as you learn. That is how you lead the agentic shift and make it happen on your terms, for the benefit of your business.</p>
         </div>
       </section>
+
+      <section class="sec" id="events">
+        <h2>Events</h2>
+        <div class="prose">
+          <div class="cal-embed"><iframe id="luma-cal" loading="lazy" src="https://luma.com/embed/calendar/cal-MbzaaU1GVYLS8TM/events" title="Agentic Shift events on Luma" allowfullscreen></iframe></div>
+          <p class="ev-link"><a href="https://luma.com/calendar/cal-MbzaaU1GVYLS8TM" target="_blank" rel="noopener">All upcoming events on Luma ↗</a></p>
+          <a class="ev-card" href="https://www.orgtopologies.com/academy" target="_blank" rel="noopener">
+            <img src="/images/events/c-otp-banner-560.webp" width="560" height="315" loading="lazy" decoding="async" alt="Org Topologies Academy: Leading the Agentic Shift, a live online class with Alexey Krivitsky">
+            <span class="ev-card-text">
+              <span class="ev-card-label">Want to go deeper?</span>
+              <span class="ev-card-title">Workshops at the Org Topologies Academy</span>
+              <span class="ev-card-meta">Next: online from 12 Jan · Stockholm 16–17 Feb · Brussels 9–10 Mar · Tokyo 24–26 Mar</span>
+              <span class="ev-card-go">All classes and dates →</span>
+            </span>
+          </a>
+        </div>
+      </section>
+      <script>(function(){var f=document.getElementById('luma-cal'),r=document.documentElement,base='https://luma.com/embed/calendar/cal-MbzaaU1GVYLS8TM/events';
+        function set(){var u=base+'?lt='+(r.getAttribute('data-theme')==='dark'?'dark':'light');if(f.getAttribute('src')!==u)f.setAttribute('src',u);}
+        set();new MutationObserver(set).observe(r,{attributes:true,attributeFilter:['data-theme']});})();</script>
 
       <section class="sec" id="whats-next">
         <h2>What's Next?</h2>
