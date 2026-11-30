@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_A tecnologia chegou. A decisão é sua, enquanto líder: reformular a sua organização para tirar partido dela._
+_A tecnologia chegou. Mas as nossas organizações estão moldadas para tirar partido dela?_
 
 ## Porquê mudar?
 

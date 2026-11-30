@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_La tecnología ya está aquí. Tu decisión como líder: rediseña tu organización para sacarle partido._
+_La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido?_
 
 ## ¿Por qué el cambio?
 

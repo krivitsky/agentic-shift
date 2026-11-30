@@ -4,15 +4,15 @@
   "dir": "/cz/",
   "meta": {
     "title": "Agentic Shift — promyšlené zavádění AI",
-    "description": "Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila.",
+    "description": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
     "keywords": "agentic shift, agentní produktové inženýrství, agentic product engineering, AI agenti, organizační design, produktové inženýrství, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — promyšlené zavádění AI",
-    "ogDescription": "Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila.",
-    "schemaDescription": "Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila.",
+    "ogDescription": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
+    "schemaDescription": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
     "llmsTitle": "Agentic Shift — strojově čitelná (LLM) verze"
   },
   "hero": {
-    "kicker": "Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila.",
+    "kicker": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

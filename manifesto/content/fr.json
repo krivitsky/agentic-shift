@@ -4,15 +4,15 @@
   "dir": "/fr/",
   "meta": {
     "title": "Agentic Shift — adoption réfléchie de l'IA",
-    "description": "La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti.",
+    "description": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.",
     "keywords": "agentic shift, ingénierie produit agentique, agentic product engineering, agents IA, design organisationnel, ingénierie produit, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — adoption réfléchie de l'IA",
-    "ogDescription": "La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti.",
-    "schemaDescription": "La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti.",
+    "ogDescription": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.",
+    "schemaDescription": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.",
     "llmsTitle": "Agentic Shift — version lisible par machine (LLM)"
   },
   "hero": {
-    "kicker": "La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti.",
+    "kicker": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

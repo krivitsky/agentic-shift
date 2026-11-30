@@ -4,15 +4,15 @@
   "dir": "/da/",
   "meta": {
     "title": "Agentic Shift — gennemtænkt AI-adoption",
-    "description": "Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den.",
+    "description": "Teknologien er her. Men er vores organisationer formet til at få gavn af den? De skift, vi ser i organisationer, der får reel gavn af AI.",
     "keywords": "agentic shift, agentic product engineering, agentisk produktudvikling, AI-agenter, organisationsdesign, product engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — gennemtænkt AI-adoption",
-    "ogDescription": "Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den.",
-    "schemaDescription": "Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den.",
+    "ogDescription": "Teknologien er her. Men er vores organisationer formet til at få gavn af den? De skift, vi ser i organisationer, der får reel gavn af AI.",
+    "schemaDescription": "Teknologien er her. Men er vores organisationer formet til at få gavn af den? De skift, vi ser i organisationer, der får reel gavn af AI.",
     "llmsTitle": "Agentic Shift — maskinlæsbar (LLM-)version"
   },
   "hero": {
-    "kicker": "Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den.",
+    "kicker": "Teknologien er her. Men er vores organisationer formet til at få gavn af den?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

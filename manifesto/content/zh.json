@@ -4,15 +4,15 @@
   "dir": "/zh/",
   "meta": {
     "title": "Agentic Shift — 深思熟虑的 AI 采用",
-    "description": "技术已经到来。作为领导者，由你决定：重塑你的组织，从中获益。",
+    "description": "技术已经到来。但我们的组织，是否已塑造成能从中获益的形态？我们在真正从 AI 中获益的组织里看到的转变。",
     "keywords": "agentic shift, 智能体产品工程, agentic product engineering, AI 智能体, 组织设计, 产品工程, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — 深思熟虑的 AI 采用",
-    "ogDescription": "技术已经到来。作为领导者，由你决定：重塑你的组织，从中获益。",
-    "schemaDescription": "技术已经到来。作为领导者，由你决定：重塑你的组织，从中获益。",
+    "ogDescription": "技术已经到来。但我们的组织，是否已塑造成能从中获益的形态？我们在真正从 AI 中获益的组织里看到的转变。",
+    "schemaDescription": "技术已经到来。但我们的组织，是否已塑造成能从中获益的形态？我们在真正从 AI 中获益的组织里看到的转变。",
     "llmsTitle": "Agentic Shift — 机器可读（LLM）版本"
   },
   "hero": {
-    "kicker": "技术已经到来。作为领导者，由你决定：重塑你的组织，从中获益。",
+    "kicker": "技术已经到来。但我们的组织，是否已塑造成能从中获益的形态？",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

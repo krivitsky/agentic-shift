@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_The technology has arrived. Your call as a leader: reshape your organization to benefit from it._
+_The technology has arrived. But are our organizations shaped to benefit from it?_
 
 ## Why shift?
 

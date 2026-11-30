@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti._
+_La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ?_
 
 ## Pourquoi ce virage ?
 

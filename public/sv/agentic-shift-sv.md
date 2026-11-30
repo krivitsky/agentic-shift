@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den._
+_Tekniken är här. Men är våra organisationer formade för att dra nytta av den?_
 
 ## Varför skifta?
 

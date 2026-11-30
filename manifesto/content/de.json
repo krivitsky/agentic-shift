@@ -4,15 +4,15 @@
   "dir": "/de/",
   "meta": {
     "title": "Agentic Shift — durchdachte KI-Einführung",
-    "description": "Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert.",
+    "description": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
     "keywords": "agentic shift, agentic product engineering, agentisches Product Engineering, KI-Agenten, Organisationsdesign, Product Engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — durchdachte KI-Einführung",
-    "ogDescription": "Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert.",
-    "schemaDescription": "Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert.",
+    "ogDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
+    "schemaDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
     "llmsTitle": "Agentic Shift — maschinenlesbare (LLM-)Fassung"
   },
   "hero": {
-    "kicker": "Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert.",
+    "kicker": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

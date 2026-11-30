@@ -8,7 +8,7 @@
 
 > _Generated from [`manifesto/content/en.json`](manifesto/content/en.json) — edit the JSON (and its siblings for other languages), then run `node manifesto/build.js`. Do not edit this section by hand._
 
-_The technology has arrived. Your call as a leader: reshape your organization to benefit from it._
+_The technology has arrived. But are our organizations shaped to benefit from it?_
 
 ## Why shift?
 

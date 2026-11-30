@@ -4,15 +4,15 @@
   "dir": "/sv/",
   "meta": {
     "title": "Agentic Shift — genomtänkt AI-införande",
-    "description": "Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den.",
+    "description": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
     "keywords": "agentic shift, agentic product engineering, agentisk produktutveckling, AI-agenter, organisationsdesign, product engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — genomtänkt AI-införande",
-    "ogDescription": "Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den.",
-    "schemaDescription": "Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den.",
+    "ogDescription": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
+    "schemaDescription": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
     "llmsTitle": "Agentic Shift — maskinläsbar (LLM-)version"
   },
   "hero": {
-    "kicker": "Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den.",
+    "kicker": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

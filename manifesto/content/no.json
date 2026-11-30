@@ -4,15 +4,15 @@
   "dir": "/no/",
   "meta": {
     "title": "Agentic Shift — gjennomtenkt innføring av AI",
-    "description": "Teknologien er kommet. Ditt valg som leder: omform organisasjonen din så den får nytte av den.",
+    "description": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
     "keywords": "agentic shift, agentic product engineering, agentisk produktutvikling, AI-agenter, organisasjonsdesign, product engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — gjennomtenkt innføring av AI",
-    "ogDescription": "Teknologien er kommet. Ditt valg som leder: omform organisasjonen din så den får nytte av den.",
-    "schemaDescription": "Teknologien er kommet. Ditt valg som leder: omform organisasjonen din så den får nytte av den.",
+    "ogDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
+    "schemaDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
     "llmsTitle": "Agentic Shift — maskinlesbar (LLM-)versjon"
   },
   "hero": {
-    "kicker": "Teknologien er kommet. Ditt valg som leder: omform organisasjonen din så den får nytte av den.",
+    "kicker": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

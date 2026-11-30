@@ -4,15 +4,15 @@
   "dir": "/",
   "meta": {
     "title": "Agentic Shift — thoughtful AI adoption",
-    "description": "The technology has arrived. Your call as a leader: reshape your organization to benefit from it.",
+    "description": "The technology has arrived. But are our organizations shaped to benefit from it? The shifts we see in organizations that get real benefit from AI.",
     "keywords": "agentic shift, agentic product engineering, agentic engineering, AI agents, organizational design, product engineering, professional agentic engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — thoughtful AI adoption",
-    "ogDescription": "The technology has arrived. Your call as a leader: reshape your organization to benefit from it.",
-    "schemaDescription": "The technology has arrived. Your call as a leader: reshape your organization to benefit from it.",
+    "ogDescription": "The technology has arrived. But are our organizations shaped to benefit from it? The shifts we see in organizations that get real benefit from AI.",
+    "schemaDescription": "The technology has arrived. But are our organizations shaped to benefit from it? The shifts we see in organizations that get real benefit from AI.",
     "llmsTitle": "Agentic Shift — machine-readable (LLM) version"
   },
   "hero": {
-    "kicker": "The technology has arrived. Your call as a leader: reshape your organization to benefit from it.",
+    "kicker": "The technology has arrived. But are our organizations shaped to benefit from it?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

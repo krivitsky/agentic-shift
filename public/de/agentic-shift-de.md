@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert._
+_Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?_
 
 ## Warum der Shift?
 

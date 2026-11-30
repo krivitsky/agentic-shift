@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii._
+_Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać?_
 
 ## Po co zmiana?
 

@@ -4,15 +4,15 @@
   "dir": "/pl/",
   "meta": {
     "title": "Agentic Shift — przemyślane wdrażanie AI",
-    "description": "Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii.",
+    "description": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
     "keywords": "agentic shift, agentic product engineering, agentowa inżynieria produktu, agenci AI, projektowanie organizacji, inżynieria produktu, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — przemyślane wdrażanie AI",
-    "ogDescription": "Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii.",
-    "schemaDescription": "Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii.",
+    "ogDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
+    "schemaDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
     "llmsTitle": "Agentic Shift — wersja do odczytu maszynowego (LLM)"
   },
   "hero": {
-    "kicker": "Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii.",
+    "kicker": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać?",
     "headlineLead": "Agentic",
     "headlineTail": "Shift"
   },

@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_De technologie is er. Jouw keuze als leider: hervorm je organisatie zodat die ervan profiteert._
+_De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren?_
 
 ## Waarom veranderen?
 

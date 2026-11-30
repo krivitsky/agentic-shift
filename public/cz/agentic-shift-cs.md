@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila._
+_Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily?_
 
 ## Proč se měnit?
 

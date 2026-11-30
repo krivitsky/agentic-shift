@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den._
+_Teknologien er her. Men er vores organisationer formet til at få gavn af den?_
 
 ## Hvorfor skifte?
 

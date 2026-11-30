@@ -1,6 +1,6 @@
 # Agentic Shift
 
-_La tecnologia è arrivata. La scelta spetta a te come leader: ridisegna la tua organizzazione per trarne beneficio._
+_La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio?_
 
 ## Perché cambiare?
 

@@ -7,7 +7,7 @@
 
 ## Manifesto (English)
 
-**Agentic Shift** — The technology has arrived. Your call as a leader: reshape your organization to benefit from it.
+**Agentic Shift** — The technology has arrived. But are our organizations shaped to benefit from it?
 
 ### Why shift?
 
@@ -40,7 +40,7 @@ Revisit your choices as you learn. That is how you lead the agentic shift and ma
 
 ## Manifesto (Deutsch)
 
-**Agentic Shift** — Die Technologie ist da. Deine Entscheidung als Führungskraft: Gestalte deine Organisation so um, dass sie davon profitiert.
+**Agentic Shift** — Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?
 
 ### Warum der Shift?
 
@@ -73,7 +73,7 @@ Diese Shifts sind keine Checkliste. Nicht jede Organisation braucht alle sechs, 
 
 ## Manifesto (Nederlands)
 
-**Agentic Shift** — De technologie is er. Jouw keuze als leider: hervorm je organisatie zodat die ervan profiteert.
+**Agentic Shift** — De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren?
 
 ### Waarom veranderen?
 
@@ -106,7 +106,7 @@ Herzie je keuzes terwijl je leert. Zo geef je richting aan de agentic shift en m
 
 ## Manifesto (Français)
 
-**Agentic Shift** — La technologie est là. C'est à vous de décider, en tant que dirigeant : remodeler votre organisation pour en tirer parti.
+**Agentic Shift** — La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ?
 
 ### Pourquoi ce virage ?
 
@@ -139,7 +139,7 @@ Revoyez vos choix à mesure que vous apprenez. C'est ainsi que vous menez le vir
 
 ## Manifesto (Italiano)
 
-**Agentic Shift** — La tecnologia è arrivata. La scelta spetta a te come leader: ridisegna la tua organizzazione per trarne beneficio.
+**Agentic Shift** — La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio?
 
 ### Perché cambiare?
 
@@ -172,7 +172,7 @@ Rivedi le tue scelte man mano che impari. È così che guidi il cambiamento agen
 
 ## Manifesto (Español)
 
-**Agentic Shift** — La tecnología ya está aquí. Tu decisión como líder: rediseña tu organización para sacarle partido.
+**Agentic Shift** — La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido?
 
 ### ¿Por qué el cambio?
 
@@ -205,7 +205,7 @@ Revisa tus decisiones a medida que aprendes. Así lideras el Agentic Shift y lo 
 
 ## Manifesto (Português)
 
-**Agentic Shift** — A tecnologia chegou. A decisão é sua, enquanto líder: reformular a sua organização para tirar partido dela.
+**Agentic Shift** — A tecnologia chegou. Mas as nossas organizações estão moldadas para tirar partido dela?
 
 ### Porquê mudar?
 
@@ -238,7 +238,7 @@ Reveja as suas escolhas à medida que aprende. É assim que lidera o Agentic Shi
 
 ## Manifesto (Polski)
 
-**Agentic Shift** — Technologia już tu jest. Twoja decyzja jako lidera: przekształć organizację tak, by skorzystała na tej technologii.
+**Agentic Shift** — Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać?
 
 ### Po co zmiana?
 
@@ -271,7 +271,7 @@ Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift
 
 ## Manifesto (Čeština)
 
-**Agentic Shift** — Technologie je tady. Vaše rozhodnutí jako lídra: přetvořte svou organizaci tak, aby z technologie těžila.
+**Agentic Shift** — Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily?
 
 ### Proč se měnit?
 
@@ -304,7 +304,7 @@ Své volby průběžně revidujte podle toho, co se naučíte. Tak řídíte Age
 
 ## Manifesto (Dansk)
 
-**Agentic Shift** — Teknologien er her. Dit valg som leder: omform din organisation, så den får gavn af den.
+**Agentic Shift** — Teknologien er her. Men er vores organisationer formet til at få gavn af den?
 
 ### Hvorfor skifte?
 
@@ -337,7 +337,7 @@ Revurder dine valg, efterhånden som du lærer. Sådan leder du agentic shift og
 
 ## Manifesto (Norsk)
 
-**Agentic Shift** — Teknologien er kommet. Ditt valg som leder: omform organisasjonen din så den får nytte av den.
+**Agentic Shift** — Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den?
 
 ### Hvorfor skifte?
 
@@ -370,7 +370,7 @@ Vurder valgene dine på nytt etter hvert som du lærer. Slik leder du agentic sh
 
 ## Manifesto (Svenska)
 
-**Agentic Shift** — Tekniken är här. Ditt val som ledare: forma om din organisation så att den drar nytta av den.
+**Agentic Shift** — Tekniken är här. Men är våra organisationer formade för att dra nytta av den?
 
 ### Varför skifta?
 
@@ -403,7 +403,7 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 ## Manifesto (Українська)
 
-**Agentic Shift** — Технологія вже тут. Ваше рішення як лідера: перебудуйте свою організацію, щоб вона отримала користь від технології.
+**Agentic Shift** — Технологія вже тут. Але чи влаштовані наші організації так, щоб отримати з неї користь?
 
 ### Навіщо змінюватися?
 
@@ -436,7 +436,7 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 ## Manifesto (Русский)
 
-**Agentic Shift** — Технология уже здесь. Ваше решение как лидера: перестройте свою организацию, чтобы она извлекла пользу из технологии.
+**Agentic Shift** — Технология уже здесь. Но устроены ли наши организации так, чтобы извлечь из неё пользу?
 
 ### Зачем меняться?
 
@@ -469,7 +469,7 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 ## Manifesto (中文)
 
-**Agentic Shift** — 技术已经到来。作为领导者，由你决定：重塑你的组织，从中获益。
+**Agentic Shift** — 技术已经到来。但我们的组织，是否已塑造成能从中获益的形态？
 
 ### 为何转变？
 
@@ -502,7 +502,7 @@ Se över dina val allteftersom du lär dig. Så leder du agentic shift och får 
 
 ## Manifesto (日本語)
 
-**Agentic Shift** — テクノロジーはすでに到来しました。どうするかは、リーダーであるあなた次第です。組織をつくり変え、その恩恵を手にしてください。
+**Agentic Shift** — テクノロジーはすでに到来しました。しかし、私たちの組織は、その恩恵を受けられる形になっているでしょうか。
 
 ### なぜシフトするのか？
 
