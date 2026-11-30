@@ -301,10 +301,13 @@ function sitemap() {
     `    <xhtml:link rel="alternate" hreflang="${l}" href="${ORIGIN}${all[l].dir}"/>`);
   alts.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${ORIGIN}${en.dir}"/>`);
   const altBlock = alts.join('\n');
-  const entry = (loc, priority) =>
+  // HOME_LASTMOD: bump when the English homepage (/) changes in substance.
+  const HOME_LASTMOD = '2026-11-30'; // Events section (AK 2026-11-30)
+  const entry = (loc, priority, lastmod) =>
     `  <url>\n    <loc>${ORIGIN}${loc}</loc>\n${altBlock}\n`
+    + (lastmod ? `    <lastmod>${lastmod}</lastmod>\n` : '')
     + `    <changefreq>monthly</changefreq>\n    <priority>${priority}</priority>\n  </url>`;
-  const urls = LANGS.map((l) => entry(all[l].dir, l === 'en' ? '1.0' : '0.9'));
+  const urls = LANGS.map((l) => entry(all[l].dir, l === 'en' ? '1.0' : '0.9', l === 'en' ? HOME_LASTMOD : ''));
   urls.push(`  <url>\n    <loc>${ORIGIN}/munich</loc>\n`
     + `    <changefreq>weekly</changefreq>\n    <priority>0.8</priority>\n  </url>`);
   urls.push(`  <url>\n    <loc>${ORIGIN}/shifts/specialists-to-craftspeople</loc>\n`
