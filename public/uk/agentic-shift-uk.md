@@ -29,4 +29,4 @@ _Технологія вже тут. Але чи влаштовані наші �
 
 ---
 
-створено та підтримується [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/uk/
+Створено та підтримується [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/uk/

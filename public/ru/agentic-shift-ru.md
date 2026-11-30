@@ -29,4 +29,4 @@ _Технология уже здесь. Но устроены ли наши о�
 
 ---
 
-создано и поддерживается [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/ru/
+Создано и поддерживается [Alexey Krivitsky](https://www.linkedin.com/in/alexeykrivitsky/) · https://agenticshift.org/ru/
