@@ -196,6 +196,13 @@
       .hero-unit { width: fit-content; max-width: 100%; }
       .hero-unit .kicker { contain: inline-size; }
     }
+    /* Fit to width (AK 2026-11-30 21:39): one line per sentence, the longer one as
+       wide as the title. --kr per locale is measured by manifesto/fit-kicker.mjs.
+       From 900px only, so the longest locale (DE) stays >= ~11.5px; below that the
+       kicker wraps at the title's width. */
+    @media (min-width: 900px) {
+      .hero-unit .kicker[style*="--kr"] { font-size: calc(clamp(52px, 11vw, 144px) * var(--kr)); white-space: nowrap; }
+    }
     .kicker .kl { display: block; } /* two lines: break after the first sentence (AK 2026-11-30) */
     h1 {
       margin: 28px 0 0; font-size: clamp(52px, 11vw, 144px); line-height: 0.92;
@@ -375,7 +382,7 @@
       </div>
     </div>
     <div class="hero-unit">
-      <p class="kicker"><span class="kl">Die Technologie ist da.</span> <span class="kl">Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?</span></p>
+      <p class="kicker" style="--kr:0.11647"><span class="kl">Die Technologie ist da.</span> <span class="kl">Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren?</span></p>
       <h1>Agentic Shift</h1>
     </div>
   </header>

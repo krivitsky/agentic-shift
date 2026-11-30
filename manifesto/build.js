@@ -211,6 +211,7 @@ function render(c) {
     META_LLMS_TITLE: esc(c.meta.llmsTitle),
     // Kicker sentences wrap as whole units (one <span> each), so a narrow screen
     // breaks after the first sentence instead of mid-phrase.
+    KICKER_KR: kickerKr(c),
     KICKER: c.hero.kicker.split(/(?<=[.!?。！？])\s*(?=\S)/).map((s) => `<span class="kl">${esc(s)}</span>`).join(' '),
     HEADLINE_LEAD: esc(c.hero.headlineLead),
     HEADLINE_TAIL: esc(c.hero.headlineTail),
@@ -290,6 +291,14 @@ function livePage() {
   const left = ['noindex', 'LIVE:', `${ORIGIN}/${LIVE}"`].filter((s) => html.includes(s));
   if (left.length) throw new Error(`${rel}: still contains ${left.join(', ')} after the head swap.`);
   return html;
+}
+
+// Kicker fit-to-width: --kr per locale, measured by fit-kicker.mjs for this exact text.
+const KFIT = JSON.parse(fs.readFileSync(path.join(__dirname, 'kicker-fit.json'), 'utf8'));
+function kickerKr(c) {
+  const f = KFIT[c.lang];
+  if (!f || f.kicker !== c.hero.kicker) throw new Error(`kicker-fit.json is stale for ${c.lang}: the kicker text changed. Serve public/ and run node manifesto/fit-kicker.mjs <url>.`);
+  return f.kr;
 }
 
 // ── sitemap.xml ───────────────────────────────────────────────────────

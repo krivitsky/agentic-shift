@@ -185,6 +185,13 @@
       .hero-unit { width: fit-content; max-width: 100%; }
       .hero-unit .kicker { contain: inline-size; }
     }
+    /* Fit to width (AK 2026-11-30 21:39): one line per sentence, the longer one as
+       wide as the title. --kr per locale is measured by manifesto/fit-kicker.mjs.
+       From 900px only, so the longest locale (DE) stays >= ~11.5px; below that the
+       kicker wraps at the title's width. */
+    @media (min-width: 900px) {
+      .hero-unit .kicker[style*="--kr"] { font-size: calc(clamp(52px, 11vw, 144px) * var(--kr)); white-space: nowrap; }
+    }
     .kicker .kl { display: block; } /* two lines: break after the first sentence (AK 2026-11-30) */ /* wraps as whole sentences: break after "arrived." */
     li.row[id] { scroll-margin-top: 16px; } /* per-shift anchors land on the row title */
     h1 {
@@ -395,7 +402,7 @@
       </div>
     </div>
     <div class="hero-unit">
-      <p class="kicker"><span class="kl">The technology has arrived.</span> <span class="kl">But are our organizations shaped to benefit from it?</span></p>
+      <p class="kicker" style="--kr:0.16248"><span class="kl">The technology has arrived.</span> <span class="kl">But are our organizations shaped to benefit from it?</span></p>
       <h1>Agentic Shift</h1>
     </div>
   </header>
