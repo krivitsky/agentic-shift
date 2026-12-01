@@ -60,12 +60,23 @@
   {
     "@context": "https://schema.org",
     "@type": "Organization",
+    "@id": "https://agenticshift.org/#org",
     "name": "Agentic Shift",
     "description": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
     "url": "https://agenticshift.org/sv/",
+    "logo": "https://agenticshift.org/favicon-192x192.png",
+    "sameAs": ["https://luma.com/agentic-shift", "https://github.com/krivitsky/agentic-shift"],
     "founder": [
-      { "@type": "Person", "name": "Alexey Krivitsky", "url": "https://www.linkedin.com/in/alexeykrivitsky/" }
-    ]
+      { "@type": "Person", "@id": "https://www.krivitsky.com/#person", "name": "Alexey Krivitsky", "url": "https://www.krivitsky.com/",
+        "sameAs": ["https://www.linkedin.com/in/alexeykrivitsky/", "https://github.com/krivitsky"],
+        "worksFor": [
+          { "@type": "Organization", "name": "Org Topologies", "url": "https://www.orgtopologies.com/" },
+          { "@type": "Organization", "name": "Outcome Agency", "url": "https://outcomeagency.org/" },
+          { "@type": "Organization", "name": "10x Org", "url": "https://10xorg.com/" }
+        ] }
+    ],
+    "subjectOf": { "@type": "WebSite", "name": "Professional Agentic Product Engineering Guide", "url": "https://agenticengineering.guide/",
+      "author": { "@id": "https://www.krivitsky.com/#person" } }
   }
   </script>
 
