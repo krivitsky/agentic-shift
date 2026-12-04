@@ -5,7 +5,7 @@
   "meta": {
     "title": "Agentic Shift — promyšlené zavádění AI",
     "description": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
-    "keywords": "agentic shift, agentní produktové inženýrství, agentic product engineering, AI agenti, organizační design, produktové inženýrství, Alexey Krivitsky",
+    "keywords": "agentic shift, agentní produktové inženýrství, agentic product engineering, AI agenti, organizační design, produktové inženýrství, Alexey Krivitsky, agentic engineering, agentní inženýrství, professional agentic engineering",
     "ogTitle": "Agentic Shift — promyšlené zavádění AI",
     "ogDescription": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
     "schemaDescription": "Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.",
@@ -20,46 +20,82 @@
   "shiftIntro": [
     "AI nástroje používáme každý den a baví nás. Ale AI je demokratizovaná technologie: má ji každý, takže sama o sobě nikomu náskok nedává. Zesiluje to, čím organizace už je.",
     "Skutečná práce tak připadá na lídry. Každá organizace se musí rozhodnout, co pro ni posun znamená: jakou výhodu chce zesílit a jak se musí změnit její struktury, role a pravidla, aby se tam dostala. Sypat AI na staré struktury, protože dodavatelé šíří FOMO, tou prací není.",
-    "A přestavba se týká lidí, nejen agentů. Stavět pro AI harnessy je polovina práce. Druhou polovinou je zesilovat lidskou inteligenci: jak se lidé učí, posuzují a rozhodují, když agenti dělají větší část práce.",
+    "A přestavba se týká lidí, nejen agentů. Stavět pro AI harnessy je polovina práce. Druhou polovinou je zesilovat lidskou inteligenci: jak se lidé učí, posuzují a rozhodují, když agenti přebírají čím dál víc práce.",
     "Níže jsou posuny, které vidíme v organizacích, jimž AI přináší skutečný užitek. Každý z nich je směr, ne cíl: jak daleko ho dovedete, je na vás."
   ],
-  "ownHead": "Váš posun",
+  "ownHead": "Posun po svém",
+  "groups": [
+    "Jak pracujeme",
+    "Jak stavíme",
+    "Jak spolupracujeme"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "úzcí specialisté",
       "to": "všestranní řemeslníci",
-      "note": "Tento posun umožňuje produktovým inženýrům přejít od úzkých specialistů na montážní lince k řemeslníkům, kteří zvládnou celý řetězec — s AI, která doplňuje chybějící specializace a nabízí doškolení pro vstup do nových domén."
+      "note": "Z úzce zaměřených specialistů u pomyslného výrobního pásu vyrůstáme ve všestranné řemeslníky, kteří práci zvládnou od začátku do konce: AI zaplňuje chybějící specializace a pomáhá nám vstupovat do nových domén.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mapa Org Topologies</a>: horizontální posun k širšímu záběru dovedností"
+      ]
     },
     {
-      "from": "koordinace závislostí",
-      "to": "extrémní spolutvorba",
-      "note": "Tento posun nahrazuje koordinaci fragmentů přes předávky a integrační schůzky: všestranní řemeslníci pracují v plynulém toku se svými agenty i mezi sebou, střídají soustředěnou práci se společným pohledem na celý produkt a zlepšují ho jako celek."
-    },
-    {
-      "from": "programování funkcí",
-      "to": "navrhování agentních systémů",
-      "note": "Tento posun vede produktové inženýry od programování funkce za funkcí k navrhování agentních systémů, které tyto funkce stavějí — sebezdokonalujících se smyček, které mění záměr v otestovaný, fungující software a prověřují každou změnu vůči testům a specifikacím, zatímco produktoví inženýři odpovídají za testy a hodnotovou smyčku."
-    },
-    {
-      "from": "tichá pošta",
-      "to": "nulová vzdálenost od uživatelů",
-      "note": "Tento posun ukončuje tichou poštu přes manažery-prostředníky i éru „IT sedícího ve sklepě“ — a staví produktové inženýry na nulovou vzdálenost od zákazníků a uživatelů, aby se do nich vcítili, analyzovali a syntetizovali z první ruky."
-    },
-    {
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
       "from": "počítání výstupů",
       "to": "odpovědnost za výsledky",
-      "note": "Tento posun pozvedá produktové inženýry od počítání výstupů k odpovědnosti za celé hodnotové smyčky — zajišťují skutečný dopad na zákazníky, experimentují a korigují kurz, jakmile přicházejí důkazy."
+      "note": "Přestáváme počítat výstupy a přebíráme odpovědnost za celou smyčku hodnoty: zajišťujeme skutečný dopad na zákazníky, experimentujeme a měníme kurz podle toho, co ukazují důkazy.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mapa Org Topologies</a>: vertikální posun k širšímu záběru práce",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, nový agentní operační model</a>: Driving týmy odpovídají za výsledky pro zákazníky, od průzkumu (discovery) až po důkazy"
+      ]
     },
     {
-      "from": "práce jde za lidmi",
-      "to": "lidé jdou za hodnotou",
-      "note": "Tento posun organizuje práci kolem hodnoty místo kolem stávajících rolí a pevných hranic týmů — produktoví inženýři se přesouvají tam, kde je právě nejhodnotnější práce, když se mění priority, a to udržuje celou organizaci přizpůsobivou."
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
+      "from": "programování funkcí",
+      "to": "navrhování agentních systémů",
+      "note": "Přestáváme programovat funkce jednu po druhé a navrhujeme agentní systémy, které je staví: specifikace, kontext, dovednosti (skills) a workflow, díky nimž agenti mění záměr ve fungující software a které se s každou iterací zlepšují.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Průvodce PAPE</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
+    },
+    {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "schvalovací brány",
+      "to": "vestavěné mantinely",
+      "note": "Kontroly kvality v rukou strážců bran (fáze QA, fronty revizí, rady pro schvalování změn) nahrazujeme mantinely vestavěnými do našich agentních systémů: testy, specifikacemi a automatickými kontrolami, kterými musí projít každá změna a za které odpovídáme my, lidé, kteří produkt stavíme.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Průvodce PAPE</a>: úrovně Trust, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> a <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "vlastnictví komponent",
+      "to": "spolutvorba celku",
+      "note": "Když každý tým vlastní jednu komponentu, práce se rozpadá na závislosti, předávky a integrační schůzky. Místo toho spoluvytváříme celý produkt se svými agenty i mezi sebou a se změnou priorit se přesouváme tam, kde je nejcennější práce.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: flexibilní Driving týmy společně vlastní celou zákaznickou doménu a přesouvají se tam, kde je nejcennější práce"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
+      "from": "tichá pošta",
+      "to": "nulová vzdálenost od uživatelů",
+      "note": "Končíme s tichou poštou přes manažery v roli prostředníků i s érou „IT sedícího ve sklepě“. Pracujeme s nulovou vzdáleností od zákazníků a uživatelů, abychom se do nich dokázali vcítit a z první ruky analyzovali jejich situaci a syntetizovali poznatky.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving týmy pracují se zákazníky přímo, ne přes prostředníky, a na vlastní oči vidí, zda se výsledek dostavil"
+      ]
     }
   ],
   "useHead": "Jak daleko zajít?",
   "use": [
     "Tyto posuny nejsou kontrolní seznam. Ne každá organizace potřebuje všech šest a ne všechny do stejné hloubky. Které z nich jsou důležité a jak daleko a jak rychle který dovedete, závisí na tom, jak odvážně chce vaše organizace zesílit svou konkurenční výhodu.",
-    "Své volby průběžně revidujte podle toho, co se naučíte. Tak řídíte Agentic Shift a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy."
+    "Své volby průběžně revidujte podle toho, co se naučíte. Tak vedete svůj posun a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy."
   ],
   "foot": {
     "by": "Vytvořil a spravuje"
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Stáhnout jako Markdown",
     "themeToLight": "Přepnout na světlý motiv",
-    "themeToDark": "Přepnout na tmavý motiv"
+    "themeToDark": "Přepnout na tmavý motiv",
+    "learnMore": "Více informací"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

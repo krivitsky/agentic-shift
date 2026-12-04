@@ -4,11 +4,11 @@
   "dir": "/nl/",
   "meta": {
     "title": "Agentic Shift — doordachte AI-adoptie",
-    "description": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profiteren van AI.",
-    "keywords": "agentic shift, agentic product engineering, AI-agents, organisatieontwerp, product engineering, Alexey Krivitsky",
+    "description": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profijt halen uit AI.",
+    "keywords": "agentic shift, agentic product engineering, agentic engineering, AI-agents, organisatieontwerp, product engineering, professional agentic engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — doordachte AI-adoptie",
-    "ogDescription": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profiteren van AI.",
-    "schemaDescription": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profiteren van AI.",
+    "ogDescription": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profijt halen uit AI.",
+    "schemaDescription": "De technologie is er. Maar zijn onze organisaties zo ingericht dat ze ervan profiteren? De shifts die we zien in organisaties die echt profijt halen uit AI.",
     "llmsTitle": "Agentic Shift — machineleesbare (LLM-)versie"
   },
   "hero": {
@@ -20,46 +20,82 @@
   "shiftIntro": [
     "Wij gebruiken AI-tools elke dag, en we werken er graag mee. Maar AI is een gedemocratiseerde technologie: iedereen heeft het, dus op zichzelf geeft het niemand een voorsprong. Het versterkt wat een organisatie al is.",
     "Daarmee ligt het echte werk bij leiders. Elke organisatie moet beslissen wat de shift voor haar betekent: welk voordeel ze wil versterken, en hoe haar structuren, rollen en regels moeten veranderen om daar te komen. AI als sausje over oude structuren gieten omdat leveranciers FOMO verspreiden, is dat werk niet.",
-    "En het herontwerp gaat over mensen, niet alleen over agents. Harnesses voor AI bouwen is het halve werk. De andere helft is menselijke intelligentie versterken: hoe mensen leren, oordelen en beslissen wanneer agents meer van het werk doen.",
+    "En het herontwerp gaat over mensen, niet alleen over agents. Harnesses voor AI bouwen is de helft van het werk. De andere helft is menselijke intelligentie versterken: hoe mensen leren, oordelen en beslissen wanneer agents meer van het werk doen.",
     "Hieronder staan de shifts die we zien bij organisaties die echt profijt halen uit AI. Elke shift is een richting, geen eindpunt: hoe ver je die doorzet, bepaal jij."
   ],
-  "ownHead": "Jouw shift",
+  "ownHead": "Maak de shift je eigen",
+  "groups": [
+    "Hoe we werken",
+    "Hoe we bouwen",
+    "Hoe we samenwerken"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "smalle specialisten",
-      "to": "complete vakmensen",
-      "note": "Deze shift stelt product engineers in staat om van smalle lopendebandspecialisten te veranderen in end-to-end vakmensen — waarbij AI de specialistische gaten opvult en bijscholing biedt om nieuwe domeinen binnen te gaan."
+      "to": "allround vakmensen",
+      "note": "We groeien van smalle lopendebandspecialisten uit tot end-to-end vakmensen, terwijl AI de specialistische gaten opvult en ons helpt nieuwe domeinen te betreden.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kaart</a>: de horizontale beweging, naar een bredere set vaardigheden"
+      ]
     },
     {
-      "from": "afhankelijkheden coördineren",
-      "to": "extreme cocreatie",
-      "note": "Deze shift vervangt het coördineren van fragmenten via overdrachten en integratiemeetings: complete vakmensen werken in flow met hun agents en met elkaar, wisselen gefocust werk af met samen naar het hele product kijken, en verbeteren het als geheel."
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
+      "from": "output tellen",
+      "to": "eigenaar zijn van outcomes",
+      "note": "We stoppen met output tellen en worden eigenaar van de volledige waardelus: we zorgen voor echte klantimpact, experimenteren en sturen bij naarmate het bewijs binnenkomt.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kaart</a>: de verticale beweging, naar een bredere reikwijdte van het werk",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, het nieuwe agentic operating model</a>: Driving-teams zijn eigenaar van klantoutcomes, van discovery tot bewijs"
+      ]
     },
     {
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
       "from": "features coderen",
       "to": "agentic systemen ontwerpen",
-      "note": "Deze shift brengt product engineers van het één voor één coderen van features naar het ontwerpen van de agentic systemen die ze bouwen — zelfverbeterende loops die intentie omzetten in geteste, werkende software en elke wijziging toetsen aan tests en specificaties, terwijl product engineers eigenaar zijn van de tests en de waardelus."
+      "note": "We stoppen met features één voor één coderen en ontwerpen de agentic systemen die de features bouwen: de specificaties, context, skills en workflows waarmee agents intentie omzetten in werkende software, en die met elke iteratie beter worden.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-gids</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
     },
     {
-      "from": "het doorfluisteren",
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "goedkeuringsstappen",
+      "to": "ingebouwde vangrails",
+      "note": "In plaats van kwaliteitscontroles door poortwachters (QA-fases, reviewwachtrijen, change boards) bouwen we vangrails in onze agentic systemen: tests, specificaties en geautomatiseerde checks die elke wijziging moet doorstaan. Wij, de mensen die het product bouwen, zijn er eigenaar van.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-gids</a>: de Trust-niveaus <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> en <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "componenten bezitten",
+      "to": "samen het geheel creëren",
+      "note": "Als elk team een component bezit, valt het werk uiteen in afhankelijkheden, overdrachten en integratiemeetings. In plaats daarvan cocreëren we over het hele product heen, met onze agents en met elkaar, en gaan we naar waar het waardevolste werk ligt wanneer prioriteiten veranderen.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: wendbare Driving-teams zijn samen eigenaar van het hele klantdomein en gaan naar waar het waardevolste werk ligt"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
+      "from": "het doorfluisterspel",
       "to": "nul afstand tot gebruikers",
-      "note": "Deze shift maakt een einde aan het doorfluisteren via manager-tussenpersonen en aan het tijdperk van “IT in de kelder” — en zet product engineers op nul afstand van klanten en gebruikers, om zich uit de eerste hand in te leven, te analyseren en te synthetiseren."
-    },
-    {
-      "from": "output tellen",
-      "to": "eigenaar van uitkomsten",
-      "note": "Deze shift tilt product engineers op van output tellen naar eigenaarschap van de volledige waardelus — echte klantimpact borgen, experimenteren en bijsturen zodra het bewijs binnenkomt."
-    },
-    {
-      "from": "werk volgt mensen",
-      "to": "mensen volgen waarde",
-      "note": "Deze shift organiseert werk rond waarde in plaats van rond bestaande rollen en vaste teamgrenzen — product engineers gaan naar waar het waardevolste werk ligt wanneer prioriteiten veranderen, en dat houdt de hele organisatie wendbaar."
+      "note": "We maken een einde aan het doorfluisteren via managers als tussenpersoon en aan het tijdperk van “IT in de kelder”. We werken rechtstreeks met klanten en gebruikers, zonder afstand, om ons uit de eerste hand in hen in te leven en zelf te analyseren en te synthetiseren.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving-teams werken rechtstreeks met klanten, niet via tussenpersonen, en zien uit de eerste hand of de outcome er echt is gekomen"
+      ]
     }
   ],
   "useHead": "Hoe ver ga je?",
   "use": [
-    "Deze shifts zijn geen checklist. Niet elke organisatie heeft ze alle zes nodig, en niet allemaal even diep. Welke ertoe doen, en hoe ver en hoe snel je met elk ervan gaat, hangt af van hoe gedurfd je organisatie haar concurrentievoordeel wil versterken.",
-    "Herzie je keuzes terwijl je leert. Zo geef je richting aan de agentic shift en maak je hem waar op jouw voorwaarden, in het belang van je bedrijf."
+    "Deze shifts zijn geen checklist. Niet elke organisatie heeft ze alle zes nodig, en niet allemaal even diep. Welke ertoe doen, en hoe ver en hoe snel je met elk ervan gaat, hangt af van met hoeveel durf je organisatie haar concurrentievoordeel wil versterken.",
+    "Herzie je keuzes naarmate je leert. Zo geef je richting aan de agentic shift en voer je hem door op jouw voorwaarden, in het belang van je bedrijf."
   ],
   "foot": {
     "by": "Gemaakt en onderhouden door"
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Downloaden als Markdown",
     "themeToLight": "Overschakelen naar licht thema",
-    "themeToDark": "Overschakelen naar donker thema"
+    "themeToDark": "Overschakelen naar donker thema",
+    "learnMore": "Lees meer"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

@@ -10,22 +10,37 @@ Dermed ligger det egentlige arbejde hos lederne. Hver organisation må beslutte,
 
 Og redesignet omfatter mennesker, ikke kun agenter. At bygge harnesses til AI er halvdelen af jobbet. Den anden halvdel er at forstærke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter, når agenter udfører mere af arbejdet.
 
-Nedenfor er de skifter, vi ser i organisationer, der får reel gavn af AI. Hvert skifte er en retning, ikke en destination: hvor langt du tager det, er dit valg.
+Nedenfor er de skift, vi ser i organisationer, der får reel gavn af AI. Hvert skift er en retning, ikke et mål: hvor langt du går med det, er dit valg.
 
-## Dit skifte
+## Gør skiftet til dit eget
 
-- **snævre specialister → end-to-end-håndværkere** (narrow specialists → complete craftspeople) — Dette skifte sætter product engineers i stand til at gå fra snævre samlebåndsspecialister til end-to-end-håndværkere — hvor AI udfylder specialisthullerne og hjælper med opkvalificering, når de går ind i nye domæner.
-- **koordinere afhængigheder → ekstrem samskabelse** (coordinating dependencies → extreme cocreation) — Dette skifte erstatter koordinering af fragmenter gennem overleveringer og integrationsmøder: end-to-end-håndværkere arbejder i flow med deres agenter og med hinanden, veksler mellem fokuseret arbejde og at se på hele produktet sammen og forbedrer det som helhed.
-- **kode features → designe agentiske systemer** (coding features → designing agentic systems) — Dette skifte flytter product engineers fra at kode features én ad gangen til at designe de agentiske systemer, der bygger dem — selvforbedrende loops, der omsætter intention til testet, fungerende software og verificerer hver ændring mod tests og specifikationer, mens product engineers har ansvaret for testene og værdiloopet.
-- **hviskelegen → nul afstand til brugerne** (the telephone game → zero distance to users) — Dette skifte gør en ende på hviskelegen gennem ledere som mellemmænd og på æraen med »IT i kælderen« — og placerer product engineers tæt på kunderne og brugerne, så de på første hånd kan sætte sig i deres sted, analysere og syntetisere.
-- **tælle output → tage ansvar for resultater** (counting output → owning outcomes) — Dette skifte løfter product engineers fra at tælle output til at tage ansvar for hele værdiloopet — sikre reel effekt for kunderne, eksperimentere og justere kursen, efterhånden som ny indsigt kommer ind.
-- **arbejde følger mennesker → mennesker følger værdi** (work follows people → people follow value) — Dette skifte organiserer arbejdet om værdi i stedet for om eksisterende roller og faste teamgrænser — product engineers bevæger sig derhen, hvor det mest værdifulde arbejde er, når prioriteterne ændrer sig, og det holder hele organisationen omstillingsparat.
+### Sådan arbejder vi
+
+- **snævre specialister → alsidige håndværkere** (narrow specialists → complete craftspeople) — Vi vokser fra snævre samlebåndsspecialister til end-to-end-håndværkere, mens AI udfylder specialisthullerne og hjælper os ind i nye domæner.
+  - Læs mere: [Org Topologies-kortet](https://www.orgtopologies.com/mapping): den vandrette bevægelse, mod et bredere spænd af kompetencer
+- **tælle output → eje resultater** (counting output → owning outcomes) — Vi holder op med at tælle output og tager ejerskab for hele værdiloopet: vi sikrer reel effekt for kunderne, eksperimenterer og justerer kursen, efterhånden som evidensen kommer ind.
+  - Læs mere: [Org Topologies-kortet](https://www.orgtopologies.com/mapping): den lodrette bevægelse, mod et bredere spænd af arbejde
+  - Læs mere: [Outcome Agency, den nye agentiske driftsmodel](https://outcomeagency.org/#driving-team): Driving-teams ejer kunderesultaterne, fra discovery til evidens
+
+### Sådan bygger vi
+
+- **kode features → designe agentiske systemer** (coding features → designing agentic systems) — Vi holder op med at kode features én ad gangen og designer i stedet de agentiske systemer, der bygger dem: de specifikationer, den kontekst, de skills og workflows, der lader agenter omsætte intention til fungerende software, og som bliver bedre for hver iteration.
+  - Læs mere: [PAPE-guiden](https://agenticengineering.guide/): [T2 Plan](https://agenticengineering.guide/tier-2) → [T5 Orchestrate](https://agenticengineering.guide/tier-5) → [T6 Supervise](https://agenticengineering.guide/tier-6)
+- **godkendelsesporte → indbyggede autoværn** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med autoværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.
+  - Læs mere: [PAPE-guiden](https://agenticengineering.guide/): Trust-niveauerne, [T3 Verify](https://agenticengineering.guide/tier-3) og [T4 Enforce](https://agenticengineering.guide/tier-4)
+
+### Sådan samarbejder vi
+
+- **eje komponenter → samskabe helheden** (owning components → cocreating the whole) — Når hvert team ejer en komponent, splittes arbejdet op i afhængigheder, overleveringer og integrationsmøder. I stedet samskaber vi på tværs af hele produktet, med vores agenter og med hinanden, og flytter os derhen, hvor det mest værdifulde arbejde er, når prioriteterne ændrer sig.
+  - Læs mere: [Outcome Agency](https://outcomeagency.org/#co-creation): flydende Driving-teams ejer i fællesskab hele kundedomænet og flytter sig derhen, hvor det mest værdifulde arbejde er
+- **hviskelegen → nul afstand til brugerne** (the telephone game → zero distance to users) — Vi gør en ende på hviskelegen gennem ledere som mellemmænd og på æraen med »IT i kælderen«. Vi arbejder på nul afstand til kunder og brugere for at sætte os i deres sted, analysere og syntetisere på første hånd.
+  - Læs mere: [Outcome Agency](https://outcomeagency.org/#direct-customer-contact): Driving-teams arbejder direkte med kunderne, ikke gennem mellemmænd, og ser på første hånd, om resultatet faktisk indtraf
 
 ## Hvor langt skal du gå?
 
 Disse skift er ikke en tjekliste. Ikke alle organisationer har brug for alle seks, og ikke alle i samme dybde. Hvilke der betyder noget, og hvor langt og hvor hurtigt du går med hvert enkelt, afhænger af, hvor modigt din organisation vil forstærke sin konkurrencefordel.
 
-Revurder dine valg, efterhånden som du lærer. Sådan leder du agentic shift og får det til at ske på dine præmisser, til gavn for din forretning.
+Revurder dine valg, efterhånden som du lærer. Sådan leder du det agentiske skift og får det til at ske på dine præmisser, til gavn for din forretning.
 
 ---
 

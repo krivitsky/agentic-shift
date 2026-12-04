@@ -11,3 +11,5 @@ run.sh
 .memsearch/
 .claude/
 .vercel
+
+manifesto/i18n/logs/

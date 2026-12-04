@@ -3,12 +3,12 @@
   "name": "Italiano",
   "dir": "/it/",
   "meta": {
-    "title": "Agentic Shift — adozione ponderata dell'IA",
-    "description": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti nelle organizzazioni che traggono un vero beneficio dall'IA.",
-    "keywords": "agentic shift, ingegneria di prodotto agentica, agentic product engineering, agenti IA, progettazione organizzativa, ingegneria di prodotto, Alexey Krivitsky",
-    "ogTitle": "Agentic Shift — adozione ponderata dell'IA",
-    "ogDescription": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti nelle organizzazioni che traggono un vero beneficio dall'IA.",
-    "schemaDescription": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti nelle organizzazioni che traggono un vero beneficio dall'IA.",
+    "title": "Agentic Shift — adozione ponderata dell’IA",
+    "description": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti che vediamo nelle organizzazioni che traggono un vero beneficio dall’IA.",
+    "keywords": "agentic shift, ingegneria di prodotto agentica, agentic product engineering, agenti IA, progettazione organizzativa, ingegneria di prodotto, Alexey Krivitsky, agentic engineering, professional agentic engineering",
+    "ogTitle": "Agentic Shift — adozione ponderata dell’IA",
+    "ogDescription": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti che vediamo nelle organizzazioni che traggono un vero beneficio dall’IA.",
+    "schemaDescription": "La tecnologia è arrivata. Ma le nostre organizzazioni sono strutturate per trarne beneficio? I cambiamenti che vediamo nelle organizzazioni che traggono un vero beneficio dall’IA.",
     "llmsTitle": "Agentic Shift — versione leggibile dalle macchine (LLM)"
   },
   "hero": {
@@ -18,47 +18,83 @@
   },
   "shiftHead": "Perché cambiare?",
   "shiftIntro": [
-    "Usiamo strumenti di IA ogni giorno, e ci piacciono. Ma l'IA è una tecnologia democratizzata: ce l'hanno tutti, quindi da sola non dà un vantaggio a nessuno. Amplifica ciò che un'organizzazione già è.",
-    "Così il vero lavoro tocca ai leader. Ogni organizzazione deve decidere che cosa significa per lei il cambiamento: quale vantaggio vuole amplificare, e come devono cambiare le sue strutture, i ruoli e le regole per arrivarci. Spolverare di IA vecchie strutture perché i fornitori diffondono FOMO non è quel lavoro.",
-    "E la riprogettazione riguarda le persone, non solo gli agenti. Costruire gli harness per l'IA è metà del lavoro. L'altra metà è amplificare l'intelligenza umana: come le persone imparano, giudicano e decidono quando gli agenti fanno una parte maggiore del lavoro.",
-    "Ecco i cambiamenti che vediamo nelle organizzazioni che traggono un beneficio reale dall'IA. Ognuno è una direzione, non una destinazione: fin dove spingerlo lo decidi tu."
+    "Usiamo strumenti di IA ogni giorno, e ci piacciono. Ma l’IA è una tecnologia democratizzata: ce l’hanno tutti, quindi da sola non dà un vantaggio a nessuno. Amplifica ciò che un’organizzazione già è.",
+    "Così il vero lavoro tocca ai leader. Ogni organizzazione deve decidere che cosa significa per lei il cambiamento: quale vantaggio vuole amplificare, e come devono cambiare le sue strutture, i ruoli e le regole per arrivarci. Spolverare di IA le vecchie strutture perché i fornitori alimentano la FOMO: non è questo il lavoro.",
+    "E la riprogettazione riguarda le persone, non solo gli agenti. Costruire gli harness per l’IA è metà del lavoro. L’altra metà è amplificare l’intelligenza umana: come le persone imparano, giudicano e decidono quando gli agenti fanno una parte maggiore del lavoro.",
+    "Ecco i cambiamenti che vediamo nelle organizzazioni che traggono un beneficio reale dall’IA. Ognuno è una direzione, non una destinazione: fin dove spingerlo lo decidi tu."
   ],
-  "ownHead": "Il tuo cambiamento",
+  "ownHead": "Fai tuo il cambiamento",
+  "groups": [
+    "Come lavoriamo",
+    "Come costruiamo",
+    "Come collaboriamo"
+  ],
   "shifts": [
     {
-      "from": "specialisti ristretti",
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
+      "from": "specialisti di nicchia",
       "to": "artigiani completi",
-      "note": "Questo cambiamento permette agli ingegneri di prodotto di passare da specialisti ristretti, da catena di montaggio, ad artigiani end-to-end — con l'IA che colma i vuoti di specializzazione e offre l'aggiornamento delle competenze necessaria per entrare in nuovi domini."
+      "note": "Da specialisti dal perimetro ristretto, da catena di montaggio, cresciamo fino a diventare artigiani end-to-end: l’IA colma le lacune specialistiche e ci aiuta a entrare in nuovi domini.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mappa Org Topologies</a>: lo spostamento orizzontale, verso un ventaglio di competenze più ampio"
+      ]
     },
     {
-      "from": "coordinare dipendenze",
-      "to": "co-creazione estrema",
-      "note": "Questo cambiamento sostituisce il coordinamento di frammenti tramite passaggi di consegne e riunioni di integrazione: gli artigiani completi lavorano in flusso con i propri agenti e tra loro, alternando lavoro concentrato e uno sguardo condiviso sull'intero prodotto, che migliorano nel suo insieme."
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
+      "from": "contare l’output",
+      "to": "farsi carico dei risultati",
+      "note": "Smettiamo di contare l’output e ci facciamo carico dell’intero ciclo del valore: garantiamo un impatto reale sui clienti, sperimentiamo e correggiamo la rotta man mano che arrivano le evidenze.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mappa Org Topologies</a>: lo spostamento verticale, verso un perimetro di lavoro più ampio",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, il nuovo modello operativo agentico</a>: i team Driving si fanno carico dei risultati per i clienti, dalla discovery alle evidenze"
+      ]
     },
     {
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
       "from": "programmare funzionalità",
       "to": "progettare sistemi agentici",
-      "note": "Questo cambiamento porta gli ingegneri di prodotto dal programmare le funzionalità una per una al progettare i sistemi agentici che le costruiscono — cicli che si migliorano da soli, trasformano l'intento in software testato e funzionante e verificano ogni modifica rispetto ai test e alle specifiche, mentre gli ingegneri di prodotto si fanno carico dei test e del ciclo del valore."
+      "note": "Smettiamo di programmare le funzionalità una per una e progettiamo i sistemi agentici che le costruiscono: le specifiche, il contesto, le skill e i workflow che permettono agli agenti di trasformare l’intento in software funzionante, e che migliorano a ogni iterazione.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Guida PAPE</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
     },
     {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "gate di approvazione",
+      "to": "guardrail integrati",
+      "note": "Sostituiamo i controlli di qualità affidati ai gatekeeper (fasi di QA, code di revisione, comitati di approvazione delle modifiche) con guardrail integrati nei nostri sistemi agentici: test, specifiche e controlli automatici che ogni modifica deve superare, e di cui rispondiamo noi, le persone che costruiscono il prodotto.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Guida PAPE</a>: i livelli Trust, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> e <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "possedere componenti",
+      "to": "co-creare l’insieme",
+      "note": "Quando ogni team possiede un componente, il lavoro si frammenta in dipendenze, passaggi di consegne e riunioni di integrazione. Noi invece co-creiamo l’intero prodotto con i nostri agenti e tra di noi, e ci spostiamo dove si trova il lavoro di maggior valore man mano che le priorità cambiano.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: team Driving fluidi condividono la responsabilità dell’intero dominio del cliente e si spostano dove si trova il lavoro di maggior valore"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
       "from": "il telefono senza fili",
       "to": "distanza zero dagli utenti",
-      "note": "Questo cambiamento mette fine al gioco del telefono senza fili attraverso manager-intermediari e all'era dell'“IT chiusa in cantina” — e porta gli ingegneri di prodotto a distanza zero da clienti e utenti, per entrare in empatia, analizzare e sintetizzare in prima persona."
-    },
-    {
-      "from": "contare la produzione",
-      "to": "farsi carico dei risultati",
-      "note": "Questo cambiamento eleva gli ingegneri di prodotto dal contare la produzione al farsi carico dell'intero ciclo del valore — garantendo un impatto reale sui clienti, sperimentando e correggendo la rotta man mano che arrivano le evidenze."
-    },
-    {
-      "from": "il lavoro segue le persone",
-      "to": "le persone seguono il valore",
-      "note": "Questo cambiamento organizza il lavoro intorno al valore anziché intorno ai ruoli esistenti e ai confini statici dei team — gli ingegneri di prodotto si spostano dove si trova il lavoro di maggior valore man mano che le priorità mutano, e questo mantiene adattabile l'intera organizzazione."
+      "note": "Mettiamo fine al telefono senza fili che passa per manager intermediari e all’era dell’“IT chiusa in cantina”. Lavoriamo a distanza zero da clienti e utenti, per entrare in empatia, analizzare e sintetizzare in prima persona.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: i team Driving lavorano direttamente con i clienti, senza intermediari, e vedono in prima persona se il risultato è stato raggiunto"
+      ]
     }
   ],
   "useHead": "Fin dove arrivare?",
   "use": [
-    "Questi cambiamenti non sono una checklist. Non tutte le organizzazioni hanno bisogno di tutti e sei, né tutti con la stessa profondità. Quali contano, e fin dove e con quale rapidità porti ciascuno, dipende da quanto audacemente la tua organizzazione vuole amplificare il proprio vantaggio competitivo.",
+    "Questi cambiamenti non sono una checklist. Non tutte le organizzazioni hanno bisogno di tutti e sei, né di tutti nella stessa misura. Quali contano, e fin dove e con quale rapidità porti avanti ciascuno, dipende da quanto audacemente la tua organizzazione vuole amplificare il proprio vantaggio competitivo.",
     "Rivedi le tue scelte man mano che impari. È così che guidi il cambiamento agentico e lo realizzi alle tue condizioni, a beneficio della tua azienda."
   ],
   "foot": {
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Scarica in Markdown",
     "themeToLight": "Passa al tema chiaro",
-    "themeToDark": "Passa al tema scuro"
+    "themeToDark": "Passa al tema scuro",
+    "learnMore": "Approfondisci"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

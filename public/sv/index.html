@@ -7,7 +7,7 @@
 
   <title>Agentic Shift — genomtänkt AI-införande</title>
   <meta name="description" content="Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.">
-  <meta name="keywords" content="agentic shift, agentic product engineering, agentisk produktutveckling, AI-agenter, organisationsdesign, product engineering, Alexey Krivitsky">
+  <meta name="keywords" content="agentic shift, agentic product engineering, agentisk produktutveckling, agentic engineering, AI-agenter, organisationsdesign, product engineering, professional agentic engineering, Alexey Krivitsky">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -403,49 +410,53 @@
       <section class="sec" id="why-shift">
         <h2>Varför skifta?</h2>
         <div class="prose">
-          <p>Vi använder AI-verktyg varje dag, och vi gillar dem. Men AI är en demokratiserad teknik: alla har den, så i sig själv ger den ingen ett försprång. Den förstärker det en organisation redan är.</p>
-          <p>Därmed ligger det verkliga arbetet hos ledarna. Varje organisation måste avgöra vad skiftet betyder för just den: vilken fördel den vill förstärka och hur dess strukturer, roller och regler behöver förändras för att komma dit. Att strö AI över gamla strukturer för att leverantörer sprider FOMO är inte det arbetet.</p>
-          <p>Och omdesignen gäller människor, inte bara agenter. Att bygga harnesses för AI är halva jobbet. Den andra halvan är att förstärka mänsklig intelligens: hur människor lär sig, bedömer och beslutar när agenter gör mer av arbetet.</p>
-          <p>Nedan följer de skiften vi ser i organisationer som får verklig nytta av AI. Varje skifte är en riktning, inte en destination: hur långt du tar det är ditt val.</p>
+          <p>Vi använder AI-verktyg varje dag, och vi gillar dem. Men AI är en demokratiserad teknik: alla har den, så i sig ger den ingen något försprång. Den förstärker det en organisation redan är.</p>
+          <p>Därmed ligger det verkliga arbetet hos ledarna. Varje organisation måste avgöra vad skiftet betyder för just den: vilken fördel den vill förstärka och hur dess strukturer, roller och regler behöver förändras för att komma dit. Att strö AI över gamla strukturer bara för att leverantörer sprider FOMO är inte det arbetet.</p>
+          <p>Och omdesignen gäller människor, inte bara agenter. Att bygga ramverken runt AI (harness) är halva jobbet. Den andra halvan är att förstärka mänsklig intelligens: hur människor lär sig, gör bedömningar och fattar beslut när agenter gör mer av arbetet.</p>
+          <p>Nedan följer de skiften vi ser i organisationer som får verklig nytta av AI. Varje skifte är en riktning, inte en destination: hur långt du driver det är ditt val.</p>
         </div>
       </section>
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Ditt skifte</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Äg ditt skifte</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Så arbetar vi</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
                 <div class="from">smala specialister<span class="gloss" lang="en">narrow specialists</span></div>
-                <div class="to">end-to-end-hantverkare<span class="gloss" lang="en">complete craftspeople</span></div>
+                <div class="to">mångsidiga hantverkare<span class="gloss" lang="en">complete craftspeople</span></div>
               </div>
               <div class="fader" data-i="0">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="smala specialister → end-to-end-hantverkare">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="smala specialister → mångsidiga hantverkare">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Detta skifte gör det möjligt för product engineers att gå från smala löpandebandsspecialister till end-to-end-hantverkare — där AI fyller specialistluckorna och hjälper med kompetensutveckling när de ger sig in i nya domäner.</p>
+            <p class="note">Vi växer från smala löpandebandsspecialister till end-to-end-hantverkare, där AI fyller specialistluckorna och hjälper oss in i nya domäner.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies-kartan</a>: rörelsen åt sidan, mot ett bredare kompetensomfång</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">koordinera beroenden<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">extremt samskapande<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">räkna output<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">äga utfall<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="koordinera beroenden → extremt samskapande">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="räkna output → äga utfall">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Detta skifte ersätter koordinering av fragment genom överlämningar och integrationsmöten: end-to-end-hantverkare arbetar i flow med sina agenter och med varandra, och växlar mellan fokuserat arbete och att tillsammans se på hela produkten och förbättra den som helhet.</p>
+            <p class="note">Vi slutar räkna output och tar ägarskap för hela värdeloopen: vi säkerställer verklig kundeffekt, experimenterar och korrigerar kursen i takt med att belägg kommer in.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies-kartan</a>: rörelsen uppåt, mot ett bredare arbetsomfång</span><span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, den nya agentiska verksamhetsmodellen</a>: Driving-team äger kundutfallen, från discovery till belägg</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Så bygger vi</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">koda funktioner<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Detta skifte flyttar product engineers från att koda funktioner en i taget till att designa de agentiska system som bygger dem — självförbättrande loopar som omvandlar avsikt till testad, fungerande mjukvara och verifierar varje ändring mot tester och specifikationer, medan product engineers ansvarar för testerna och värdeloopen.</p>
+            <p class="note">Vi slutar koda funktioner en i taget och designar i stället de agentiska system som bygger dem: specifikationer, kontext, skills och arbetsflöden som låter agenter omsätta avsikter i fungerande mjukvara, och som blir bättre för varje iteration.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-guiden</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">godkännandegrindar<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">inbyggda skyddsräcken<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="godkännandegrindar → inbyggda skyddsräcken">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Vi ersätter kvalitetskontroller som görs av grindvakter (QA-steg, granskningsköer, ändringsråd) med skyddsräcken inbyggda i våra agentiska system: tester, specifikationer och automatiska kontroller som varje ändring måste klara, och som ägs av oss, de som bygger produkten.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-guiden</a>: Trust-nivåerna, <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> och <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Så samarbetar vi</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">äga komponenter<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">samskapa helheten<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="äga komponenter → samskapa helheten">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">När varje team äger en komponent splittras arbetet upp i beroenden, överlämningar och integrationsmöten. I stället samskapar vi över hela produkten, med våra agenter och med varandra, och går dit det mest värdefulla arbetet finns när prioriteringarna ändras.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: flytande Driving-team äger tillsammans hela kunddomänen och går dit det mest värdefulla arbetet finns</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">viskleken<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">noll avstånd till användarna<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="viskleken → noll avstånd till användarna">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Detta skifte gör slut på viskleken via chefer som mellanhänder och på eran av ”IT i källaren” — och placerar product engineers på noll avstånd från kunderna och användarna, så att de själva, på nära håll, kan leva sig in i deras situation, analysera och syntetisera.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">räkna output<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">ta ansvar för resultat<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="räkna output → ta ansvar för resultat">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Detta skifte lyfter product engineers från att räkna output till att ta ansvar för hela värdeloopen — säkerställa verklig kundeffekt, experimentera och korrigera kursen allteftersom nya insikter kommer in.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">arbete följer människor<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">människor följer värde<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="arbete följer människor → människor följer värde">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Detta skifte organiserar arbetet kring värde i stället för kring befintliga roller och fasta teamgränser — product engineers går dit det mest värdefulla arbetet finns när prioriteringarna ändras, vilket håller hela organisationen anpassningsbar.</p>
+            <p class="note">Vi gör slut på viskleken via chefer som mellanhänder och på eran av ”IT i källaren”. Vi arbetar på noll avstånd till kunder och användare för att själva, utan mellanled, leva oss in i deras situation, analysera och syntetisera.<span class="learn-more"><span class="lm-label">Läs mer</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: Driving-team arbetar direkt med kunderna, inte via mellanhänder, och ser med egna ögon om utfallet faktiskt uppnåddes</span></p>
           </li>
         </ul>
       </div>
@@ -513,8 +527,8 @@
       <section class="sec" id="how-far">
         <h2>Hur långt ska du gå?</h2>
         <div class="prose">
-          <p>Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, och inte alla på samma djup. Vilka som spelar roll, och hur långt och hur snabbt du tar vart och ett, beror på hur djärvt din organisation vill förstärka sin konkurrensfördel.</p>
-          <p>Se över dina val allteftersom du lär dig. Så leder du agentic shift och får det att hända på dina villkor, till nytta för din verksamhet.</p>
+          <p>Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, och inte alla i samma utsträckning. Vilka som spelar roll, och hur långt och hur snabbt du driver vart och ett, beror på hur djärvt din organisation vill förstärka sin konkurrensfördel.</p>
+          <p>Se över dina val allteftersom du lär dig. Så leder du det agentiska skiftet och genomför det på dina villkor, till nytta för din verksamhet.</p>
         </div>
       </section>
 

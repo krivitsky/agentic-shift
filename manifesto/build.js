@@ -173,7 +173,17 @@ function term(c, i, key) {
 // right end, the note beside it. No numbers: the shifts are a set, not a
 // sequence — which ones an organization takes on, and how far, is its call.
 function rows(c) {
-  return c.shifts.map((s, i) => `          <li class="row">
+  return c.groups.map((g, gi) => `        <h3 class="group-title">${esc(g)}</h3>
+        <ul class="rows">
+${c.shifts.map((s, i) => [s, i]).filter(([s]) => s.group === gi).map(([s, i]) => row(c, s, i)).join('\n')}
+        </ul>`).join('\n');
+}
+
+const learnMore = (c, s) => (s.learnMore || [])
+  .map((x) => `<span class="learn-more"><span class="lm-label">${esc(c.ui.learnMore)}</span> ${x}</span>`).join('');
+
+function row(c, s, i) {
+  return `          <li class="row" id="${s.id}">
             <div class="row-main">
               <div class="ends">
                 <div class="from">${term(c, i, 'from')}</div>
@@ -186,8 +196,8 @@ function rows(c) {
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">${s.note}</p>
-          </li>`).join('\n');
+            <p class="note">${s.note}${learnMore(c, s)}</p>
+          </li>`;
 }
 
 function render(c) {
@@ -249,8 +259,16 @@ function pageMd(c, fmt, level) {
   L.push(`${h} ${fmt(c.shiftHead)}`, '');
   c.shiftIntro.forEach((x) => L.push(fmt(x), ''));
   L.push(`${h} ${fmt(c.ownHead)}`, '');
-  c.shifts.forEach((s, i) => L.push(`- **${s.from} → ${s.to}**${glossOf(c, i)} — ${fmt(s.note)}`));
-  L.push('', `${h} ${fmt(c.useHead)}`, '');
+  c.groups.forEach((g, gi) => {
+    L.push(`${h}# ${fmt(g)}`, '');
+    c.shifts.forEach((s, i) => {
+      if (s.group !== gi) return;
+      L.push(`- **${s.from} → ${s.to}**${glossOf(c, i)} — ${fmt(s.note)}`);
+      (s.learnMore || []).forEach((x) => L.push(`  - ${fmt(c.ui.learnMore)}: ${fmt(x)}`));
+    });
+    L.push('');
+  });
+  L.push(`${h} ${fmt(c.useHead)}`, '');
   c.use.forEach((x) => L.push(fmt(x), ''));
   while (L[L.length - 1] === '') L.pop();
   return L.join('\n');
@@ -333,6 +351,8 @@ function sitemap() {
 // shifts for the translations, and other sessions copy the shift list from the
 // README (2026-12-04: an orgtopologies draft quoted two retired shifts from it).
 // Throws if the page's structure changes, so these can't silently drift.
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
 function liveEn() {
   const rel = `public/${LIVE}/index.html`;
   const h = read(path.join(ROOT, rel));
@@ -341,16 +361,120 @@ function liveEn() {
   const sec = (id) => one(new RegExp(`<section class="sec" id="${id}">([\\s\\S]*?)</section>`), `#${id} section`);
   const why = sec('why-shift'), far = sec('how-far');
   const kicker = [...one(/<p class="kicker"[^>]*>([\s\S]*?)<\/p>/, 'kicker').matchAll(/<span class="kl">([\s\S]*?)<\/span>/g)].map((m) => m[1]).join(' ');
-  const shifts = [...h.matchAll(/<li class="row"[\s\S]*?<div class="from">([\s\S]*?)<\/div>\s*<div class="to">([\s\S]*?)<\/div>[\s\S]*?<p class="note">([\s\S]*?)<\/p>/g)]
-    .map((m) => ({ from: entities(m[1].trim()), to: entities(m[2].trim()), note: m[3].split('<span class="learn-more">')[0].trim() }));
+  const groups = [], shifts = [];
+  h.split('<h3 class="group-title">').slice(1).forEach((part, gi) => {
+    groups.push(entities(part.slice(0, part.indexOf('</h3>')).trim()));
+    for (const m of part.matchAll(/<li class="row"[\s\S]*?<div class="from">([\s\S]*?)<\/div>\s*<div class="to">([\s\S]*?)<\/div>[\s\S]*?<p class="note">([\s\S]*?)<\/p>/g)) {
+      const [note, ...lm] = m[3].split('<span class="learn-more">');
+      const from = entities(m[1].trim()), to = entities(m[2].trim());
+      shifts.push({ id: slug(`${from} ${to}`), group: gi, from, to, note: note.trim(),
+        learnMore: lm.map((x) => x.replace(/^<span class="lm-label">[^<]*<\/span>\s*/, '').replace(/<\/span>\s*$/, '').trim()) });
+    }
+  });
   const c = { ...en, hero: { ...en.hero, kicker },
     shiftHead: one(/id="why-shift">\s*<h2>([\s\S]*?)<\/h2>/, 'Why heading'), shiftIntro: paras(why),
-    ownHead: one(/<h2 id="own-head">([\s\S]*?)<\/h2>/, 'Own heading'), shifts,
+    ownHead: one(/<h2 id="own-head">([\s\S]*?)<\/h2>/, 'Own heading'), groups, shifts,
     useHead: one(/id="how-far">\s*<h2>([\s\S]*?)<\/h2>/, 'How far heading'), use: paras(far) };
   const rowCount = (h.match(/<li class="row"/g) || []).length;
   if (!shifts.length || shifts.length !== rowCount || !c.shiftIntro.length || !c.use.length)
     throw new Error(`liveEn: parsed ${shifts.length}/${rowCount} shifts, ${c.shiftIntro.length} intro and ${c.use.length} how-far paragraphs from ${rel}`);
   return c;
+}
+
+// ── en.json = the live page ───────────────────────────────────────────
+// The live version page is the English source; en.json is its copy for the
+// translations and their glosses. The fields below must match the page exactly,
+// or the build fails (2026-12-04: the 15 translations served the retired
+// October shift list for weeks because en.json stayed on v3 when v4 went live).
+// After editing English on the version page: node manifesto/build.js --sync-en,
+// then carry the change into all 15 content/<lang>.json files.
+const LIVE_FIELDS = ['shiftHead', 'shiftIntro', 'ownHead', 'groups', 'shifts', 'useHead', 'use'];
+function liveLabel() {
+  const m = read(path.join(ROOT, `public/${LIVE}/index.html`)).match(/<span class="lm-label">([^<]*)<\/span>/);
+  return m ? entities(m[1]) : en.ui.learnMore;
+}
+function syncEn() {
+  const live = liveEn();
+  const out = {};
+  for (const [k, v] of Object.entries(en)) {
+    if (k === 'hero') out.hero = { ...v, kicker: live.hero.kicker };
+    else if (k === 'ui') out.ui = { ...v, learnMore: liveLabel() };
+    else if (LIVE_FIELDS.includes(k)) out[k] = live[k];
+    else out[k] = v;
+    if (k === 'ownHead' && !('groups' in en)) out.groups = live.groups;
+  }
+  fs.writeFileSync(path.join(__dirname, 'content', 'en.json'), JSON.stringify(out, null, 2) + '\n');
+  console.log('en.json synced from', `public/${LIVE}/index.html`);
+}
+function liveDrift() {
+  const live = liveEn();
+  const out = LIVE_FIELDS.filter((k) => JSON.stringify(en[k]) !== JSON.stringify(live[k]))
+    .map((k) => `  en.json "${k}" differs from public/${LIVE}/index.html`);
+  if (en.hero.kicker !== live.hero.kicker) out.push('  en.json hero.kicker differs from the live page');
+  if (en.ui.learnMore !== liveLabel()) out.push('  en.json ui.learnMore differs from the live page');
+  return out;
+}
+if (process.argv.includes('--sync-en')) { syncEn(); process.exit(0); }
+
+// ── source hashes: which English each translation was made from ───────
+// Every locale stores, per translatable key, a short hash of the en.json text
+// it was translated from (`sourceHashes`). When English changes, exactly those
+// keys go stale in all 15 languages and the build (and so the pre-push gate)
+// fails, naming them (AK TG #30469: "so translations always get updated").
+// Fix: manifesto/translate-stale.sh re-translates only the stale keys, runs the
+// back-translation check, then stamps them with --stamp.
+//   node manifesto/build.js --stale [--json]       list stale keys per language
+//   node manifesto/build.js --stamp <lang|all> [key…]  record current English hashes
+const crypto = require('crypto');
+const hash = (v) => crypto.createHash('sha1').update(String(v)).digest('hex').slice(0, 10);
+function sourceKeys(c = en) {
+  const out = {};
+  Object.entries(c.meta || {}).forEach(([k, v]) => { out[`meta.${k}`] = v; });
+  out['hero.kicker'] = c.hero.kicker;
+  ['shiftHead', 'ownHead', 'useHead'].forEach((k) => { out[k] = c[k]; });
+  ['shiftIntro', 'groups', 'use'].forEach((k) => (c[k] || []).forEach((v, i) => { out[`${k}.${i}`] = v; }));
+  (c.shifts || []).forEach((s, i) => {
+    const id = (en.shifts[i] || s).id;
+    ['from', 'to', 'note'].forEach((f) => { out[`shifts.${id}.${f}`] = s[f]; });
+    (s.learnMore || []).forEach((v, j) => { out[`shifts.${id}.learnMore.${j}`] = v; });
+  });
+  Object.entries(c.foot || {}).forEach(([k, v]) => { out[`foot.${k}`] = v; });
+  Object.entries(c.ui || {}).forEach(([k, v]) => { out[`ui.${k}`] = v; });
+  return out;
+}
+function staleKeys() {
+  const want = Object.fromEntries(Object.entries(sourceKeys()).map(([k, v]) => [k, hash(v)]));
+  const out = {};
+  for (const l of LANGS.filter((x) => x !== 'en')) {
+    const have = all[l].sourceHashes || {};
+    const stale = Object.keys(want).filter((k) => have[k] !== want[k]);
+    if (stale.length) out[l] = stale;
+  }
+  return out;
+}
+if (process.argv.includes('--stale')) {
+  const st = staleKeys();
+  if (process.argv.includes('--json')) console.log(JSON.stringify(st, null, 2));
+  else Object.entries(st).forEach(([l, ks]) => console.log(`${l}: ${ks.join(' · ')}`));
+  process.exit(Object.keys(st).length ? 1 : 0);
+}
+if (process.argv.includes('--stamp')) {
+  const args = process.argv.slice(process.argv.indexOf('--stamp') + 1);
+  const langs = args[0] === 'all' ? LANGS.filter((x) => x !== 'en') : [args[0]];
+  const only = args.slice(1);
+  const want = sourceKeys();
+  for (const l of langs) {
+    if (!all[l] || l === 'en') throw new Error(`--stamp: unknown language ${l}`);
+    const file = path.join(__dirname, 'content', `${l}.json`);
+    const c = JSON.parse(read(file));
+    const prev = c.sourceHashes || {};
+    const next = {};
+    for (const [k, v] of Object.entries(want)) next[k] = (!only.length || only.includes(k)) ? hash(v) : prev[k];
+    c.sourceHashes = next;
+    fs.writeFileSync(file, JSON.stringify(c, null, 2) + '\n');
+    console.log(`${l}: stamped ${only.length || Object.keys(want).length} key(s)`);
+  }
+  process.exit(0);
 }
 
 // ── llms.txt manifesto block (between markers) ──
@@ -415,6 +539,22 @@ function parityDrift() {
     });
     // Length alone is not parity: a shift missing its `note`, or a Q&A missing
     // its answer, renders the string "undefined" and would otherwise pass.
+    if ([].concat(c.groups || []).length !== en.groups.length) gaps.push(`groups ${[].concat(c.groups || []).length}/${en.groups.length}`);
+    (c.groups || []).forEach((g, i) => { if (!filled(g)) gaps.push(`groups[${i}]`); });
+    // Same shifts, same order, same groups: ids are the English slug, so a
+    // reordered, dropped or retired shift fails here, not only a missing one.
+    (c.shifts || []).forEach((s, i) => {
+      const e = en.shifts[i] || {};
+      if (s.id !== e.id) gaps.push(`shifts[${i}].id "${s.id}" ≠ en "${e.id}"`);
+      if (s.group !== e.group) gaps.push(`shifts[${i}].group ${s.group} ≠ en ${e.group}`);
+      const n = [].concat(s.learnMore || []).length, want = [].concat(e.learnMore || []).length;
+      if (n !== want) gaps.push(`shifts[${i}].learnMore ${n}/${want}`);
+      (s.learnMore || []).forEach((x, j) => {
+        if (!filled(x)) gaps.push(`shifts[${i}].learnMore[${j}]`);
+        const hrefs = (h) => [...String(h).matchAll(/href="([^"]+)"/g)].map((m) => m[1]).join(' ');
+        if (hrefs(x) !== hrefs((e.learnMore || [])[j] || '')) gaps.push(`shifts[${i}].learnMore[${j}] links ≠ en`);
+      });
+    });
     [['shifts', ['from', 'to', 'note']]]
       .forEach(([k, fields]) => (c[k] || []).forEach((item, i) => {
         fields.filter((f) => !filled(item[f])).forEach((f) => gaps.push(`${k}[${i}].${f}`));
@@ -462,11 +602,16 @@ if (missing.length) {
   console.log(`\nNot built (no content/<lang>.json yet): ${missing.join(', ')}`);
 }
 
-const drift = parityDrift();
+const stale = staleKeys();
+const drift = [...liveDrift(), ...parityDrift(),
+  ...Object.entries(stale).map(([l, ks]) => `  ${l}: STALE (English changed since translated): ${ks.join(' · ')}`)];
 if (drift.length) {
   console.error(`\n✗ TRANSLATION DRIFT — en.json carries content these languages lack:\n${drift.join('\n')}\n`
-    + `\n  en.json is canonical: add the missing entries to manifesto/content/<lang>.json,\n`
-    + `  then rebuild. The pages above were still written — they are just incomplete.`);
+    + `\n  The live version page is the English source: if en.json differs from it, run\n`
+    + `  node manifesto/build.js --sync-en. en.json is canonical for the translations:\n`
+    + `  add the missing entries to manifesto/content/<lang>.json,\n`
+    + `  then rebuild. The pages above were still written — they are just incomplete.\n`
+    + (Object.keys(stale).length ? `\n  STALE keys: run manifesto/translate-stale.sh (re-translates only those keys in\n  ${Object.keys(stale).length} language(s), back-translation check, then stamps them).` : ''));
   process.exitCode = 1;
 } else {
   console.log(`\n✓ all ${LANGS.length - 1} translations match en.json`);

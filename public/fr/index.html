@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Agentic Shift — adoption réfléchie de l'IA</title>
-  <meta name="description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.">
-  <meta name="keywords" content="agentic shift, ingénierie produit agentique, agentic product engineering, agents IA, design organisationnel, ingénierie produit, Alexey Krivitsky">
+  <title>Agentic Shift — adoption réfléchie de l’IA</title>
+  <meta name="description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages que nous observons dans les organisations qui tirent un réel bénéfice de l’IA.">
+  <meta name="keywords" content="agentic shift, ingénierie produit agentique, agentic product engineering, agents IA, design organisationnel, ingénierie produit, Alexey Krivitsky, agentic engineering, professional agentic engineering">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -40,8 +40,8 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Agentic Shift">
-  <meta property="og:title" content="Agentic Shift — adoption réfléchie de l'IA">
-  <meta property="og:description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.">
+  <meta property="og:title" content="Agentic Shift — adoption réfléchie de l’IA">
+  <meta property="og:description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages que nous observons dans les organisations qui tirent un réel bénéfice de l’IA.">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://agenticshift.org/fr/">
   <meta property="og:image" content="https://agenticshift.org/images/og-shift-v6.png">
@@ -51,8 +51,8 @@
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Agentic Shift — adoption réfléchie de l'IA">
-  <meta name="twitter:description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.">
+  <meta name="twitter:title" content="Agentic Shift — adoption réfléchie de l’IA">
+  <meta name="twitter:description" content="La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages que nous observons dans les organisations qui tirent un réel bénéfice de l’IA.">
   <meta name="twitter:image" content="https://agenticshift.org/images/og-shift-v6.png">
 
   <!-- Structured data -->
@@ -62,7 +62,7 @@
     "@type": "Organization",
     "@id": "https://agenticshift.org/#org",
     "name": "Agentic Shift",
-    "description": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages des organisations qui tirent un réel parti de l'IA.",
+    "description": "La technologie est là. Mais nos organisations sont-elles conçues pour en tirer parti ? Les virages que nous observons dans les organisations qui tirent un réel bénéfice de l’IA.",
     "url": "https://agenticshift.org/fr/",
     "logo": "https://agenticshift.org/favicon-192x192.png",
     "sameAs": ["https://luma.com/agentic-shift", "https://github.com/krivitsky/agentic-shift"],
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -401,51 +408,55 @@
   <main>
     <div class="wrap">
       <section class="sec" id="why-shift">
-        <h2>Pourquoi ce virage ?</h2>
+        <h2>Pourquoi ce virage ?</h2>
         <div class="prose">
-          <p>Nous utilisons des outils d'IA tous les jours, et nous les apprécions. Mais l'IA est une technologie démocratisée : tout le monde y a accès, donc à elle seule elle ne donne d'avantage à personne. Elle amplifie ce qu'une organisation est déjà.</p>
-          <p>Le vrai travail revient donc aux dirigeants. Chaque organisation doit décider ce que le virage signifie pour elle : quel avantage elle veut amplifier, et comment ses structures, ses rôles et ses règles doivent évoluer pour y parvenir. Saupoudrer de l'IA sur de vieilles structures parce que les fournisseurs entretiennent le FOMO, ce n'est pas ce travail-là.</p>
-          <p>Et la refonte concerne les personnes, pas seulement les agents. Construire des harnesses pour l'IA, c'est la moitié du travail. L'autre moitié consiste à amplifier l'intelligence humaine : comment les personnes apprennent, jugent et décident quand les agents font une plus grande part du travail.</p>
-          <p>Voici les virages que nous observons dans les organisations qui tirent un réel bénéfice de l'IA. Chacun est une direction, pas une destination : jusqu'où aller, c'est à vous d'en décider.</p>
+          <p>Nous utilisons des outils d’IA tous les jours, et nous les apprécions. Mais l’IA est une technologie démocratisée : tout le monde y a accès, donc, à elle seule, elle ne procure d’avantage à personne. Elle amplifie ce qu’une organisation est déjà.</p>
+          <p>Le vrai travail revient donc aux dirigeants. Chaque organisation doit décider ce que le virage signifie pour elle : quel avantage elle veut amplifier, et comment ses structures, ses rôles et ses règles doivent évoluer pour y parvenir. Saupoudrer de l’IA sur de vieilles structures parce que les fournisseurs entretiennent le FOMO, ce n’est pas ce travail-là.</p>
+          <p>Et la refonte concerne les personnes, pas seulement les agents. Construire l’outillage qui encadre l’IA (son « harness »), c’est la moitié du travail. L’autre moitié consiste à amplifier l’intelligence humaine : comment les personnes apprennent, jugent et décident quand les agents font une plus grande part du travail.</p>
+          <p>Voici les virages que nous observons dans les organisations qui tirent un réel bénéfice de l’IA. Chacun est une direction, pas une destination : jusqu’où aller, c’est à vous d’en décider.</p>
         </div>
       </section>
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Votre virage</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Prenez en main votre virage</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Comment nous travaillons</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
-                <div class="from">spécialistes étroits<span class="gloss" lang="en">narrow specialists</span></div>
+                <div class="from">spécialistes cloisonnés<span class="gloss" lang="en">narrow specialists</span></div>
                 <div class="to">artisans complets<span class="gloss" lang="en">complete craftspeople</span></div>
               </div>
               <div class="fader" data-i="0">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="spécialistes étroits → artisans complets">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="spécialistes cloisonnés → artisans complets">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Ce virage permet aux ingénieurs produit de passer de spécialistes étroits, à la chaîne, à des artisans de bout en bout — l'IA comblant les manques de spécialité et offrant la montée en compétences nécessaire pour entrer dans de nouveaux domaines.</p>
+            <p class="note">Nous passons de spécialistes cloisonnés, façon chaîne de montage, à des artisans de bout en bout : l’IA pallie nos manques de compétences spécialisées et nous aide à aborder de nouveaux domaines.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://www.orgtopologies.com/mapping">Carte Org Topologies</a> : le mouvement horizontal, vers un éventail de compétences plus large</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">coordonner les dépendances<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">cocréation extrême<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">compter les livrables<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">porter les résultats<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="coordonner les dépendances → cocréation extrême">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="compter les livrables → porter les résultats">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Ce virage remplace la coordination de fragments par des passations et des réunions d'intégration : les artisans complets travaillent en flux avec leurs agents et entre eux, alternant travail concentré et regard commun sur l'ensemble du produit, qu'ils améliorent comme un tout.</p>
+            <p class="note">Nous cessons de compter les livrables et portons toute la boucle de valeur : nous garantissons un impact réel pour les clients, nous expérimentons et nous corrigeons le cap à mesure que les preuves arrivent.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://www.orgtopologies.com/mapping">Carte Org Topologies</a> : le mouvement vertical, vers un périmètre de travail plus large</span><span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, le nouveau modèle opérationnel agentique</a> : les équipes Driving portent les résultats clients, de la découverte jusqu’aux preuves</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Comment nous construisons</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">coder des fonctionnalités<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Ce virage fait passer les ingénieurs produit du codage des fonctionnalités une à une à la conception des systèmes agentiques qui les construisent — des boucles qui s'améliorent d'elles-mêmes, transforment l'intention en logiciel testé et opérationnel et vérifient chaque modification par rapport aux tests et aux spécifications, tandis que les ingénieurs produit sont responsables des tests et de la boucle de valeur.</p>
+            <p class="note">Nous cessons de coder les fonctionnalités une à une pour concevoir les systèmes agentiques qui les construisent : les spécifications, le contexte, les skills et les workflows qui permettent aux agents de transformer l’intention en logiciel opérationnel, et qui s’améliorent à chaque itération.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Guide PAPE</a> : <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">circuits de validation<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">garde-fous intégrés<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="circuits de validation → garde-fous intégrés">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Nous remplaçons les contrôles qualité confiés à des gardiens (étapes de QA, files de relecture, comités de changement) par des garde-fous intégrés à nos systèmes agentiques : des tests, des spécifications et des vérifications automatisées que chaque modification doit passer, et dont nous sommes responsables, nous qui construisons le produit.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Guide PAPE</a> : les niveaux Trust, <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> et <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Comment nous collaborons</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">se répartir les composants<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">cocréer l’ensemble<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="se répartir les composants → cocréer l’ensemble">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a> : des équipes Driving fluides partagent la responsabilité de tout le domaine client et vont là où le travail apporte le plus de valeur</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">le téléphone sans fil<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">distance zéro avec les utilisateurs<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="le téléphone sans fil → distance zéro avec les utilisateurs">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Ce virage met fin au téléphone sans fil via des managers intermédiaires et à l'ère de « l'informatique reléguée au sous-sol » — et place les ingénieurs produit à distance zéro des clients et des utilisateurs, pour faire preuve d'empathie, analyser et synthétiser de première main.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">compter la production<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">répondre des résultats<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="compter la production → répondre des résultats">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Ce virage élève les ingénieurs produit du comptage de la production à la responsabilité de la boucle de valeur complète — garantir un impact client réel, expérimenter et corriger le cap à mesure que les preuves arrivent.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">le travail suit les personnes<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">les personnes suivent la valeur<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="le travail suit les personnes → les personnes suivent la valeur">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Ce virage organise le travail autour de la valeur plutôt qu'autour des rôles existants et des frontières d'équipe figées — les ingénieurs produit vont là où se trouve le travail le plus précieux à mesure que les priorités évoluent, ce qui garde toute l'organisation adaptable.</p>
+            <p class="note">Nous mettons fin au téléphone sans fil par l’intermédiaire de managers-relais, et à l’ère de « l’informatique reléguée au sous-sol ». Nous travaillons à distance zéro avec les clients et les utilisateurs, pour faire preuve d’empathie, analyser et synthétiser de première main.<span class="learn-more"><span class="lm-label">En savoir plus</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a> : les équipes Driving travaillent directement avec les clients, sans intermédiaires, et constatent de première main si le résultat est bien là</span></p>
           </li>
         </ul>
       </div>
@@ -511,10 +525,10 @@
 
     <div class="wrap">
       <section class="sec" id="how-far">
-        <h2>Jusqu'où aller ?</h2>
+        <h2>Jusqu’où aller ?</h2>
         <div class="prose">
-          <p>Ces virages ne sont pas une liste de contrôle. Toutes les organisations n'ont pas besoin des six, ni de tous à la même profondeur. Lesquels comptent, et jusqu'où et à quel rythme vous poussez chacun, dépend de l'audace avec laquelle votre organisation veut amplifier son avantage concurrentiel.</p>
-          <p>Revoyez vos choix à mesure que vous apprenez. C'est ainsi que vous menez le virage agentique et le faites advenir à vos conditions, au bénéfice de votre entreprise.</p>
+          <p>Ces virages ne sont pas une liste de contrôle. Toutes les organisations n’ont pas besoin des six, ni de tous au même degré. Lesquels comptent, et jusqu’où et à quel rythme vous menez chacun, dépend de l’audace avec laquelle votre organisation veut amplifier son avantage concurrentiel.</p>
+          <p>Revoyez vos choix à mesure que vous apprenez. C’est ainsi que vous menez le virage agentique et le faites advenir à vos conditions, au bénéfice de votre entreprise.</p>
         </div>
       </section>
 

@@ -7,7 +7,7 @@
 
   <title>Agentic Shift — gennemtænkt AI-adoption</title>
   <meta name="description" content="Teknologien er her. Men er vores organisationer formet til at få gavn af den? De skift, vi ser i organisationer, der får reel gavn af AI.">
-  <meta name="keywords" content="agentic shift, agentic product engineering, agentisk produktudvikling, AI-agenter, organisationsdesign, product engineering, Alexey Krivitsky">
+  <meta name="keywords" content="agentic shift, agentic product engineering, agentisk produktudvikling, agentic engineering, AI-agenter, organisationsdesign, product engineering, professional agentic engineering, Alexey Krivitsky">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -406,46 +413,50 @@
           <p>Vi bruger AI-værktøjer hver dag, og vi kan godt lide dem. Men AI er en demokratiseret teknologi: alle har den, så i sig selv giver den ingen et forspring. Den forstærker det, en organisation allerede er.</p>
           <p>Dermed ligger det egentlige arbejde hos lederne. Hver organisation må beslutte, hvad skiftet betyder for den: hvilken fordel den vil forstærke, og hvordan dens strukturer, roller og regler skal ændre sig for at nå dertil. At drysse AI ud over gamle strukturer, fordi leverandører spreder FOMO, er ikke det arbejde.</p>
           <p>Og redesignet omfatter mennesker, ikke kun agenter. At bygge harnesses til AI er halvdelen af jobbet. Den anden halvdel er at forstærke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter, når agenter udfører mere af arbejdet.</p>
-          <p>Nedenfor er de skifter, vi ser i organisationer, der får reel gavn af AI. Hvert skifte er en retning, ikke en destination: hvor langt du tager det, er dit valg.</p>
+          <p>Nedenfor er de skift, vi ser i organisationer, der får reel gavn af AI. Hvert skift er en retning, ikke et mål: hvor langt du går med det, er dit valg.</p>
         </div>
       </section>
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Dit skifte</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Gør skiftet til dit eget</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Sådan arbejder vi</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
                 <div class="from">snævre specialister<span class="gloss" lang="en">narrow specialists</span></div>
-                <div class="to">end-to-end-håndværkere<span class="gloss" lang="en">complete craftspeople</span></div>
+                <div class="to">alsidige håndværkere<span class="gloss" lang="en">complete craftspeople</span></div>
               </div>
               <div class="fader" data-i="0">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="snævre specialister → end-to-end-håndværkere">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="snævre specialister → alsidige håndværkere">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dette skifte sætter product engineers i stand til at gå fra snævre samlebåndsspecialister til end-to-end-håndværkere — hvor AI udfylder specialisthullerne og hjælper med opkvalificering, når de går ind i nye domæner.</p>
+            <p class="note">Vi vokser fra snævre samlebåndsspecialister til end-to-end-håndværkere, mens AI udfylder specialisthullerne og hjælper os ind i nye domæner.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies-kortet</a>: den vandrette bevægelse, mod et bredere spænd af kompetencer</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">koordinere afhængigheder<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">ekstrem samskabelse<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">tælle output<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">eje resultater<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="koordinere afhængigheder → ekstrem samskabelse">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="tælle output → eje resultater">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dette skifte erstatter koordinering af fragmenter gennem overleveringer og integrationsmøder: end-to-end-håndværkere arbejder i flow med deres agenter og med hinanden, veksler mellem fokuseret arbejde og at se på hele produktet sammen og forbedrer det som helhed.</p>
+            <p class="note">Vi holder op med at tælle output og tager ejerskab for hele værdiloopet: vi sikrer reel effekt for kunderne, eksperimenterer og justerer kursen, efterhånden som evidensen kommer ind.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies-kortet</a>: den lodrette bevægelse, mod et bredere spænd af arbejde</span><span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, den nye agentiske driftsmodel</a>: Driving-teams ejer kunderesultaterne, fra discovery til evidens</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Sådan bygger vi</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">kode features<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dette skifte flytter product engineers fra at kode features én ad gangen til at designe de agentiske systemer, der bygger dem — selvforbedrende loops, der omsætter intention til testet, fungerende software og verificerer hver ændring mod tests og specifikationer, mens product engineers har ansvaret for testene og værdiloopet.</p>
+            <p class="note">Vi holder op med at kode features én ad gangen og designer i stedet de agentiske systemer, der bygger dem: de specifikationer, den kontekst, de skills og workflows, der lader agenter omsætte intention til fungerende software, og som bliver bedre for hver iteration.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-guiden</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">godkendelsesporte<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">indbyggede autoværn<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="godkendelsesporte → indbyggede autoværn">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med autoværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-guiden</a>: Trust-niveauerne, <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> og <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Sådan samarbejder vi</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">eje komponenter<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">samskabe helheden<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="eje komponenter → samskabe helheden">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Når hvert team ejer en komponent, splittes arbejdet op i afhængigheder, overleveringer og integrationsmøder. I stedet samskaber vi på tværs af hele produktet, med vores agenter og med hinanden, og flytter os derhen, hvor det mest værdifulde arbejde er, når prioriteterne ændrer sig.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: flydende Driving-teams ejer i fællesskab hele kundedomænet og flytter sig derhen, hvor det mest værdifulde arbejde er</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">hviskelegen<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">nul afstand til brugerne<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="hviskelegen → nul afstand til brugerne">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dette skifte gør en ende på hviskelegen gennem ledere som mellemmænd og på æraen med »IT i kælderen« — og placerer product engineers tæt på kunderne og brugerne, så de på første hånd kan sætte sig i deres sted, analysere og syntetisere.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">tælle output<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">tage ansvar for resultater<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="tælle output → tage ansvar for resultater">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Dette skifte løfter product engineers fra at tælle output til at tage ansvar for hele værdiloopet — sikre reel effekt for kunderne, eksperimentere og justere kursen, efterhånden som ny indsigt kommer ind.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">arbejde følger mennesker<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">mennesker følger værdi<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="arbejde følger mennesker → mennesker følger værdi">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Dette skifte organiserer arbejdet om værdi i stedet for om eksisterende roller og faste teamgrænser — product engineers bevæger sig derhen, hvor det mest værdifulde arbejde er, når prioriteterne ændrer sig, og det holder hele organisationen omstillingsparat.</p>
+            <p class="note">Vi gør en ende på hviskelegen gennem ledere som mellemmænd og på æraen med »IT i kælderen«. Vi arbejder på nul afstand til kunder og brugere for at sætte os i deres sted, analysere og syntetisere på første hånd.<span class="learn-more"><span class="lm-label">Læs mere</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: Driving-teams arbejder direkte med kunderne, ikke gennem mellemmænd, og ser på første hånd, om resultatet faktisk indtraf</span></p>
           </li>
         </ul>
       </div>
@@ -514,7 +528,7 @@
         <h2>Hvor langt skal du gå?</h2>
         <div class="prose">
           <p>Disse skift er ikke en tjekliste. Ikke alle organisationer har brug for alle seks, og ikke alle i samme dybde. Hvilke der betyder noget, og hvor langt og hvor hurtigt du går med hvert enkelt, afhænger af, hvor modigt din organisation vil forstærke sin konkurrencefordel.</p>
-          <p>Revurder dine valg, efterhånden som du lærer. Sådan leder du agentic shift og får det til at ske på dine præmisser, til gavn for din forretning.</p>
+          <p>Revurder dine valg, efterhånden som du lærer. Sådan leder du det agentiske skift og får det til at ske på dine præmisser, til gavn for din forretning.</p>
         </div>
       </section>
 

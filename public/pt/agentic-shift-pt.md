@@ -4,22 +4,37 @@ _A tecnologia chegou. Mas as nossas organizações estão moldadas para tirar pa
 
 ## Porquê mudar?
 
-Usamos ferramentas de IA todos os dias, e gostamos delas. Mas a IA é uma tecnologia democratizada: toda a gente a tem, pelo que, por si só, não dá vantagem a ninguém. Amplifica aquilo que uma organização já é.
+Usamos ferramentas de IA todos os dias e gostamos delas. Mas a IA é uma tecnologia democratizada: toda a gente a tem, pelo que, por si só, não dá vantagem a ninguém. Amplifica aquilo que uma organização já é.
 
 Isso coloca o verdadeiro trabalho nas mãos dos líderes. Cada organização tem de decidir o que a mudança significa para si: que vantagem quer amplificar e como as suas estruturas, papéis e regras têm de mudar para lá chegar. Polvilhar IA sobre estruturas antigas porque os fornecedores espalham FOMO não é esse trabalho.
 
 E o redesenho abrange as pessoas, não só os agentes. Construir harnesses para a IA é metade do trabalho. A outra metade é amplificar a inteligência humana: como as pessoas aprendem, avaliam e decidem quando os agentes fazem uma parte maior do trabalho.
 
-Seguem-se as mudanças que vemos nas organizações que tiram benefício real da IA. Cada uma é uma direção, não um destino: até onde a levar é decisão sua.
+Seguem-se as mudanças que vemos nas organizações que tiram verdadeiro partido da IA. Cada uma é uma direção, não um destino: até onde a levar é decisão sua.
 
-## A sua mudança
+## Assuma a sua mudança
 
-- **especialistas de nicho → artesãos completos** (narrow specialists → complete craftspeople) — Esta mudança permite que os engenheiros de produto deixem de ser especialistas estreitos, de linha de montagem, e passem a artesãos de ponta a ponta — com a IA a preencher as lacunas de especialidade e a oferecer requalificação para entrar em novos domínios.
-- **coordenar dependências → cocriação extrema** (coordinating dependencies → extreme cocreation) — Esta mudança substitui a coordenação de fragmentos através de passagens de trabalho e reuniões de integração: os artesãos completos trabalham em fluxo com os seus agentes e uns com os outros, alternando entre o trabalho concentrado e o olhar conjunto sobre o produto inteiro, melhorando-o como um todo.
-- **programar funcionalidades → desenhar sistemas agênticos** (coding features → designing agentic systems) — Esta mudança leva os engenheiros de produto a deixarem de programar funcionalidades uma a uma e a passarem a desenhar os sistemas agênticos que as constroem — ciclos que se aprimoram a si próprios, transformam a intenção em software testado e em funcionamento e confrontam cada alteração com os testes e as especificações, enquanto os engenheiros de produto assumem os testes e o ciclo de valor.
-- **comunicação indireta → distância zero dos utilizadores** (the telephone game → zero distance to users) — Esta mudança acaba com a comunicação indireta por meio de gestores intermediários e com a era da «TI fechada na cave» — e coloca os engenheiros de produto em distância zero dos clientes e utilizadores, para compreender, analisar e sintetizar necessidades diretamente da fonte.
-- **contar a produção → assumir resultados** (counting output → owning outcomes) — Esta mudança eleva os engenheiros de produto de contarem a produção a assumirem o ciclo de valor completo — garantindo um impacto real nos clientes, experimentando e corrigindo o rumo à medida que surgem as evidências.
-- **o trabalho segue as pessoas → as pessoas seguem o valor** (work follows people → people follow value) — Esta mudança organiza o trabalho em torno do valor, em vez de em torno dos papéis existentes e das fronteiras rígidas de equipa — os engenheiros de produto deslocam-se para onde está o trabalho mais valioso à medida que as prioridades se alteram, o que mantém toda a organização adaptável.
+### Como trabalhamos
+
+- **especialistas de nicho → artesãos completos** (narrow specialists → complete craftspeople) — Evoluímos de especialistas de âmbito restrito, de linha de montagem, para artesãos de ponta a ponta, com a IA a preencher as lacunas de especialidade e a ajudar-nos a entrar em novos domínios.
+  - Saber mais: [Mapa Org Topologies](https://www.orgtopologies.com/mapping): o movimento horizontal, rumo a um leque mais amplo de competências
+- **contar entregas → assumir resultados** (counting output → owning outcomes) — Deixamos de contar entregas e assumimos o ciclo de valor completo: garantimos um impacto real nos clientes, experimentamos e corrigimos o rumo à medida que surgem as evidências.
+  - Saber mais: [Mapa Org Topologies](https://www.orgtopologies.com/mapping): o movimento vertical, rumo a um âmbito de trabalho mais amplo
+  - Saber mais: [Outcome Agency, o novo modelo operacional agêntico](https://outcomeagency.org/#driving-team): as equipas Driving assumem os resultados dos clientes, da descoberta às evidências
+
+### Como construímos
+
+- **programar funcionalidades → desenhar sistemas agênticos** (coding features → designing agentic systems) — Deixamos de programar funcionalidades uma a uma e desenhamos os sistemas agênticos que as constroem: as especificações, o contexto, as skills e os fluxos de trabalho que permitem aos agentes transformar a intenção em software a funcionar, e que melhoram a cada iteração.
+  - Saber mais: [Guia PAPE](https://agenticengineering.guide/): [T2 Plan](https://agenticengineering.guide/tier-2) → [T5 Orchestrate](https://agenticengineering.guide/tier-5) → [T6 Supervise](https://agenticengineering.guide/tier-6)
+- **barreiras de aprovação → guardrails integrados** (approval gates → built-in guardrails) — Substituímos as verificações de qualidade a cargo de guardiões (fases de QA, filas de revisão, comités de aprovação de alterações) por guardrails incorporados diretamente nos nossos sistemas agênticos: testes, especificações e verificações automatizadas em que cada alteração tem de passar, e que são responsabilidade nossa, de quem constrói o produto.
+  - Saber mais: [Guia PAPE](https://agenticengineering.guide/): os níveis Trust, [T3 Verify](https://agenticengineering.guide/tier-3) e [T4 Enforce](https://agenticengineering.guide/tier-4)
+
+### Como colaboramos
+
+- **ser dono de componentes → cocriar o todo** (owning components → cocreating the whole) — Quando cada equipa é dona de um componente, o trabalho parte-se em dependências, passagens de testemunho e reuniões de integração. Em vez disso, cocriamos o produto como um todo com os nossos agentes e uns com os outros, e deslocamo-nos para onde está o trabalho mais valioso à medida que as prioridades mudam.
+  - Saber mais: [Outcome Agency](https://outcomeagency.org/#co-creation): equipas Driving fluidas partilham a responsabilidade por todo o domínio do cliente e deslocam-se para onde está o trabalho mais valioso
+- **comunicação indireta → distância zero dos utilizadores** (the telephone game → zero distance to users) — Acabamos com a comunicação indireta por meio de gestores intermediários e com a era da «TI fechada na cave». Trabalhamos em distância zero dos clientes e utilizadores, para compreender, analisar e sintetizar necessidades diretamente da fonte.
+  - Saber mais: [Outcome Agency](https://outcomeagency.org/#direct-customer-contact): as equipas Driving trabalham diretamente com os clientes, sem intermediários, e veem em primeira mão se o resultado foi alcançado
 
 ## Até onde ir?
 

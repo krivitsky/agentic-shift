@@ -7,7 +7,7 @@
 
   <title>Agentic Shift — продуманное внедрение ИИ</title>
   <meta name="description" content="Технология уже здесь. Но устроены ли наши организации так, чтобы извлечь из неё пользу? Сдвиги, которые мы видим в организациях, получающих реальную пользу от ИИ.">
-  <meta name="keywords" content="agentic shift, агентная продуктовая инженерия, agentic product engineering, ИИ-агенты, организационный дизайн, продуктовая инженерия, Alexey Krivitsky">
+  <meta name="keywords" content="agentic shift, агентная продуктовая инженерия, agentic product engineering, ИИ-агенты, организационный дизайн, продуктовая инженерия, Alexey Krivitsky, agentic engineering, агентная инженерия, professional agentic engineering">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -405,17 +412,18 @@
         <div class="prose">
           <p>Мы каждый день пользуемся инструментами ИИ, и нам это нравится. Но ИИ — демократизированная технология: он есть у всех, так что сам по себе никому не даёт преимущества. Он усиливает то, чем организация уже является.</p>
           <p>Поэтому настоящая работа ложится на лидеров. Каждая организация должна решить, что сдвиг значит именно для неё: какое преимущество она хочет усилить и как должны измениться её структуры, роли и правила, чтобы этого достичь. Рассыпать ИИ поверх старых структур, потому что вендоры раздувают FOMO, — это не та работа.</p>
-          <p>И перепроектирование касается людей, а не только агентов. Строить для ИИ обвязку (harnesses) — половина работы. Другая половина — усиливать человеческий интеллект: как люди учатся, оценивают и принимают решения, когда агенты берут на себя бо́льшую часть работы.</p>
+          <p>И перепроектирование касается людей, а не только агентов. Строить для ИИ обвязку (harnesses) — половина работы. Другая половина — усиливать человеческий интеллект: как люди учатся, оценивают и принимают решения, когда агенты берут на себя всё больше работы.</p>
           <p>Ниже — сдвиги, которые мы видим в организациях, получающих от ИИ реальную пользу. Каждый из них — направление, а не пункт назначения: насколько далеко идти, решаете вы.</p>
         </div>
       </section>
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Ваш сдвиг</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Сдвиг — в ваших руках</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Как мы работаем</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
                 <div class="from">узкие специалисты<span class="gloss" lang="en">narrow specialists</span></div>
@@ -428,24 +436,27 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Этот сдвиг даёт продуктовым инженерам возможность перейти от узких конвейерных специалистов к мастерам, ведущим дело от начала до конца, — где ИИ закрывает пробелы в специализациях и предлагает обучение для входа в новые домены.</p>
+            <p class="note">Из узких специалистов конвейерного типа мы вырастаем в мастеров полного цикла: ИИ закрывает пробелы в специализациях и помогает нам осваивать новые области.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://www.orgtopologies.com/mapping">Карта Org Topologies</a>: движение по горизонтали — к более широкому набору навыков</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">координация зависимостей<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">экстремальное сотворчество<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">подсчёт выработки<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">владение результатами<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="координация зависимостей → экстремальное сотворчество">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="подсчёт выработки → владение результатами">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Этот сдвиг заменяет координацию фрагментов через передачи работы и интеграционные встречи: мастера полного цикла работают в потоке со своими агентами и друг с другом, чередуя сосредоточенную работу и совместный взгляд на весь продукт, и улучшают его как целое.</p>
+            <p class="note">Мы перестаём считать выработку и берём на себя весь замкнутый цикл ценности: добиваемся реального эффекта для клиентов, экспериментируем и корректируем курс по мере появления новых фактов.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://www.orgtopologies.com/mapping">Карта Org Topologies</a>: движение по вертикали — к более широкому охвату работы</span><span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, новая агентная операционная модель</a>: Driving-команды отвечают за результаты для клиентов — от исследования (discovery) до подтверждения фактами</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Как мы строим</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">программирование фич<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Этот сдвиг переводит продуктовых инженеров от программирования фич по одной к проектированию агентных систем, которые их строят, — самосовершенствующихся циклов, которые превращают замысел в протестированное, работающее программное обеспечение и проверяют каждое изменение на соответствие тестам и спецификациям, тогда как продуктовые инженеры владеют тестами и циклом ценности.</p>
+            <p class="note">Мы перестаём программировать фичи одну за другой и проектируем агентные системы, которые их создают: спецификации, контекст, навыки (skills) и рабочие процессы, с помощью которых агенты превращают замысел в работающий софт и которые улучшаются с каждой итерацией.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Руководство PAPE</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">этапы согласования<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">встроенные предохранители<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="этапы согласования → встроенные предохранители">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Проверки качества силами отдельных контролёров (этапы QA, очереди на ревью, комитеты по изменениям) мы заменяем предохранителями, встроенными в наши агентные системы: тестами, спецификациями и автоматическими проверками, которые должно пройти каждое изменение и за которые отвечаем мы — люди, создающие продукт.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Руководство PAPE</a>: уровни Trust — <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> и <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Как мы сотрудничаем</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">владение компонентами<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">совместное создание целого<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="владение компонентами → совместное создание целого">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Когда каждая команда владеет своим компонентом, работа распадается на зависимости, передачи между командами и интеграционные встречи. Вместо этого мы вместе создаём весь продукт — с нашими агентами и друг с другом — и, когда меняются приоритеты, переходим туда, где сейчас самая ценная работа.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: гибкие Driving-команды совместно владеют всей клиентской областью и переходят туда, где самая ценная работа</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">испорченный телефон<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">нулевая дистанция до пользователей<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="испорченный телефон → нулевая дистанция до пользователей">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Этот сдвиг кладёт конец испорченному телефону через менеджеров-посредников и эпохе «ИТ, сидящего в подвале» — и ставит продуктовых инженеров на нулевую дистанцию до клиентов и пользователей, чтобы сопереживать, анализировать и синтезировать из первых рук.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">подсчёт объёма<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">владение результатами<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="подсчёт объёма → владение результатами">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Этот сдвиг поднимает продуктовых инженеров от подсчёта объёма сделанного до владения полным циклом ценности — обеспечивать реальное влияние на клиентов, экспериментировать и корректировать курс по мере появления новых данных.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">работа идёт за людьми<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">люди идут за ценностью<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="работа идёт за людьми → люди идут за ценностью">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Этот сдвиг организует работу вокруг ценности, а не вокруг существующих ролей и статичных границ команд, — продуктовые инженеры переходят туда, где сейчас самая ценная работа, когда меняются приоритеты, и это сохраняет адаптивность всей организации.</p>
+            <p class="note">Мы прекращаем игру в испорченный телефон через менеджеров-посредников и заканчиваем эпоху «айтишников в подвале». Мы работаем на нулевой дистанции с клиентами и пользователями, чтобы напрямую, без посредников, вникать в их потребности, сопереживать им, анализировать и синтезировать.<span class="learn-more"><span class="lm-label">Подробнее</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: Driving-команды работают с клиентами напрямую, а не через посредников, и своими глазами видят, достигнут ли результат</span></p>
           </li>
         </ul>
       </div>
@@ -514,7 +528,7 @@
         <h2>Насколько далеко идти?</h2>
         <div class="prose">
           <p>Эти сдвиги — не чек-лист. Не каждой организации нужны все шесть, и не все в одинаковой степени. Какие из них важны и насколько далеко и быстро вы зайдёте в каждом, зависит от того, насколько смело ваша организация хочет усилить своё конкурентное преимущество.</p>
-          <p>Пересматривайте свой выбор по мере того, как учитесь. Так вы возглавляете Agentic Shift и осуществляете его на собственных условиях — на благо вашего бизнеса.</p>
+          <p>Пересматривайте свой выбор по мере того, как учитесь. Так вы возглавляете свой сдвиг и проводите его на собственных условиях — на благо вашего бизнеса.</p>
         </div>
       </section>
 

@@ -4,11 +4,11 @@
   "dir": "/pl/",
   "meta": {
     "title": "Agentic Shift — przemyślane wdrażanie AI",
-    "description": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
-    "keywords": "agentic shift, agentic product engineering, agentowa inżynieria produktu, agenci AI, projektowanie organizacji, inżynieria produktu, Alexey Krivitsky",
+    "description": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści.",
+    "keywords": "agentic shift, agentic product engineering, agentowa inżynieria produktu, agenci AI, projektowanie organizacji, inżynieria produktu, Alexey Krivitsky, agentic engineering, agentowa inżynieria, professional agentic engineering",
     "ogTitle": "Agentic Shift — przemyślane wdrażanie AI",
-    "ogDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
-    "schemaDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach naprawdę korzystających z AI.",
+    "ogDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści.",
+    "schemaDescription": "Technologia już tu jest. Ale czy nasze organizacje są ukształtowane tak, by z niej skorzystać? Zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści.",
     "llmsTitle": "Agentic Shift — wersja do odczytu maszynowego (LLM)"
   },
   "hero": {
@@ -20,46 +20,82 @@
   "shiftIntro": [
     "Codziennie korzystamy z narzędzi AI i lubimy je. Ale AI to technologia zdemokratyzowana: ma ją każdy, więc sama w sobie nikomu nie daje przewagi. Wzmacnia to, czym organizacja już jest.",
     "Prawdziwa praca spada więc na liderów. Każda organizacja musi zdecydować, co zmiana oznacza właśnie dla niej: jaką przewagę chce wzmocnić i jak muszą zmienić się jej struktury, role i zasady, żeby tam dotrzeć. Posypywanie starych struktur sztuczną inteligencją, bo dostawcy sieją FOMO, to nie jest ta praca.",
-    "A przeprojektowanie obejmuje ludzi, nie tylko agentów. Budowanie harnessów dla AI to połowa pracy. Druga połowa to wzmacnianie ludzkiej inteligencji: jak ludzie się uczą, oceniają i decydują, gdy agenci wykonują większą część pracy.",
-    "Poniżej opisujemy zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści. Każda z nich to kierunek, nie cel: jak daleko pójść, decydujesz ty."
+    "A przeprojektowanie obejmuje ludzi, nie tylko agentów. Budowanie harnessów dla AI to połowa pracy. Druga połowa to wzmacnianie ludzkiej inteligencji: jak ludzie się uczą, oceniają i decydują, gdy agenci wykonują coraz większą część pracy.",
+    "Poniżej opisujemy zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści. Każda z nich to kierunek, nie cel: o tym, jak daleko pójść, decydujesz ty."
   ],
-  "ownHead": "Twoja zmiana",
+  "ownHead": "Weź zmianę w swoje ręce",
+  "groups": [
+    "Jak pracujemy",
+    "Jak budujemy",
+    "Jak współpracujemy"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "wąscy specjaliści",
       "to": "rzemieślnicy pełnego cyklu",
-      "note": "Ta zmiana umożliwia inżynierom produktu przejście od roli wąskich specjalistów z linii montażowej do rzemieślników pełnego cyklu — przy czym AI wypełnia luki specjalistyczne i wspiera podnoszenie kompetencji przy wchodzeniu w nowe domeny."
+      "note": "Z wąskich specjalistów pracujących jak przy linii montażowej wyrastamy na rzemieślników pełnego cyklu (end-to-end): AI wypełnia luki w specjalistycznej wiedzy i pomaga nam wchodzić w nowe domeny.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mapa Org Topologies</a>: ruch w poziomie, w stronę szerszego zakresu umiejętności"
+      ]
     },
     {
-      "from": "koordynacja zależności",
-      "to": "ekstremalne współtworzenie",
-      "note": "Ta zmiana zastępuje koordynowanie fragmentów przez przekazania i spotkania integracyjne: rzemieślnicy pełnego cyklu pracują we flow ze swoimi agentami i ze sobą nawzajem, przeplatając skupioną pracę ze wspólnym spojrzeniem na cały produkt i ulepszając go jako całość."
-    },
-    {
-      "from": "kodowanie funkcji",
-      "to": "projektowanie systemów agentowych",
-      "note": "Ta zmiana przeprowadza inżynierów produktu od kodowania funkcji jedna po drugiej do projektowania systemów agentowych, które je budują — samodoskonalących się pętli, które zamieniają intencję w przetestowane, działające oprogramowanie i weryfikują każdą zmianę względem testów i specyfikacji, podczas gdy inżynierowie produktu odpowiadają za testy i pętlę wartości."
-    },
-    {
-      "from": "głuchy telefon",
-      "to": "zero dystansu do użytkowników",
-      "note": "Ta zmiana kończy z głuchym telefonem przez menedżerów-pośredników i z erą „IT siedzącego w piwnicy” — inżynierowie produktu pracują bezpośrednio przy klientach i użytkownikach, by z pierwszej ręki wczuwać się w ich sytuację, analizować i syntetyzować."
-    },
-    {
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
       "from": "liczenie outputu",
       "to": "odpowiedzialność za rezultaty",
-      "note": "Ta zmiana podnosi inżynierów produktu od liczenia outputu do odpowiedzialności za całą pętlę wartości — zapewniania realnego wpływu na klientów, eksperymentowania i korygowania kursu w miarę napływu nowych danych."
+      "note": "Przestajemy liczyć output i bierzemy odpowiedzialność za całą pętlę wartości: zapewniamy realny wpływ na klientów, eksperymentujemy i korygujemy kurs w miarę napływu dowodów.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Mapa Org Topologies</a>: ruch w pionie, w stronę szerszego zakresu pracy",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, nowy agentowy model operacyjny</a>: zespoły Driving odpowiadają za rezultaty dla klientów, od odkrywania potrzeb (discovery) po dowody"
+      ]
     },
     {
-      "from": "praca idzie za ludźmi",
-      "to": "ludzie idą za wartością",
-      "note": "Ta zmiana organizuje pracę wokół wartości zamiast wokół istniejących ról i sztywnych granic zespołów — inżynierowie produktu przechodzą tam, gdzie jest najcenniejsza praca, gdy przesuwają się priorytety, dzięki czemu cała organizacja pozostaje zdolna do adaptacji."
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
+      "from": "kodowanie funkcjonalności",
+      "to": "projektowanie systemów agentowych",
+      "note": "Przestajemy kodować funkcjonalności jedną po drugiej i projektujemy systemy agentowe, które je budują: specyfikacje, kontekst, umiejętności (skills) i przepływy pracy, dzięki którym agenci zamieniają intencję w działające oprogramowanie i które doskonalą się z każdą iteracją.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Przewodnik PAPE</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
+    },
+    {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "bramki zatwierdzeń",
+      "to": "wbudowane zabezpieczenia",
+      "note": "Kontrole jakości w rękach strażników bramek (etapy QA, kolejki przeglądów, komitety zmian) zastępujemy zabezpieczeniami wbudowanymi w nasze systemy agentowe: testami, specyfikacjami i automatycznymi kontrolami, przez które musi przejść każda zmiana i za które odpowiadamy my, ludzie budujący produkt.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">Przewodnik PAPE</a>: poziomy Trust, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> i <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "własność komponentów",
+      "to": "współtworzenie całości",
+      "note": "Gdy każdy zespół jest właścicielem jednego komponentu, praca rozpada się na zależności, przekazania i spotkania w sprawie integracji. Zamiast tego współtworzymy cały produkt z naszymi agentami i ze sobą nawzajem, a gdy zmieniają się priorytety, przechodzimy tam, gdzie jest najcenniejsza praca.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: zespoły Driving o płynnym składzie wspólnie odpowiadają za całą domenę klienta i przechodzą tam, gdzie jest najcenniejsza praca"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
+      "from": "głuchy telefon",
+      "to": "zero dystansu do użytkowników",
+      "note": "Kończymy z głuchym telefonem, w którym pośredniczą menedżerowie, i z erą „IT siedzącego w piwnicy”. Pracujemy z klientami i użytkownikami bez dystansu, by z pierwszej ręki wczuwać się w ich sytuację, analizować i syntetyzować.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: zespoły Driving pracują z klientami bezpośrednio, nie przez pośredników, i na własne oczy widzą, czy rezultat został osiągnięty"
+      ]
     }
   ],
   "useHead": "Jak daleko iść?",
   "use": [
-    "Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko pójdziesz z każdą, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.",
-    "Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift i przeprowadzasz go na własnych warunkach, z korzyścią dla swojej firmy."
+    "Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko posuniesz się w każdej z nich, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.",
+    "Wracaj do swoich wyborów w miarę, jak się uczysz. Tak prowadzisz swoją zmianę i przeprowadzasz ją na własnych warunkach, z korzyścią dla swojej firmy."
   ],
   "foot": {
     "by": "Stworzone i rozwijane przez"
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Pobierz jako Markdown",
     "themeToLight": "Przełącz na jasny motyw",
-    "themeToDark": "Przełącz na ciemny motyw"
+    "themeToDark": "Przełącz na ciemny motyw",
+    "learnMore": "Dowiedz się więcej"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

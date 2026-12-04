@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Agentic Shift — 思慮深い AI 導入</title>
+  <title>Agentic Shift — 考え抜いた AI 導入</title>
   <meta name="description" content="テクノロジーはすでに到来しました。しかし、私たちの組織は、その恩恵を受けられる形になっているでしょうか。AI から本当の恩恵を得ている組織に見られるシフト。">
-  <meta name="keywords" content="agentic shift, エージェンティック・プロダクトエンジニアリング, agentic product engineering, AIエージェント, 組織デザイン, プロダクトエンジニアリング, Alexey Krivitsky">
+  <meta name="keywords" content="agentic shift, エージェンティック・プロダクトエンジニアリング, agentic product engineering, AIエージェント, 組織デザイン, プロダクトエンジニアリング, agentic engineering, エージェンティック・エンジニアリング, professional agentic engineering, Alexey Krivitsky">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -40,7 +40,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Agentic Shift">
-  <meta property="og:title" content="Agentic Shift — 思慮深い AI 導入">
+  <meta property="og:title" content="Agentic Shift — 考え抜いた AI 導入">
   <meta property="og:description" content="テクノロジーはすでに到来しました。しかし、私たちの組織は、その恩恵を受けられる形になっているでしょうか。AI から本当の恩恵を得ている組織に見られるシフト。">
   <meta property="og:locale" content="ja_JP">
   <meta property="og:url" content="https://agenticshift.org/ja/">
@@ -51,7 +51,7 @@
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Agentic Shift — 思慮深い AI 導入">
+  <meta name="twitter:title" content="Agentic Shift — 考え抜いた AI 導入">
   <meta name="twitter:description" content="テクノロジーはすでに到来しました。しかし、私たちの組織は、その恩恵を受けられる形になっているでしょうか。AI から本当の恩恵を得ている組織に見られるシフト。">
   <meta name="twitter:image" content="https://agenticshift.org/images/og-shift-v6.png">
 
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -404,9 +411,9 @@
         <h2>なぜシフトするのか？</h2>
         <div class="prose">
           <p>私たちは AI ツールを毎日使い、楽しんでいます。しかし AI は民主化された技術です。誰もが持っているので、それだけでは誰にも優位をもたらしません。AI は、組織のありのままの姿を増幅します。</p>
-          <p>だからこそ、本当の仕事はリーダーにかかっています。どの組織も、このシフトが自分たちにとって何を意味するのかを決めなければなりません。どの優位を増幅したいのか、そしてそこに到達するために構造、役割、ルールをどう変える必要があるのか。ベンダーが FOMO を広めているからといって古い構造に AI をふりかけることは、その仕事ではありません。</p>
-          <p>そして再設計の対象はエージェントだけでなく、人にも及びます。AI のためのハーネスをつくるのは仕事の半分です。残りの半分は人間の知性を増幅すること、つまりエージェントが仕事の多くを担うようになったとき、人がどう学び、判断し、意思決定するかです。</p>
-          <p>以下は、AI から本当の恩恵を得ている組織で私たちが目にしているシフトです。それぞれは目的地ではなく方向です。どこまで進めるかは、あなたが決めることです。</p>
+          <p>だからこそ、本当の仕事はリーダーにかかっています。どの組織も、このシフトが自分たちにとって何を意味するのかを決めなければなりません。どの優位を増幅したいのか、そしてそこに到達するために構造、役割、ルールをどう変える必要があるのか。ベンダーが「取り残される不安（FOMO）」をあおるからといって、古い構造に AI を表面的に付け足すことは、その仕事ではありません。</p>
+          <p>そして再設計は、エージェントにとどまらず人にも及びます。AI のためのハーネスをつくるのは仕事の半分です。残りの半分は人間の知性を増幅すること、つまりエージェントがより多くの仕事を担うようになったとき、人がどう学び、判断し、意思決定するかです。</p>
+          <p>以下は、AI から本当の恩恵を得ている組織で私たちが目にしているシフトです。どれも向かう方向を示すもので、到達点は決まっていません。どこまで進めるかは、あなたが決めることです。</p>
         </div>
       </section>
     </div>
@@ -414,96 +421,103 @@
     <section id="own-your-shift" aria-labelledby="own-head">
       <div class="band"><div class="wrap"><h2 id="own-head">シフトを自分のものに</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">どう働くか</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
-                <div class="from">狭い専門家<span class="gloss" lang="en">narrow specialists</span></div>
+                <div class="from">特化型の専門家<span class="gloss" lang="en">narrow specialists</span></div>
                 <div class="to">全体を担う職人<span class="gloss" lang="en">complete craftspeople</span></div>
               </div>
               <div class="fader" data-i="0">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="狭い専門家 → 全体を担う職人">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="特化型の専門家 → 全体を担う職人">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">このシフトは、プロダクトエンジニアが、流れ作業のなかの狭い専門家から、端から端まで担う職人へと移れるようにします——AI が専門性の空白を埋め、新しい領域に踏み込むための学びを支えます。</p>
+            <p class="note">私たちは、流れ作業の一工程に特化した専門家から、エンドツーエンドを担う職人へと成長します。専門性の空白は AI が埋め、新しい領域に踏み込む手助けもしてくれます。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies マップ</a>：横方向の移動。より幅広いスキルへ向かう</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">依存関係の調整<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">徹底した共創<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">アウトプットを数える<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">アウトカムを担う<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="依存関係の調整 → 徹底した共創">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="アウトプットを数える → アウトカムを担う">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">このシフトは、引き継ぎや統合ミーティングを通じて断片を調整するやり方を置き換えます。全体を担う職人たちが自分のエージェントと、そして互いにフローのなかで働き、集中した作業と、製品全体を一緒に見渡すことを行き来しながら、製品を一つの全体として改善していきます。</p>
+            <p class="note">私たちはアウトプットを数えるのをやめ、価値のループ全体を担います。顧客に実際のインパクトが届いたことを確かめ、実験し、証拠が集まるにつれて針路を修正します。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://www.orgtopologies.com/mapping">Org Topologies マップ</a>：縦方向の移動。より広い仕事の範囲へ向かう</span><span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency：新しいエージェンティックなオペレーティングモデル</a>：Driving のチームが、ディスカバリーから証拠の確認まで、顧客のアウトカムを担う</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">どうつくるか</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
-                <div class="from">機能のコーディング<span class="gloss" lang="en">coding features</span></div>
-                <div class="to">エージェンティックなシステムの設計<span class="gloss" lang="en">designing agentic systems</span></div>
+                <div class="from">機能をコーディングする<span class="gloss" lang="en">coding features</span></div>
+                <div class="to">エージェンティックなシステムを設計する<span class="gloss" lang="en">designing agentic systems</span></div>
               </div>
               <div class="fader" data-i="2">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="機能のコーディング → エージェンティックなシステムの設計">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="機能をコーディングする → エージェンティックなシステムを設計する">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">このシフトは、プロダクトエンジニアを、機能を一つずつコーディングする役割から、それらの機能を構築するエージェンティックなシステムを設計する役割へと移します——そのシステムとは、意図をテスト済みの動くソフトウェアへと変え、あらゆる変更をテストと仕様に照らして検証する自己改善型のループであり、その一方でプロダクトエンジニアはテストと価値のループを引き受けます。</p>
+            <p class="note">私たちは機能を一つずつコーディングするのをやめ、機能をつくるエージェンティックなシステムを設計します。仕様、コンテキスト、スキル、ワークフローを整えて、エージェントが意図を動くソフトウェアに変えられるようにし、それらを反復のたびに改善していきます。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE ガイド</a>：<a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">承認ゲート<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">組み込みのガードレール<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="承認ゲート → 組み込みのガードレール">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">ゲートキーパーによる品質チェック（QA 工程、レビュー待ちのキュー、変更管理委員会）を、エージェンティックなシステムに組み込んだガードレールに置き換えます。すべての変更が通過しなければならないテスト、仕様、自動チェックです。それを担うのは、プロダクトをつくる私たち自身です。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE ガイド</a>：Trust のティア（<a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> と <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a>）</span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">どう協働するか</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">コンポーネントを担う<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">全体を共創する<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="コンポーネントを担う → 全体を共創する">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">チームごとにコンポーネントを担当すると、仕事は依存関係、引き継ぎ、統合ミーティングに分断されます。代わりに私たちは、エージェントとも、互いとも、プロダクト全体にわたって共創し、優先順位が変われば、最も価値の高い仕事のある場所へ移ります。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>：流動的な Driving のチームが顧客ドメイン全体を共同で担い、最も価値の高い仕事のある場所へ移る</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">伝言ゲーム<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">ユーザーとの距離ゼロ<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="伝言ゲーム → ユーザーとの距離ゼロ">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">このシフトは、マネージャーという代理人を介した伝言ゲームを終わらせ、「IT が地下にこもる」時代も終わらせます——プロダクトエンジニアを顧客とユーザーへの距離ゼロに置き、直接に共感し、分析し、統合できるようにします。</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">アウトプットを数える<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">成果を引き受ける<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="アウトプットを数える → 成果を引き受ける">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">このシフトは、プロダクトエンジニアを、アウトプットを数える立場から、価値のループ全体を引き受ける立場へと引き上げます——顧客への実際のインパクトを確かなものにし、実験し、証拠が集まるにつれて針路を修正します。</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">仕事が人についていく<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">人が価値についていく<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="仕事が人についていく → 人が価値についていく">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">このシフトは、既存の役割や固定的なチームの境界ではなく、価値を軸に仕事を組織します——優先順位が変わるにつれて、プロダクトエンジニアは最も価値のある仕事のある場所へ移り、それが組織全体の適応力を保ちます。</p>
+            <p class="note">マネージャーという代理人を介した伝言ゲームにも、「IT が地下にこもる」時代にも終止符を打ちます。私たちは顧客やユーザーと距離ゼロで働き、直接共感し、分析し、知見をまとめます。<span class="learn-more"><span class="lm-label">詳しく見る</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>：Driving のチームは代理人を介さずに顧客と直接働き、アウトカムが実現したかを自分の目で確かめる</span></p>
           </li>
         </ul>
       </div>
@@ -513,8 +527,8 @@
       <section class="sec" id="how-far">
         <h2>どこまでシフトするか？</h2>
         <div class="prose">
-          <p>これらのシフトはチェックリストではありません。すべての組織に六つすべてが必要なわけではなく、すべてを同じ深さで進める必要もありません。どれが重要で、それぞれをどこまで、どれほどの速さで進めるかは、組織が自らの競争優位をどれだけ大胆に増幅したいかによって決まります。</p>
-          <p>学びに応じて、選択を見直してください。そうしてこそ、Agentic Shift を主導し、自分たちの条件で実現して、ビジネスの成果につなげることができます。</p>
+          <p>これらのシフトはチェックリストではありません。六つすべてが必要な組織ばかりではありませんし、どれも同じ深さで進める必要はありません。どれが重要で、それぞれをどこまで、どれほどの速さで進めるかは、組織が自らの競争優位をどれだけ大胆に増幅したいかによって決まります。</p>
+          <p>学びに応じて、選択を見直してください。そうしてこそ、Agentic Shift を主導し、自分たちの条件で実現して、ビジネスの成果につなげられます。</p>
         </div>
       </section>
 

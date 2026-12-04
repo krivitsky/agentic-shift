@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Agentic Shift — adopción reflexiva de la IA</title>
-  <meta name="description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios en las organizaciones que sacan verdadero partido de la IA.">
-  <meta name="keywords" content="agentic shift, ingeniería de producto agéntica, agentic product engineering, agentes de IA, diseño organizativo, ingeniería de producto, Alexey Krivitsky">
+  <meta name="description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios que vemos en las organizaciones que obtienen un beneficio real de la IA.">
+  <meta name="keywords" content="agentic shift, ingeniería de producto agéntica, agentic product engineering, agentes de IA, diseño organizativo, ingeniería de producto, Alexey Krivitsky, agentic engineering, professional agentic engineering">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Agentic Shift">
   <meta property="og:title" content="Agentic Shift — adopción reflexiva de la IA">
-  <meta property="og:description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios en las organizaciones que sacan verdadero partido de la IA.">
+  <meta property="og:description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios que vemos en las organizaciones que obtienen un beneficio real de la IA.">
   <meta property="og:locale" content="es_ES">
   <meta property="og:url" content="https://agenticshift.org/es/">
   <meta property="og:image" content="https://agenticshift.org/images/og-shift-v6.png">
@@ -52,7 +52,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Agentic Shift — adopción reflexiva de la IA">
-  <meta name="twitter:description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios en las organizaciones que sacan verdadero partido de la IA.">
+  <meta name="twitter:description" content="La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios que vemos en las organizaciones que obtienen un beneficio real de la IA.">
   <meta name="twitter:image" content="https://agenticshift.org/images/og-shift-v6.png">
 
   <!-- Structured data -->
@@ -62,7 +62,7 @@
     "@type": "Organization",
     "@id": "https://agenticshift.org/#org",
     "name": "Agentic Shift",
-    "description": "La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios en las organizaciones que sacan verdadero partido de la IA.",
+    "description": "La tecnología ya está aquí. Pero ¿están nuestras organizaciones diseñadas para sacarle partido? Los cambios que vemos en las organizaciones que obtienen un beneficio real de la IA.",
     "url": "https://agenticshift.org/es/",
     "logo": "https://agenticshift.org/favicon-192x192.png",
     "sameAs": ["https://luma.com/agentic-shift", "https://github.com/krivitsky/agentic-shift"],
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -412,10 +419,11 @@
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Tu cambio</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Haz tuyo el cambio</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Cómo trabajamos</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
                 <div class="from">especialistas de nicho<span class="gloss" lang="en">narrow specialists</span></div>
@@ -428,24 +436,27 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Este cambio permite que los ingenieros de producto pasen de ser especialistas estrechos, de cadena de montaje, a artesanos de extremo a extremo — con la IA cubriendo los huecos de especialidad y ofreciendo recualificación para entrar en nuevos dominios.</p>
+            <p class="note">Pasamos de ser especialistas de nicho, de cadena de montaje, a artesanos completos, capaces de llevar el trabajo de principio a fin, con la IA cubriendo los huecos de especialidad y ayudándonos a entrar en nuevos dominios.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://www.orgtopologies.com/mapping">Mapa de Org Topologies</a>: el movimiento horizontal, hacia un abanico de habilidades más amplio</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">coordinar dependencias<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">cocreación extrema<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">contar entregables<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">ser dueños de los resultados<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="coordinar dependencias → cocreación extrema">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="contar entregables → ser dueños de los resultados">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Este cambio sustituye la coordinación de fragmentos mediante entregas y reuniones de integración: los artesanos completos trabajan en flujo con sus agentes y entre sí, alternando el trabajo concentrado con la mirada conjunta al producto entero, y mejorándolo como un todo.</p>
+            <p class="note">Dejamos de contar entregables y nos hacemos dueños de todo el ciclo de valor: aseguramos un impacto real en los clientes, experimentamos y corregimos el rumbo a medida que llega la evidencia.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://www.orgtopologies.com/mapping">Mapa de Org Topologies</a>: el movimiento vertical, hacia un alcance de trabajo más amplio</span><span class="learn-more"><span class="lm-label">Más información</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, el nuevo modelo operativo agéntico</a>: los equipos Driving asumen los resultados para el cliente, desde el descubrimiento hasta la evidencia</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Cómo construimos</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">programar funcionalidades<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Este cambio lleva a los ingenieros de producto de programar las funcionalidades de una en una a diseñar los sistemas agénticos que las construyen — bucles que se mejoran a sí mismos, convierten la intención en software probado que funciona y contrastan cada cambio con las pruebas y las especificaciones, mientras los ingenieros de producto se hacen cargo de las pruebas y del ciclo de valor.</p>
+            <p class="note">Dejamos de programar funcionalidades de una en una y diseñamos los sistemas agénticos que las construyen: las especificaciones, el contexto, las skills y los flujos de trabajo que permiten a los agentes convertir la intención en software que funciona, y que mejoran con cada iteración.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Guía PAPE</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">filtros de aprobación<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">guardrails integrados<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="filtros de aprobación → guardrails integrados">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Sustituimos los controles de calidad en manos de guardianes (fases de QA, colas de revisión, comités de cambios) por guardrails integrados en nuestros sistemas agénticos: pruebas, especificaciones y comprobaciones automatizadas que todo cambio debe superar, y de las que nos hacemos cargo nosotros, las personas que construimos el producto.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Guía PAPE</a>: los niveles Trust, <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> y <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Cómo colaboramos</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">ser dueños de componentes<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">cocrear el conjunto<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="ser dueños de componentes → cocrear el conjunto">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Cuando cada equipo es dueño de un componente, el trabajo se fragmenta en dependencias, traspasos y reuniones de integración. En su lugar, cocreamos en todo el producto con nuestros agentes y entre nosotros, y nos movemos hacia donde está el trabajo más valioso a medida que cambian las prioridades.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: equipos Driving fluidos comparten la propiedad de todo el dominio del cliente y se mueven hacia donde está el trabajo más valioso</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">el teléfono escacharrado<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">distancia cero con los usuarios<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="el teléfono escacharrado → distancia cero con los usuarios">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Este cambio pone fin al teléfono escacharrado a través de mánagers intermediarios y a la era del «IT encerrado en el sótano» — y sitúa a los ingenieros de producto a distancia cero de clientes y usuarios, para empatizar, analizar y sintetizar de primera mano.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">contar la producción<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">asumir los resultados<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="contar la producción → asumir los resultados">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Este cambio eleva a los ingenieros de producto de contar la producción a hacerse cargo del ciclo de valor completo — asegurando un impacto real en los clientes, experimentando y corrigiendo el rumbo a medida que llegan las evidencias.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">el trabajo sigue a las personas<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">las personas siguen al valor<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="el trabajo sigue a las personas → las personas siguen al valor">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Este cambio organiza el trabajo en torno al valor en lugar de en torno a los roles existentes y los límites rígidos de equipo — los ingenieros de producto se mueven hacia donde está el trabajo más valioso a medida que evolucionan las prioridades, lo que mantiene adaptable a toda la organización.</p>
+            <p class="note">Acabamos con el teléfono escacharrado a través de mánagers intermediarios y con la era de «la informática encerrada en el sótano». Trabajamos a distancia cero de clientes y usuarios, para empatizar, analizar y sintetizar de primera mano.<span class="learn-more"><span class="lm-label">Más información</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: los equipos Driving trabajan directamente con los clientes, sin intermediarios, y comprueban de primera mano si el resultado se ha producido</span></p>
           </li>
         </ul>
       </div>
@@ -514,7 +528,7 @@
         <h2>¿Hasta dónde llegar?</h2>
         <div class="prose">
           <p>Estos cambios no son una lista de verificación. No todas las organizaciones necesitan los seis, ni todos con la misma profundidad. Cuáles importan, y hasta dónde y a qué ritmo llevas cada uno, depende de con cuánta audacia quiere tu organización amplificar su ventaja competitiva.</p>
-          <p>Revisa tus decisiones a medida que aprendes. Así lideras el Agentic Shift y lo haces realidad en tus propios términos, en beneficio de tu negocio.</p>
+          <p>Revisa tus decisiones a medida que aprendes. Así lideras el Agentic Shift y lo haces realidad a tu manera, en beneficio de tu negocio.</p>
         </div>
       </section>
 

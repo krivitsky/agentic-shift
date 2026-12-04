@@ -24,36 +24,72 @@
     "Below are the shifts we see in organizations that get real benefit from AI. Each one is a direction, not a destination: how far to take it is your call."
   ],
   "ownHead": "Own your shift",
+  "groups": [
+    "How we work",
+    "How we build",
+    "How we collaborate"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "narrow specialists",
       "to": "complete craftspeople",
-      "note": "This shift enables product engineers to move from narrow, assembly-line specialists to end-to-end craftspeople — with AI filling the specialist gaps and offering upskilling for entering new domains."
+      "note": "We grow from narrow, assembly-line specialists into end-to-end craftspeople, with AI filling the specialist gaps and helping us enter new domains.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies map</a>: the horizontal move, toward a broader scope of skills"
+      ]
     },
     {
-      "from": "coordinating dependencies",
-      "to": "extreme cocreation",
-      "note": "This shift replaces coordinating fragments through handoffs and integration meetings: complete craftspeople work in flow with their agents and with each other, alternating between focused work and looking at the whole product together, improving it as a whole."
-    },
-    {
-      "from": "coding features",
-      "to": "designing agentic systems",
-      "note": "This shift moves product engineers from coding features one by one to designing the agentic systems that build them — self-improving loops that turn intent into tested, working software and verify every change against tests and specs, while product engineers own the tests and the value loop."
-    },
-    {
-      "from": "the telephone game",
-      "to": "zero distance to users",
-      "note": "This shift ends the telephone game through manager-proxies and the era of “IT sitting in the basement” — putting product engineers at zero distance with customers and users, to empathize, analyze, and synthesize firsthand."
-    },
-    {
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
       "from": "counting output",
       "to": "owning outcomes",
-      "note": "This shift elevates product engineers from counting output to owning the complete value loop — ensuring real customer impact, experimenting and course-correcting as the evidence comes in."
+      "note": "We stop counting output and own the complete value loop: we ensure real customer impact, experiment, and change course as the evidence comes in.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies map</a>: the vertical move, toward a broader scope of work",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, the new agentic operating model</a>: Driving teams own customer outcomes, from discovery to evidence"
+      ]
     },
     {
-      "from": "work follows people",
-      "to": "people follow value",
-      "note": "This shift organizes work around value instead of existing roles and static team boundaries — product engineers move to where the most valuable work is as priorities change, which keeps the whole organization adaptable."
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
+      "from": "coding features",
+      "to": "designing agentic systems",
+      "note": "We stop coding features one by one and design the agentic systems that build them: the specs, context, skills and workflows that let agents turn intent into working software, and that improve with every iteration.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE guide</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
+    },
+    {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "approval gates",
+      "to": "built-in guardrails",
+      "note": "We replace quality checks by gatekeepers (QA stages, review queues, change boards) with guardrails built into our agentic systems: tests, specs and automated checks that every change must pass, owned by us, the people who build the product.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE guide</a>: the Trust tiers, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> and <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "owning components",
+      "to": "cocreating the whole",
+      "note": "When each team owns a component, work breaks into dependencies, handoffs and integration meetings. Instead, we cocreate across the whole product with our agents and with each other, and move to where the most valuable work is as priorities change.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: fluid Driving teams co-own the whole customer domain and move to where the most valuable work is"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
+      "from": "the telephone game",
+      "to": "zero distance to users",
+      "note": "We end the telephone game through manager-proxies and the era of “IT sitting in the basement”. We work at zero distance with customers and users, to empathize, analyze, and synthesize firsthand.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving teams work with customers directly, not through proxies, and see firsthand whether the outcome happened"
+      ]
     }
   ],
   "useHead": "How far to shift?",
@@ -67,6 +103,7 @@
   "ui": {
     "download": "Download as Markdown",
     "themeToLight": "Switch to light theme",
-    "themeToDark": "Switch to dark theme"
+    "themeToDark": "Switch to dark theme",
+    "learnMore": "Learn more"
   }
 }

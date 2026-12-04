@@ -6,8 +6,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <title>Agentic Shift — durchdachte KI-Einführung</title>
-  <meta name="description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.">
-  <meta name="keywords" content="agentic shift, agentic product engineering, agentisches Product Engineering, KI-Agenten, Organisationsdesign, Product Engineering, Alexey Krivitsky">
+  <meta name="description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.">
+  <meta name="keywords" content="agentic shift, agentic product engineering, agentisches Product Engineering, agentic engineering, KI-Agenten, Organisationsdesign, Product Engineering, professional agentic engineering, Alexey Krivitsky">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -41,7 +41,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Agentic Shift">
   <meta property="og:title" content="Agentic Shift — durchdachte KI-Einführung">
-  <meta property="og:description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.">
+  <meta property="og:description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://agenticshift.org/de/">
   <meta property="og:image" content="https://agenticshift.org/images/og-shift-v6.png">
@@ -52,7 +52,7 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Agentic Shift — durchdachte KI-Einführung">
-  <meta name="twitter:description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.">
+  <meta name="twitter:description" content="Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.">
   <meta name="twitter:image" content="https://agenticshift.org/images/og-shift-v6.png">
 
   <!-- Structured data -->
@@ -62,7 +62,7 @@
     "@type": "Organization",
     "@id": "https://agenticshift.org/#org",
     "name": "Agentic Shift",
-    "description": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
+    "description": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.",
     "url": "https://agenticshift.org/de/",
     "logo": "https://agenticshift.org/favicon-192x192.png",
     "sameAs": ["https://luma.com/agentic-shift", "https://github.com/krivitsky/agentic-shift"],
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -404,7 +411,7 @@
         <h2>Warum der Shift?</h2>
         <div class="prose">
           <p>Wir nutzen KI-Werkzeuge jeden Tag, und wir arbeiten gern damit. Aber KI ist eine demokratisierte Technologie: Alle haben sie, also verschafft sie für sich allein niemandem einen Vorsprung. Sie verstärkt das, was eine Organisation ohnehin schon ist.</p>
-          <p>Damit liegt die eigentliche Arbeit bei den Führungskräften. Jede Organisation muss entscheiden, was der Shift für sie bedeutet: welchen Vorteil sie verstärken will und wie sich ihre Strukturen, Rollen und Regeln ändern müssen, um dorthin zu kommen. KI mit der Gießkanne über alte Strukturen zu verteilen, weil Anbieter FOMO verbreiten, ist nicht diese Arbeit.</p>
+          <p>Damit liegt die eigentliche Arbeit bei den Führungskräften. Jede Organisation muss entscheiden, was der Shift für sie bedeutet: welchen Vorteil sie verstärken will und wie sich ihre Strukturen, Rollen und Regeln ändern müssen, um dorthin zu kommen. KI mit der Gießkanne über alte Strukturen zu verteilen, weil Anbieter FOMO verbreiten, ist damit nicht gemeint.</p>
           <p>Und die Neugestaltung betrifft Menschen, nicht nur Agenten. Harnesses für KI zu bauen ist die halbe Arbeit. Die andere Hälfte ist, menschliche Intelligenz zu verstärken: wie Menschen lernen, urteilen und entscheiden, wenn Agenten mehr von der Arbeit übernehmen.</p>
           <p>Im Folgenden die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen. Jeder ist eine Richtung, kein Ziel: Wie weit du ihn treibst, entscheidest du.</p>
         </div>
@@ -414,38 +421,42 @@
     <section id="own-your-shift" aria-labelledby="own-head">
       <div class="band"><div class="wrap"><h2 id="own-head">Gestalte deinen Shift</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Wie wir arbeiten</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
-                <div class="from">Nischenspezialisten<span class="gloss" lang="en">narrow specialists</span></div>
-                <div class="to">ganzheitliche Handwerker<span class="gloss" lang="en">complete craftspeople</span></div>
+                <div class="from">Silo-Spezialisten<span class="gloss" lang="en">narrow specialists</span></div>
+                <div class="to">End-to-End-Handwerker<span class="gloss" lang="en">complete craftspeople</span></div>
               </div>
               <div class="fader" data-i="0">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Nischenspezialisten → ganzheitliche Handwerker">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Silo-Spezialisten → End-to-End-Handwerker">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dieser Shift befähigt Product Engineers, sich von eng gefassten Fließband-Spezialisten zu End-to-End-Handwerkern zu entwickeln — wobei KI die Spezialistenlücken füllt und Weiterqualifizierung für den Einstieg in neue Domänen bietet.</p>
+            <p class="note">Wir entwickeln uns von Fließband-Spezialisten im Silo zu End-to-End-Handwerkern; KI schließt dabei die Lücken im Spezialwissen und hilft uns, neue Domänen zu erschließen.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://www.orgtopologies.com/mapping">Org-Topologies-Karte</a>: der horizontale Schritt, hin zu einem breiteren Fähigkeitsumfang</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">Abhängigkeiten koordinieren<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">extreme Ko-Kreation<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">Output zählen<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">Outcomes verantworten<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Abhängigkeiten koordinieren → extreme Ko-Kreation">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Output zählen → Outcomes verantworten">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dieser Shift ersetzt das Koordinieren von Fragmenten über Übergaben und Integrationsmeetings: Ganzheitliche Handwerker arbeiten im Flow mit ihren Agenten und miteinander — im Wechsel zwischen fokussierter Arbeit und dem gemeinsamen Blick auf das ganze Produkt, das sie als Ganzes verbessern.</p>
+            <p class="note">Wir hören auf, Output zu zählen, und verantworten den vollständigen Wertkreislauf: Wir sorgen für echte Wirkung bei Kunden, experimentieren und korrigieren den Kurs, sobald neue Belege vorliegen.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://www.orgtopologies.com/mapping">Org-Topologies-Karte</a>: der vertikale Schritt, hin zu einem breiteren Arbeitsumfang</span><span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, das neue agentische Betriebsmodell</a>: Driving-Teams verantworten Kunden-Outcomes, von der Discovery bis zum Nachweis</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Wie wir bauen</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">Features programmieren<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dieser Shift führt Product Engineers vom Programmieren eines Features nach dem anderen zum Entwerfen der agentischen Systeme, die diese Features bauen — sich selbst verbessernde Loops, die Absicht in getestete, funktionierende Software verwandeln und jede Änderung gegen Tests und Spezifikationen prüfen, während Product Engineers die Tests und den Wertkreislauf verantworten.</p>
+            <p class="note">Wir hören auf, Features eines nach dem anderen zu programmieren, und entwerfen die agentischen Systeme, die die Features bauen: die Spezifikationen, den Kontext, die Skills und die Workflows, mit denen Agenten Absicht in funktionierende Software verwandeln und die mit jeder Iteration besser werden.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-Leitfaden</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">Freigabe-Gates<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">eingebaute Leitplanken<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Freigabe-Gates → eingebaute Leitplanken">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Statt Qualitätskontrollen durch Gatekeeper (QA-Phasen, Review-Warteschlangen, Change Boards) bauen wir Leitplanken direkt in unsere agentischen Systeme ein: Tests, Spezifikationen und automatisierte Prüfungen, die jede Änderung bestehen muss. Verantwortet werden sie von uns, den Menschen, die das Produkt bauen.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">PAPE-Leitfaden</a>: die Trust-Stufen <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> und <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Wie wir zusammenarbeiten</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">Komponenten verantworten<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">das Ganze gemeinsam gestalten<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Komponenten verantworten → das Ganze gemeinsam gestalten">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Wenn jedes Team eine Komponente verantwortet, zerfällt die Arbeit in Abhängigkeiten, Übergaben und Integrationsmeetings. Stattdessen gestalten wir das ganze Produkt gemeinsam, mit unseren Agenten und miteinander, und gehen dorthin, wo gerade die wertvollste Arbeit liegt, wenn sich Prioritäten ändern.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: fluide Driving-Teams verantworten gemeinsam die ganze Kundendomäne und gehen dorthin, wo die wertvollste Arbeit liegt</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">Stille Post<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">null Distanz zu Nutzern<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Stille Post → null Distanz zu Nutzern">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Dieser Shift beendet das Stille-Post-Spiel über Manager als Stellvertreter, und mit ihm die Ära der „IT im Keller“ — und bringt Product Engineers auf null Distanz zu Kunden und Nutzern, um sich aus erster Hand einzufühlen, zu analysieren und zu synthetisieren.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">Output zählen<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">Ergebnisse verantworten<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Output zählen → Ergebnisse verantworten">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Dieser Shift hebt Product Engineers vom Zählen des Outputs dahin, den vollständigen Wertkreislauf zu verantworten — echte Wirkung bei Kunden sicherstellen, experimentieren und den Kurs korrigieren, sobald neue Erkenntnisse vorliegen.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">Arbeit folgt Menschen<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">Menschen folgen dem Wert<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="Arbeit folgt Menschen → Menschen folgen dem Wert">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Dieser Shift organisiert die Arbeit um Wert herum statt um bestehende Rollen und starre Teamgrenzen — Product Engineers gehen dorthin, wo gerade die wertvollste Arbeit liegt, wenn sich Prioritäten ändern, und das hält die ganze Organisation anpassungsfähig.</p>
+            <p class="note">Wir beenden die Stille Post über Manager als Mittelsleute und die Ära der „IT im Keller“. Wir arbeiten mit null Distanz zu Kunden und Nutzern, um uns aus erster Hand in sie hineinzuversetzen, zu analysieren und Erkenntnisse zu verdichten.<span class="learn-more"><span class="lm-label">Mehr erfahren</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: Driving-Teams arbeiten direkt mit Kunden, nicht über Mittelsleute, und sehen aus erster Hand, ob das Outcome eingetreten ist</span></p>
           </li>
         </ul>
       </div>

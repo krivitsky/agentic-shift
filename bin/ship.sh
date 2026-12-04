@@ -2,6 +2,7 @@
 # Ship to agenticshift.org: push main, watch the Vercel deploy to live, time it,
 # then add the pages this push changed to the central Google indexing queue
 # (~/.claude/CLAUDE.md § Google indexing, AK 2026-12-04). Never requests indexing itself.
+# Before pushing, stale translations are re-translated (manifesto/translate-stale.sh).
 #
 #   bin/ship.sh                  push + watch + queue
 #   bin/ship.sh --queue-only A B queue the pages changed between commits A..B (no push)
@@ -40,6 +41,17 @@ queue() { # $1..$2
 }
 
 if [ "${1:-}" = --queue-only ]; then queue "$2" "$3"; exit; fi
+
+# English changed → translations first (AK TG #30469): re-translate the stale
+# keys, back-check, stamp, rebuild and commit, so the pre-push gate can pass.
+if ! node manifesto/build.js --stale >/dev/null; then
+  echo "translations stale:"; node manifesto/build.js --stale | cut -c1-200
+  manifesto/translate-stale.sh || { echo "✘ translations not updated — nothing pushed"; exit 1; }
+  node manifesto/build.js >/dev/null || { echo "✘ build red after translating"; exit 1; }
+  git add manifesto/content public && git commit -qm "Translations: stale keys re-translated and back-checked (manifesto/translate-stale.sh)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
+fi
 
 BASE=$(git rev-parse '@{u}')
 T0=$(date +%s)

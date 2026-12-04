@@ -7,7 +7,7 @@
 
   <title>Agentic Shift — promyšlené zavádění AI</title>
   <meta name="description" content="Technologie je tady. Jsou ale naše organizace uspořádané tak, aby z ní těžily? Posuny, které vidíme v organizacích, jež z AI skutečně těží.">
-  <meta name="keywords" content="agentic shift, agentní produktové inženýrství, agentic product engineering, AI agenti, organizační design, produktové inženýrství, Alexey Krivitsky">
+  <meta name="keywords" content="agentic shift, agentní produktové inženýrství, agentic product engineering, AI agenti, organizační design, produktové inženýrství, Alexey Krivitsky, agentic engineering, agentní inženýrství, professional agentic engineering">
   <meta name="author" content="Alexey Krivitsky">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#ffffff">
@@ -355,6 +355,13 @@
     }
     .foot a { display: inline-block; padding: 8px 0; }
     .foot .ctas { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 16px; }
+    /* ── Shift groups + Learn more (as on the live version page) ── */
+    .group-title {
+      margin: 0 0 16px; font-size: clamp(22px, 2.4vw, 30px); line-height: 1.2;
+      font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; color: var(--text);
+    }
+    .rows + .group-title { margin-top: 56px; }
+    .learn-more{display:block;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:0.82em;line-height:1.5;opacity:.85;margin-top:.6em}.learn-more .lm-label{text-transform:uppercase;letter-spacing:.08em;font-weight:600;margin-right:.4em}.learn-more .lm-label::after{content:" →"}
   </style>
 </head>
 <body>
@@ -405,17 +412,18 @@
         <div class="prose">
           <p>AI nástroje používáme každý den a baví nás. Ale AI je demokratizovaná technologie: má ji každý, takže sama o sobě nikomu náskok nedává. Zesiluje to, čím organizace už je.</p>
           <p>Skutečná práce tak připadá na lídry. Každá organizace se musí rozhodnout, co pro ni posun znamená: jakou výhodu chce zesílit a jak se musí změnit její struktury, role a pravidla, aby se tam dostala. Sypat AI na staré struktury, protože dodavatelé šíří FOMO, tou prací není.</p>
-          <p>A přestavba se týká lidí, nejen agentů. Stavět pro AI harnessy je polovina práce. Druhou polovinou je zesilovat lidskou inteligenci: jak se lidé učí, posuzují a rozhodují, když agenti dělají větší část práce.</p>
+          <p>A přestavba se týká lidí, nejen agentů. Stavět pro AI harnessy je polovina práce. Druhou polovinou je zesilovat lidskou inteligenci: jak se lidé učí, posuzují a rozhodují, když agenti přebírají čím dál víc práce.</p>
           <p>Níže jsou posuny, které vidíme v organizacích, jimž AI přináší skutečný užitek. Každý z nich je směr, ne cíl: jak daleko ho dovedete, je na vás.</p>
         </div>
       </section>
     </div>
 
     <section id="own-your-shift" aria-labelledby="own-head">
-      <div class="band"><div class="wrap"><h2 id="own-head">Váš posun</h2></div></div>
+      <div class="band"><div class="wrap"><h2 id="own-head">Posun po svém</h2></div></div>
       <div class="wrap rows-wrap">
+        <h3 class="group-title">Jak pracujeme</h3>
         <ul class="rows">
-          <li class="row">
+          <li class="row" id="narrow-specialists-complete-craftspeople">
             <div class="row-main">
               <div class="ends">
                 <div class="from">úzcí specialisté<span class="gloss" lang="en">narrow specialists</span></div>
@@ -428,24 +436,27 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Tento posun umožňuje produktovým inženýrům přejít od úzkých specialistů na montážní lince k řemeslníkům, kteří zvládnou celý řetězec — s AI, která doplňuje chybějící specializace a nabízí doškolení pro vstup do nových domén.</p>
+            <p class="note">Z úzce zaměřených specialistů u pomyslného výrobního pásu vyrůstáme ve všestranné řemeslníky, kteří práci zvládnou od začátku do konce: AI zaplňuje chybějící specializace a pomáhá nám vstupovat do nových domén.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://www.orgtopologies.com/mapping">Mapa Org Topologies</a>: horizontální posun k širšímu záběru dovedností</span></p>
           </li>
-          <li class="row">
+          <li class="row" id="counting-output-owning-outcomes">
             <div class="row-main">
               <div class="ends">
-                <div class="from">koordinace závislostí<span class="gloss" lang="en">coordinating dependencies</span></div>
-                <div class="to">extrémní spolutvorba<span class="gloss" lang="en">extreme cocreation</span></div>
+                <div class="from">počítání výstupů<span class="gloss" lang="en">counting output</span></div>
+                <div class="to">odpovědnost za výsledky<span class="gloss" lang="en">owning outcomes</span></div>
               </div>
               <div class="fader" data-i="1">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="koordinace závislostí → extrémní spolutvorba">
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="počítání výstupů → odpovědnost za výsledky">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Tento posun nahrazuje koordinaci fragmentů přes předávky a integrační schůzky: všestranní řemeslníci pracují v plynulém toku se svými agenty i mezi sebou, střídají soustředěnou práci se společným pohledem na celý produkt a zlepšují ho jako celek.</p>
+            <p class="note">Přestáváme počítat výstupy a přebíráme odpovědnost za celou smyčku hodnoty: zajišťujeme skutečný dopad na zákazníky, experimentujeme a měníme kurz podle toho, co ukazují důkazy.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://www.orgtopologies.com/mapping">Mapa Org Topologies</a>: vertikální posun k širšímu záběru práce</span><span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://outcomeagency.org/#driving-team">Outcome Agency, nový agentní operační model</a>: Driving týmy odpovídají za výsledky pro zákazníky, od průzkumu (discovery) až po důkazy</span></p>
           </li>
-          <li class="row">
+        </ul>
+        <h3 class="group-title">Jak stavíme</h3>
+        <ul class="rows">
+          <li class="row" id="coding-features-designing-agentic-systems">
             <div class="row-main">
               <div class="ends">
                 <div class="from">programování funkcí<span class="gloss" lang="en">coding features</span></div>
@@ -458,52 +469,55 @@
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Tento posun vede produktové inženýry od programování funkce za funkcí k navrhování agentních systémů, které tyto funkce stavějí — sebezdokonalujících se smyček, které mění záměr v otestovaný, fungující software a prověřují každou změnu vůči testům a specifikacím, zatímco produktoví inženýři odpovídají za testy a hodnotovou smyčku.</p>
+            <p class="note">Přestáváme programovat funkce jednu po druhé a navrhujeme agentní systémy, které je staví: specifikace, kontext, dovednosti (skills) a workflow, díky nimž agenti mění záměr ve fungující software a které se s každou iterací zlepšují.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Průvodce PAPE</a>: <a href="https://agenticengineering.guide/tier-2" target="_blank" rel="noopener">T2 Plan</a> → <a href="https://agenticengineering.guide/tier-5" target="_blank" rel="noopener">T5 Orchestrate</a> → <a href="https://agenticengineering.guide/tier-6" target="_blank" rel="noopener">T6 Supervise</a></span></p>
           </li>
-          <li class="row">
+          <li class="row" id="approval-gates-built-in-guardrails">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">schvalovací brány<span class="gloss" lang="en">approval gates</span></div>
+                <div class="to">vestavěné mantinely<span class="gloss" lang="en">built-in guardrails</span></div>
+              </div>
+              <div class="fader" data-i="3">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="schvalovací brány → vestavěné mantinely">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Kontroly kvality v rukou strážců bran (fáze QA, fronty revizí, rady pro schvalování změn) nahrazujeme mantinely vestavěnými do našich agentních systémů: testy, specifikacemi a automatickými kontrolami, kterými musí projít každá změna a za které odpovídáme my, lidé, kteří produkt stavíme.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://agenticengineering.guide/" target="_blank" rel="noopener">Průvodce PAPE</a>: úrovně Trust, <a href="https://agenticengineering.guide/tier-3" target="_blank" rel="noopener">T3 Verify</a> a <a href="https://agenticengineering.guide/tier-4" target="_blank" rel="noopener">T4 Enforce</a></span></p>
+          </li>
+        </ul>
+        <h3 class="group-title">Jak spolupracujeme</h3>
+        <ul class="rows">
+          <li class="row" id="owning-components-cocreating-the-whole">
+            <div class="row-main">
+              <div class="ends">
+                <div class="from">vlastnictví komponent<span class="gloss" lang="en">owning components</span></div>
+                <div class="to">spolutvorba celku<span class="gloss" lang="en">cocreating the whole</span></div>
+              </div>
+              <div class="fader" data-i="4">
+                <div class="ticks t1"></div><div class="ticks t2"></div>
+                <div class="track"></div><div class="bar"></div>
+                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="vlastnictví komponent → spolutvorba celku">
+                <div class="cap"></div>
+              </div>
+            </div>
+            <p class="note">Když každý tým vlastní jednu komponentu, práce se rozpadá na závislosti, předávky a integrační schůzky. Místo toho spoluvytváříme celý produkt se svými agenty i mezi sebou a se změnou priorit se přesouváme tam, kde je nejcennější práce.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://outcomeagency.org/#co-creation">Outcome Agency</a>: flexibilní Driving týmy společně vlastní celou zákaznickou doménu a přesouvají se tam, kde je nejcennější práce</span></p>
+          </li>
+          <li class="row" id="the-telephone-game-zero-distance-to-users">
             <div class="row-main">
               <div class="ends">
                 <div class="from">tichá pošta<span class="gloss" lang="en">the telephone game</span></div>
                 <div class="to">nulová vzdálenost od uživatelů<span class="gloss" lang="en">zero distance to users</span></div>
               </div>
-              <div class="fader" data-i="3">
+              <div class="fader" data-i="5">
                 <div class="ticks t1"></div><div class="ticks t2"></div>
                 <div class="track"></div><div class="bar"></div>
                 <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="tichá pošta → nulová vzdálenost od uživatelů">
                 <div class="cap"></div>
               </div>
             </div>
-            <p class="note">Tento posun ukončuje tichou poštu přes manažery-prostředníky i éru „IT sedícího ve sklepě“ — a staví produktové inženýry na nulovou vzdálenost od zákazníků a uživatelů, aby se do nich vcítili, analyzovali a syntetizovali z první ruky.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">počítání výstupů<span class="gloss" lang="en">counting output</span></div>
-                <div class="to">odpovědnost za výsledky<span class="gloss" lang="en">owning outcomes</span></div>
-              </div>
-              <div class="fader" data-i="4">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="počítání výstupů → odpovědnost za výsledky">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Tento posun pozvedá produktové inženýry od počítání výstupů k odpovědnosti za celé hodnotové smyčky — zajišťují skutečný dopad na zákazníky, experimentují a korigují kurz, jakmile přicházejí důkazy.</p>
-          </li>
-          <li class="row">
-            <div class="row-main">
-              <div class="ends">
-                <div class="from">práce jde za lidmi<span class="gloss" lang="en">work follows people</span></div>
-                <div class="to">lidé jdou za hodnotou<span class="gloss" lang="en">people follow value</span></div>
-              </div>
-              <div class="fader" data-i="5">
-                <div class="ticks t1"></div><div class="ticks t2"></div>
-                <div class="track"></div><div class="bar"></div>
-                <input class="hit" type="range" min="0" max="100" step="1" value="0" aria-label="práce jde za lidmi → lidé jdou za hodnotou">
-                <div class="cap"></div>
-              </div>
-            </div>
-            <p class="note">Tento posun organizuje práci kolem hodnoty místo kolem stávajících rolí a pevných hranic týmů — produktoví inženýři se přesouvají tam, kde je právě nejhodnotnější práce, když se mění priority, a to udržuje celou organizaci přizpůsobivou.</p>
+            <p class="note">Končíme s tichou poštou přes manažery v roli prostředníků i s érou „IT sedícího ve sklepě“. Pracujeme s nulovou vzdáleností od zákazníků a uživatelů, abychom se do nich dokázali vcítit a z první ruky analyzovali jejich situaci a syntetizovali poznatky.<span class="learn-more"><span class="lm-label">Více informací</span> <a href="https://outcomeagency.org/#direct-customer-contact">Outcome Agency</a>: Driving týmy pracují se zákazníky přímo, ne přes prostředníky, a na vlastní oči vidí, zda se výsledek dostavil</span></p>
           </li>
         </ul>
       </div>
@@ -514,7 +528,7 @@
         <h2>Jak daleko zajít?</h2>
         <div class="prose">
           <p>Tyto posuny nejsou kontrolní seznam. Ne každá organizace potřebuje všech šest a ne všechny do stejné hloubky. Které z nich jsou důležité a jak daleko a jak rychle který dovedete, závisí na tom, jak odvážně chce vaše organizace zesílit svou konkurenční výhodu.</p>
-          <p>Své volby průběžně revidujte podle toho, co se naučíte. Tak řídíte Agentic Shift a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy.</p>
+          <p>Své volby průběžně revidujte podle toho, co se naučíte. Tak vedete svůj posun a uskutečňujete ho za vlastních podmínek, ve prospěch své firmy.</p>
         </div>
       </section>
 

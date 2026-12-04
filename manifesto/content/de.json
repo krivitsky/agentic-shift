@@ -4,11 +4,11 @@
   "dir": "/de/",
   "meta": {
     "title": "Agentic Shift — durchdachte KI-Einführung",
-    "description": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
-    "keywords": "agentic shift, agentic product engineering, agentisches Product Engineering, KI-Agenten, Organisationsdesign, Product Engineering, Alexey Krivitsky",
+    "description": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.",
+    "keywords": "agentic shift, agentic product engineering, agentisches Product Engineering, agentic engineering, KI-Agenten, Organisationsdesign, Product Engineering, professional agentic engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — durchdachte KI-Einführung",
-    "ogDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
-    "schemaDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts in Organisationen, die wirklich von KI profitieren.",
+    "ogDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.",
+    "schemaDescription": "Die Technologie ist da. Aber sind unsere Organisationen so gestaltet, dass sie davon profitieren? Die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen.",
     "llmsTitle": "Agentic Shift — maschinenlesbare (LLM-)Fassung"
   },
   "hero": {
@@ -19,41 +19,77 @@
   "shiftHead": "Warum der Shift?",
   "shiftIntro": [
     "Wir nutzen KI-Werkzeuge jeden Tag, und wir arbeiten gern damit. Aber KI ist eine demokratisierte Technologie: Alle haben sie, also verschafft sie für sich allein niemandem einen Vorsprung. Sie verstärkt das, was eine Organisation ohnehin schon ist.",
-    "Damit liegt die eigentliche Arbeit bei den Führungskräften. Jede Organisation muss entscheiden, was der Shift für sie bedeutet: welchen Vorteil sie verstärken will und wie sich ihre Strukturen, Rollen und Regeln ändern müssen, um dorthin zu kommen. KI mit der Gießkanne über alte Strukturen zu verteilen, weil Anbieter FOMO verbreiten, ist nicht diese Arbeit.",
+    "Damit liegt die eigentliche Arbeit bei den Führungskräften. Jede Organisation muss entscheiden, was der Shift für sie bedeutet: welchen Vorteil sie verstärken will und wie sich ihre Strukturen, Rollen und Regeln ändern müssen, um dorthin zu kommen. KI mit der Gießkanne über alte Strukturen zu verteilen, weil Anbieter FOMO verbreiten, ist damit nicht gemeint.",
     "Und die Neugestaltung betrifft Menschen, nicht nur Agenten. Harnesses für KI zu bauen ist die halbe Arbeit. Die andere Hälfte ist, menschliche Intelligenz zu verstärken: wie Menschen lernen, urteilen und entscheiden, wenn Agenten mehr von der Arbeit übernehmen.",
     "Im Folgenden die Shifts, die wir in Organisationen sehen, die echten Nutzen aus KI ziehen. Jeder ist eine Richtung, kein Ziel: Wie weit du ihn treibst, entscheidest du."
   ],
   "ownHead": "Gestalte deinen Shift",
+  "groups": [
+    "Wie wir arbeiten",
+    "Wie wir bauen",
+    "Wie wir zusammenarbeiten"
+  ],
   "shifts": [
     {
-      "from": "Nischenspezialisten",
-      "to": "ganzheitliche Handwerker",
-      "note": "Dieser Shift befähigt Product Engineers, sich von eng gefassten Fließband-Spezialisten zu End-to-End-Handwerkern zu entwickeln — wobei KI die Spezialistenlücken füllt und Weiterqualifizierung für den Einstieg in neue Domänen bietet."
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
+      "from": "Silo-Spezialisten",
+      "to": "End-to-End-Handwerker",
+      "note": "Wir entwickeln uns von Fließband-Spezialisten im Silo zu End-to-End-Handwerkern; KI schließt dabei die Lücken im Spezialwissen und hilft uns, neue Domänen zu erschließen.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org-Topologies-Karte</a>: der horizontale Schritt, hin zu einem breiteren Fähigkeitsumfang"
+      ]
     },
     {
-      "from": "Abhängigkeiten koordinieren",
-      "to": "extreme Ko-Kreation",
-      "note": "Dieser Shift ersetzt das Koordinieren von Fragmenten über Übergaben und Integrationsmeetings: Ganzheitliche Handwerker arbeiten im Flow mit ihren Agenten und miteinander — im Wechsel zwischen fokussierter Arbeit und dem gemeinsamen Blick auf das ganze Produkt, das sie als Ganzes verbessern."
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
+      "from": "Output zählen",
+      "to": "Outcomes verantworten",
+      "note": "Wir hören auf, Output zu zählen, und verantworten den vollständigen Wertkreislauf: Wir sorgen für echte Wirkung bei Kunden, experimentieren und korrigieren den Kurs, sobald neue Belege vorliegen.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org-Topologies-Karte</a>: der vertikale Schritt, hin zu einem breiteren Arbeitsumfang",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, das neue agentische Betriebsmodell</a>: Driving-Teams verantworten Kunden-Outcomes, von der Discovery bis zum Nachweis"
+      ]
     },
     {
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
       "from": "Features programmieren",
       "to": "agentische Systeme entwerfen",
-      "note": "Dieser Shift führt Product Engineers vom Programmieren eines Features nach dem anderen zum Entwerfen der agentischen Systeme, die diese Features bauen — sich selbst verbessernde Loops, die Absicht in getestete, funktionierende Software verwandeln und jede Änderung gegen Tests und Spezifikationen prüfen, während Product Engineers die Tests und den Wertkreislauf verantworten."
+      "note": "Wir hören auf, Features eines nach dem anderen zu programmieren, und entwerfen die agentischen Systeme, die die Features bauen: die Spezifikationen, den Kontext, die Skills und die Workflows, mit denen Agenten Absicht in funktionierende Software verwandeln und die mit jeder Iteration besser werden.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-Leitfaden</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
     },
     {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "Freigabe-Gates",
+      "to": "eingebaute Leitplanken",
+      "note": "Statt Qualitätskontrollen durch Gatekeeper (QA-Phasen, Review-Warteschlangen, Change Boards) bauen wir Leitplanken direkt in unsere agentischen Systeme ein: Tests, Spezifikationen und automatisierte Prüfungen, die jede Änderung bestehen muss. Verantwortet werden sie von uns, den Menschen, die das Produkt bauen.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-Leitfaden</a>: die Trust-Stufen <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> und <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "Komponenten verantworten",
+      "to": "das Ganze gemeinsam gestalten",
+      "note": "Wenn jedes Team eine Komponente verantwortet, zerfällt die Arbeit in Abhängigkeiten, Übergaben und Integrationsmeetings. Stattdessen gestalten wir das ganze Produkt gemeinsam, mit unseren Agenten und miteinander, und gehen dorthin, wo gerade die wertvollste Arbeit liegt, wenn sich Prioritäten ändern.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: fluide Driving-Teams verantworten gemeinsam die ganze Kundendomäne und gehen dorthin, wo die wertvollste Arbeit liegt"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
       "from": "Stille Post",
       "to": "null Distanz zu Nutzern",
-      "note": "Dieser Shift beendet das Stille-Post-Spiel über Manager als Stellvertreter, und mit ihm die Ära der „IT im Keller“ — und bringt Product Engineers auf null Distanz zu Kunden und Nutzern, um sich aus erster Hand einzufühlen, zu analysieren und zu synthetisieren."
-    },
-    {
-      "from": "Output zählen",
-      "to": "Ergebnisse verantworten",
-      "note": "Dieser Shift hebt Product Engineers vom Zählen des Outputs dahin, den vollständigen Wertkreislauf zu verantworten — echte Wirkung bei Kunden sicherstellen, experimentieren und den Kurs korrigieren, sobald neue Erkenntnisse vorliegen."
-    },
-    {
-      "from": "Arbeit folgt Menschen",
-      "to": "Menschen folgen dem Wert",
-      "note": "Dieser Shift organisiert die Arbeit um Wert herum statt um bestehende Rollen und starre Teamgrenzen — Product Engineers gehen dorthin, wo gerade die wertvollste Arbeit liegt, wenn sich Prioritäten ändern, und das hält die ganze Organisation anpassungsfähig."
+      "note": "Wir beenden die Stille Post über Manager als Mittelsleute und die Ära der „IT im Keller“. Wir arbeiten mit null Distanz zu Kunden und Nutzern, um uns aus erster Hand in sie hineinzuversetzen, zu analysieren und Erkenntnisse zu verdichten.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving-Teams arbeiten direkt mit Kunden, nicht über Mittelsleute, und sehen aus erster Hand, ob das Outcome eingetreten ist"
+      ]
     }
   ],
   "useHead": "Wie weit gehen?",
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Als Markdown herunterladen",
     "themeToLight": "Zum hellen Design wechseln",
-    "themeToDark": "Zum dunklen Design wechseln"
+    "themeToDark": "Zum dunklen Design wechseln",
+    "learnMore": "Mehr erfahren"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

@@ -5,7 +5,7 @@
   "meta": {
     "title": "Agentic Shift — genomtänkt AI-införande",
     "description": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
-    "keywords": "agentic shift, agentic product engineering, agentisk produktutveckling, AI-agenter, organisationsdesign, product engineering, Alexey Krivitsky",
+    "keywords": "agentic shift, agentic product engineering, agentisk produktutveckling, agentic engineering, AI-agenter, organisationsdesign, product engineering, professional agentic engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — genomtänkt AI-införande",
     "ogDescription": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
     "schemaDescription": "Tekniken är här. Men är våra organisationer formade för att dra nytta av den? Skiftena vi ser i organisationer som får verklig nytta av AI.",
@@ -18,48 +18,84 @@
   },
   "shiftHead": "Varför skifta?",
   "shiftIntro": [
-    "Vi använder AI-verktyg varje dag, och vi gillar dem. Men AI är en demokratiserad teknik: alla har den, så i sig själv ger den ingen ett försprång. Den förstärker det en organisation redan är.",
-    "Därmed ligger det verkliga arbetet hos ledarna. Varje organisation måste avgöra vad skiftet betyder för just den: vilken fördel den vill förstärka och hur dess strukturer, roller och regler behöver förändras för att komma dit. Att strö AI över gamla strukturer för att leverantörer sprider FOMO är inte det arbetet.",
-    "Och omdesignen gäller människor, inte bara agenter. Att bygga harnesses för AI är halva jobbet. Den andra halvan är att förstärka mänsklig intelligens: hur människor lär sig, bedömer och beslutar när agenter gör mer av arbetet.",
-    "Nedan följer de skiften vi ser i organisationer som får verklig nytta av AI. Varje skifte är en riktning, inte en destination: hur långt du tar det är ditt val."
+    "Vi använder AI-verktyg varje dag, och vi gillar dem. Men AI är en demokratiserad teknik: alla har den, så i sig ger den ingen något försprång. Den förstärker det en organisation redan är.",
+    "Därmed ligger det verkliga arbetet hos ledarna. Varje organisation måste avgöra vad skiftet betyder för just den: vilken fördel den vill förstärka och hur dess strukturer, roller och regler behöver förändras för att komma dit. Att strö AI över gamla strukturer bara för att leverantörer sprider FOMO är inte det arbetet.",
+    "Och omdesignen gäller människor, inte bara agenter. Att bygga ramverken runt AI (harness) är halva jobbet. Den andra halvan är att förstärka mänsklig intelligens: hur människor lär sig, gör bedömningar och fattar beslut när agenter gör mer av arbetet.",
+    "Nedan följer de skiften vi ser i organisationer som får verklig nytta av AI. Varje skifte är en riktning, inte en destination: hur långt du driver det är ditt val."
   ],
-  "ownHead": "Ditt skifte",
+  "ownHead": "Äg ditt skifte",
+  "groups": [
+    "Så arbetar vi",
+    "Så bygger vi",
+    "Så samarbetar vi"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "smala specialister",
-      "to": "end-to-end-hantverkare",
-      "note": "Detta skifte gör det möjligt för product engineers att gå från smala löpandebandsspecialister till end-to-end-hantverkare — där AI fyller specialistluckorna och hjälper med kompetensutveckling när de ger sig in i nya domäner."
+      "to": "mångsidiga hantverkare",
+      "note": "Vi växer från smala löpandebandsspecialister till end-to-end-hantverkare, där AI fyller specialistluckorna och hjälper oss in i nya domäner.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kartan</a>: rörelsen åt sidan, mot ett bredare kompetensomfång"
+      ]
     },
     {
-      "from": "koordinera beroenden",
-      "to": "extremt samskapande",
-      "note": "Detta skifte ersätter koordinering av fragment genom överlämningar och integrationsmöten: end-to-end-hantverkare arbetar i flow med sina agenter och med varandra, och växlar mellan fokuserat arbete och att tillsammans se på hela produkten och förbättra den som helhet."
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
+      "from": "räkna output",
+      "to": "äga utfall",
+      "note": "Vi slutar räkna output och tar ägarskap för hela värdeloopen: vi säkerställer verklig kundeffekt, experimenterar och korrigerar kursen i takt med att belägg kommer in.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kartan</a>: rörelsen uppåt, mot ett bredare arbetsomfång",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, den nya agentiska verksamhetsmodellen</a>: Driving-team äger kundutfallen, från discovery till belägg"
+      ]
     },
     {
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
       "from": "koda funktioner",
       "to": "designa agentiska system",
-      "note": "Detta skifte flyttar product engineers från att koda funktioner en i taget till att designa de agentiska system som bygger dem — självförbättrande loopar som omvandlar avsikt till testad, fungerande mjukvara och verifierar varje ändring mot tester och specifikationer, medan product engineers ansvarar för testerna och värdeloopen."
+      "note": "Vi slutar koda funktioner en i taget och designar i stället de agentiska system som bygger dem: specifikationer, kontext, skills och arbetsflöden som låter agenter omsätta avsikter i fungerande mjukvara, och som blir bättre för varje iteration.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
     },
     {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "godkännandegrindar",
+      "to": "inbyggda skyddsräcken",
+      "note": "Vi ersätter kvalitetskontroller som görs av grindvakter (QA-steg, granskningsköer, ändringsråd) med skyddsräcken inbyggda i våra agentiska system: tester, specifikationer och automatiska kontroller som varje ändring måste klara, och som ägs av oss, de som bygger produkten.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: Trust-nivåerna, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> och <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "äga komponenter",
+      "to": "samskapa helheten",
+      "note": "När varje team äger en komponent splittras arbetet upp i beroenden, överlämningar och integrationsmöten. I stället samskapar vi över hela produkten, med våra agenter och med varandra, och går dit det mest värdefulla arbetet finns när prioriteringarna ändras.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: flytande Driving-team äger tillsammans hela kunddomänen och går dit det mest värdefulla arbetet finns"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
       "from": "viskleken",
       "to": "noll avstånd till användarna",
-      "note": "Detta skifte gör slut på viskleken via chefer som mellanhänder och på eran av ”IT i källaren” — och placerar product engineers på noll avstånd från kunderna och användarna, så att de själva, på nära håll, kan leva sig in i deras situation, analysera och syntetisera."
-    },
-    {
-      "from": "räkna output",
-      "to": "ta ansvar för resultat",
-      "note": "Detta skifte lyfter product engineers från att räkna output till att ta ansvar för hela värdeloopen — säkerställa verklig kundeffekt, experimentera och korrigera kursen allteftersom nya insikter kommer in."
-    },
-    {
-      "from": "arbete följer människor",
-      "to": "människor följer värde",
-      "note": "Detta skifte organiserar arbetet kring värde i stället för kring befintliga roller och fasta teamgränser — product engineers går dit det mest värdefulla arbetet finns när prioriteringarna ändras, vilket håller hela organisationen anpassningsbar."
+      "note": "Vi gör slut på viskleken via chefer som mellanhänder och på eran av ”IT i källaren”. Vi arbetar på noll avstånd till kunder och användare för att själva, utan mellanled, leva oss in i deras situation, analysera och syntetisera.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving-team arbetar direkt med kunderna, inte via mellanhänder, och ser med egna ögon om utfallet faktiskt uppnåddes"
+      ]
     }
   ],
   "useHead": "Hur långt ska du gå?",
   "use": [
-    "Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, och inte alla på samma djup. Vilka som spelar roll, och hur långt och hur snabbt du tar vart och ett, beror på hur djärvt din organisation vill förstärka sin konkurrensfördel.",
-    "Se över dina val allteftersom du lär dig. Så leder du agentic shift och får det att hända på dina villkor, till nytta för din verksamhet."
+    "Dessa skiften är ingen checklista. Inte alla organisationer behöver alla sex, och inte alla i samma utsträckning. Vilka som spelar roll, och hur långt och hur snabbt du driver vart och ett, beror på hur djärvt din organisation vill förstärka sin konkurrensfördel.",
+    "Se över dina val allteftersom du lär dig. Så leder du det agentiska skiftet och genomför det på dina villkor, till nytta för din verksamhet."
   ],
   "foot": {
     "by": "Skapad och underhållen av"
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Ladda ner som Markdown",
     "themeToLight": "Byt till ljust tema",
-    "themeToDark": "Byt till mörkt tema"
+    "themeToDark": "Byt till mörkt tema",
+    "learnMore": "Läs mer"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

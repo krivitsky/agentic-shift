@@ -134,3 +134,23 @@ the subtitle was removed, and `pt.json` was re-translated for those keys only.
   community). Confirm with a native reviewer if one is available.
 
 The new kicker and 4 paragraphs are a first-pass draft, not reviewed by a native speaker.
+
+---
+
+## 2026-12-04 retranslation (seven-shift list → six shifts in three groups, "we" voice)
+
+`pt.json` was re-translated from the new `en.json` (synced from `public/v4/index.html`).
+
+- **`guardrails` kept in English — re-applied.** The `approval gates → built-in guardrails`
+  shift is back, so the reviewer's call returns: `barreiras de aprovação → guardrails
+  integrados`. The reviewer's *incorporá-la diretamente ao sistema* is fitted as
+  *guardrails incorporados diretamente nos nossos sistemas agênticos*; *ao final do processo*
+  is not used (the English no longer says the checks sit at the end).
+- **Telephone-game / zero-distance — carried over.** The English note now reads "We end …
+  We work at zero distance …", so the reviewer's three phrases were refitted into the "we"
+  voice: *comunicação indireta por meio de gestores intermediários*, *em distância zero dos
+  clientes e utilizadores*, *compreender, analisar e sintetizar necessidades diretamente da
+  fonte*. The pair stays `comunicação indireta → distância zero dos utilizadores`.
+- **`utilizadores`** — kept everywhere.
+
+Everything else is a first-pass draft, not reviewed by a native speaker.

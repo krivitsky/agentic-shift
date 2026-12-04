@@ -5,7 +5,7 @@
   "meta": {
     "title": "Agentic Shift — gjennomtenkt innføring av AI",
     "description": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
-    "keywords": "agentic shift, agentic product engineering, agentisk produktutvikling, AI-agenter, organisasjonsdesign, product engineering, Alexey Krivitsky",
+    "keywords": "agentic shift, agentic product engineering, agentisk produktutvikling, agentic engineering, AI-agenter, organisasjonsdesign, product engineering, professional agentic engineering, Alexey Krivitsky",
     "ogTitle": "Agentic Shift — gjennomtenkt innføring av AI",
     "ogDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
     "schemaDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
@@ -20,46 +20,82 @@
   "shiftIntro": [
     "Vi bruker AI-verktøy hver dag, og vi liker dem. Men AI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.",
     "Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø AI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.",
-    "Og redesignet gjelder mennesker, ikke bare agenter. Å bygge harnesses for AI er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.",
+    "Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt AI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.",
     "Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg."
   ],
-  "ownHead": "Ditt skifte",
+  "ownHead": "Gjør skiftet til ditt eget",
+  "groups": [
+    "Slik jobber vi",
+    "Slik bygger vi",
+    "Slik samarbeider vi"
+  ],
   "shifts": [
     {
+      "id": "narrow-specialists-complete-craftspeople",
+      "group": 0,
       "from": "smale spesialister",
-      "to": "ende-til-ende-håndverkere",
-      "note": "Dette skiftet gjør product engineers i stand til å gå fra smale samlebåndsspesialister til ende-til-ende-håndverkere — der AI fyller spesialisthullene og hjelper med kompetanseheving når de går inn i nye domener."
+      "to": "allsidige håndverkere",
+      "note": "Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der AI fyller spesialisthullene og hjelper oss inn på nye fagområder.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kartet</a>: den horisontale bevegelsen, mot et bredere ferdighetsomfang"
+      ]
     },
     {
-      "from": "koordinere avhengigheter",
-      "to": "ekstrem samskaping",
-      "note": "Dette skiftet erstatter koordinering av fragmenter gjennom overleveringer og integrasjonsmøter: ende-til-ende-håndverkere jobber i flyt med agentene sine og med hverandre, veksler mellom fokusert arbeid og å se på hele produktet sammen og forbedrer det som helhet."
+      "id": "counting-output-owning-outcomes",
+      "group": 0,
+      "from": "telle output",
+      "to": "eie resultater",
+      "note": "Vi slutter å telle output og tar eierskap til hele verdisløyfen: vi sikrer reell effekt for kundene, eksperimenterer og korrigerer kursen etter hvert som dataene kommer inn.",
+      "learnMore": [
+        "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kartet</a>: den vertikale bevegelsen, mot et bredere arbeidsomfang",
+        "<a href=\"https://outcomeagency.org/#driving-team\">Outcome Agency, den nye agentiske driftsmodellen</a>: Driving-team eier kunderesultatene, fra discovery til dokumentert effekt"
+      ]
     },
     {
+      "id": "coding-features-designing-agentic-systems",
+      "group": 1,
       "from": "kode funksjoner",
       "to": "designe agentiske systemer",
-      "note": "Dette skiftet flytter product engineers fra å kode funksjoner én etter én til å designe de agentiske systemene som bygger dem — selvforbedrende looper som gjør intensjon om til testet, fungerende programvare og verifiserer hver endring mot tester og spesifikasjoner, mens product engineers har ansvaret for testene og verdiloopen."
+      "note": "Vi slutter å kode funksjoner én etter én og designer i stedet de agentiske systemene som bygger dem: spesifikasjonene, konteksten, ferdighetene (skills) og arbeidsflytene som lar agenter gjøre intensjon om til fungerende programvare, og som blir bedre for hver iterasjon.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: <a href=\"https://agenticengineering.guide/tier-2\" target=\"_blank\" rel=\"noopener\">T2 Plan</a> → <a href=\"https://agenticengineering.guide/tier-5\" target=\"_blank\" rel=\"noopener\">T5 Orchestrate</a> → <a href=\"https://agenticengineering.guide/tier-6\" target=\"_blank\" rel=\"noopener\">T6 Supervise</a>"
+      ]
     },
     {
+      "id": "approval-gates-built-in-guardrails",
+      "group": 1,
+      "from": "godkjenningsporter",
+      "to": "innebygde autovern",
+      "note": "Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med autovern bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.",
+      "learnMore": [
+        "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: Trust-nivåene, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> og <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
+      ]
+    },
+    {
+      "id": "owning-components-cocreating-the-whole",
+      "group": 2,
+      "from": "eie komponenter",
+      "to": "samskape helheten",
+      "note": "Når hvert team eier en komponent, brytes arbeidet opp i avhengigheter, overleveringer og integrasjonsmøter. I stedet samskaper vi på tvers av hele produktet, med agentene våre og med hverandre, og flytter oss dit det mest verdifulle arbeidet er når prioriteringene endrer seg.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#co-creation\">Outcome Agency</a>: flytende Driving-team eier hele kundedomenet i fellesskap og flytter seg dit det mest verdifulle arbeidet er"
+      ]
+    },
+    {
+      "id": "the-telephone-game-zero-distance-to-users",
+      "group": 2,
       "from": "hviskeleken",
       "to": "null avstand til brukerne",
-      "note": "Dette skiftet gjør slutt på hviskeleken via ledere som mellomledd og på æraen med «IT i kjelleren» — og setter product engineers på null avstand til kundene og brukerne, slik at de på første hånd kan leve seg inn i situasjonen deres, analysere og syntetisere."
-    },
-    {
-      "from": "telle output",
-      "to": "ta ansvar for resultater",
-      "note": "Dette skiftet løfter product engineers fra å telle output til å ta ansvar for hele verdiloopen — sikre reell effekt for kundene, eksperimentere og korrigere kursen etter hvert som ny innsikt kommer inn."
-    },
-    {
-      "from": "arbeid følger mennesker",
-      "to": "mennesker følger verdi",
-      "note": "Dette skiftet organiserer arbeidet rundt verdi i stedet for rundt eksisterende roller og faste teamgrenser — product engineers flytter dit det mest verdifulle arbeidet er når prioriteringene endrer seg, og det holder hele organisasjonen omstillingsdyktig."
+      "note": "Vi gjør slutt på hviskeleken via ledere som mellomledd og på æraen med «IT i kjelleren». Vi jobber på null avstand til kunder og brukere for å leve oss inn i situasjonen deres, analysere og syntetisere på første hånd.",
+      "learnMore": [
+        "<a href=\"https://outcomeagency.org/#direct-customer-contact\">Outcome Agency</a>: Driving-team jobber direkte med kundene, ikke via mellomledd, og ser på første hånd om resultatet faktisk ble oppnådd"
+      ]
     }
   ],
   "useHead": "Hvor langt skal du gå?",
   "use": [
-    "Disse skiftene er ingen sjekkliste. Ikke alle organisasjoner trenger alle seks, og ikke alle i samme dybde. Hvilke som betyr noe, og hvor langt og hvor raskt du tar hvert av dem, avhenger av hvor modig organisasjonen din vil forsterke konkurransefortrinnet sitt.",
-    "Vurder valgene dine på nytt etter hvert som du lærer. Slik leder du agentic shift og får det til å skje på dine premisser, til beste for virksomheten din."
+    "Disse skiftene er ingen sjekkliste. Ikke alle organisasjoner trenger alle seks, og ikke alle i like stor grad. Hvilke som betyr noe, og hvor langt og hvor raskt du tar hvert av dem, avhenger av hvor modig organisasjonen din vil forsterke konkurransefortrinnet sitt.",
+    "Vurder valgene dine på nytt etter hvert som du lærer. Slik leder du det agentiske skiftet og får det til å skje på dine premisser, til beste for virksomheten din."
   ],
   "foot": {
     "by": "Laget og vedlikeholdt av"
@@ -67,6 +103,59 @@
   "ui": {
     "download": "Last ned som Markdown",
     "themeToLight": "Bytt til lyst tema",
-    "themeToDark": "Bytt til mørkt tema"
+    "themeToDark": "Bytt til mørkt tema",
+    "learnMore": "Les mer"
+  },
+  "sourceHashes": {
+    "meta.title": "8f0c791b3a",
+    "meta.description": "7c3e538a51",
+    "meta.keywords": "338cba8209",
+    "meta.ogTitle": "8f0c791b3a",
+    "meta.ogDescription": "7c3e538a51",
+    "meta.schemaDescription": "7c3e538a51",
+    "meta.llmsTitle": "b7b433990e",
+    "hero.kicker": "33c44d34ad",
+    "shiftHead": "abbd7ee549",
+    "ownHead": "7cc7fe0d27",
+    "useHead": "0d68f6c4ba",
+    "shiftIntro.0": "6dd5f43f23",
+    "shiftIntro.1": "a94c3b6ec2",
+    "shiftIntro.2": "987f3d0573",
+    "shiftIntro.3": "01a07960e8",
+    "groups.0": "fc03ef8194",
+    "groups.1": "6c3223a673",
+    "groups.2": "71cc9b6d18",
+    "use.0": "46c7858c5b",
+    "use.1": "854122bea6",
+    "shifts.narrow-specialists-complete-craftspeople.from": "0159e8c15a",
+    "shifts.narrow-specialists-complete-craftspeople.to": "e0cef2cecb",
+    "shifts.narrow-specialists-complete-craftspeople.note": "e58c4c8aa7",
+    "shifts.narrow-specialists-complete-craftspeople.learnMore.0": "e0bfd794f7",
+    "shifts.counting-output-owning-outcomes.from": "53dce82a7a",
+    "shifts.counting-output-owning-outcomes.to": "2a76745d6c",
+    "shifts.counting-output-owning-outcomes.note": "eb70a879ce",
+    "shifts.counting-output-owning-outcomes.learnMore.0": "c3c22d2bd7",
+    "shifts.counting-output-owning-outcomes.learnMore.1": "a0487f2ce7",
+    "shifts.coding-features-designing-agentic-systems.from": "8d7436c4cb",
+    "shifts.coding-features-designing-agentic-systems.to": "1ab9fa24d7",
+    "shifts.coding-features-designing-agentic-systems.note": "94d7f6358b",
+    "shifts.coding-features-designing-agentic-systems.learnMore.0": "0a4d98eaca",
+    "shifts.approval-gates-built-in-guardrails.from": "4c68dd84f8",
+    "shifts.approval-gates-built-in-guardrails.to": "615299d2c5",
+    "shifts.approval-gates-built-in-guardrails.note": "2f84105ffb",
+    "shifts.approval-gates-built-in-guardrails.learnMore.0": "bf680c04e8",
+    "shifts.owning-components-cocreating-the-whole.from": "3da3960342",
+    "shifts.owning-components-cocreating-the-whole.to": "4848b02057",
+    "shifts.owning-components-cocreating-the-whole.note": "fdcd27bdd4",
+    "shifts.owning-components-cocreating-the-whole.learnMore.0": "8eb4c90f61",
+    "shifts.the-telephone-game-zero-distance-to-users.from": "b0792b34c0",
+    "shifts.the-telephone-game-zero-distance-to-users.to": "b43d8b2bc1",
+    "shifts.the-telephone-game-zero-distance-to-users.note": "ec9199dd22",
+    "shifts.the-telephone-game-zero-distance-to-users.learnMore.0": "afa6702aae",
+    "foot.by": "5bfc176813",
+    "ui.download": "8026085162",
+    "ui.themeToLight": "f90085feb0",
+    "ui.themeToDark": "5ec71e472d",
+    "ui.learnMore": "824d76b124"
   }
 }

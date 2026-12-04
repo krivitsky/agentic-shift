@@ -8,24 +8,39 @@ Codziennie korzystamy z narzędzi AI i lubimy je. Ale AI to technologia zdemokra
 
 Prawdziwa praca spada więc na liderów. Każda organizacja musi zdecydować, co zmiana oznacza właśnie dla niej: jaką przewagę chce wzmocnić i jak muszą zmienić się jej struktury, role i zasady, żeby tam dotrzeć. Posypywanie starych struktur sztuczną inteligencją, bo dostawcy sieją FOMO, to nie jest ta praca.
 
-A przeprojektowanie obejmuje ludzi, nie tylko agentów. Budowanie harnessów dla AI to połowa pracy. Druga połowa to wzmacnianie ludzkiej inteligencji: jak ludzie się uczą, oceniają i decydują, gdy agenci wykonują większą część pracy.
+A przeprojektowanie obejmuje ludzi, nie tylko agentów. Budowanie harnessów dla AI to połowa pracy. Druga połowa to wzmacnianie ludzkiej inteligencji: jak ludzie się uczą, oceniają i decydują, gdy agenci wykonują coraz większą część pracy.
 
-Poniżej opisujemy zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści. Każda z nich to kierunek, nie cel: jak daleko pójść, decydujesz ty.
+Poniżej opisujemy zmiany, które widzimy w organizacjach czerpiących z AI realne korzyści. Każda z nich to kierunek, nie cel: o tym, jak daleko pójść, decydujesz ty.
 
-## Twoja zmiana
+## Weź zmianę w swoje ręce
 
-- **wąscy specjaliści → rzemieślnicy pełnego cyklu** (narrow specialists → complete craftspeople) — Ta zmiana umożliwia inżynierom produktu przejście od roli wąskich specjalistów z linii montażowej do rzemieślników pełnego cyklu — przy czym AI wypełnia luki specjalistyczne i wspiera podnoszenie kompetencji przy wchodzeniu w nowe domeny.
-- **koordynacja zależności → ekstremalne współtworzenie** (coordinating dependencies → extreme cocreation) — Ta zmiana zastępuje koordynowanie fragmentów przez przekazania i spotkania integracyjne: rzemieślnicy pełnego cyklu pracują we flow ze swoimi agentami i ze sobą nawzajem, przeplatając skupioną pracę ze wspólnym spojrzeniem na cały produkt i ulepszając go jako całość.
-- **kodowanie funkcji → projektowanie systemów agentowych** (coding features → designing agentic systems) — Ta zmiana przeprowadza inżynierów produktu od kodowania funkcji jedna po drugiej do projektowania systemów agentowych, które je budują — samodoskonalących się pętli, które zamieniają intencję w przetestowane, działające oprogramowanie i weryfikują każdą zmianę względem testów i specyfikacji, podczas gdy inżynierowie produktu odpowiadają za testy i pętlę wartości.
-- **głuchy telefon → zero dystansu do użytkowników** (the telephone game → zero distance to users) — Ta zmiana kończy z głuchym telefonem przez menedżerów-pośredników i z erą „IT siedzącego w piwnicy” — inżynierowie produktu pracują bezpośrednio przy klientach i użytkownikach, by z pierwszej ręki wczuwać się w ich sytuację, analizować i syntetyzować.
-- **liczenie outputu → odpowiedzialność za rezultaty** (counting output → owning outcomes) — Ta zmiana podnosi inżynierów produktu od liczenia outputu do odpowiedzialności za całą pętlę wartości — zapewniania realnego wpływu na klientów, eksperymentowania i korygowania kursu w miarę napływu nowych danych.
-- **praca idzie za ludźmi → ludzie idą za wartością** (work follows people → people follow value) — Ta zmiana organizuje pracę wokół wartości zamiast wokół istniejących ról i sztywnych granic zespołów — inżynierowie produktu przechodzą tam, gdzie jest najcenniejsza praca, gdy przesuwają się priorytety, dzięki czemu cała organizacja pozostaje zdolna do adaptacji.
+### Jak pracujemy
+
+- **wąscy specjaliści → rzemieślnicy pełnego cyklu** (narrow specialists → complete craftspeople) — Z wąskich specjalistów pracujących jak przy linii montażowej wyrastamy na rzemieślników pełnego cyklu (end-to-end): AI wypełnia luki w specjalistycznej wiedzy i pomaga nam wchodzić w nowe domeny.
+  - Dowiedz się więcej: [Mapa Org Topologies](https://www.orgtopologies.com/mapping): ruch w poziomie, w stronę szerszego zakresu umiejętności
+- **liczenie outputu → odpowiedzialność za rezultaty** (counting output → owning outcomes) — Przestajemy liczyć output i bierzemy odpowiedzialność za całą pętlę wartości: zapewniamy realny wpływ na klientów, eksperymentujemy i korygujemy kurs w miarę napływu dowodów.
+  - Dowiedz się więcej: [Mapa Org Topologies](https://www.orgtopologies.com/mapping): ruch w pionie, w stronę szerszego zakresu pracy
+  - Dowiedz się więcej: [Outcome Agency, nowy agentowy model operacyjny](https://outcomeagency.org/#driving-team): zespoły Driving odpowiadają za rezultaty dla klientów, od odkrywania potrzeb (discovery) po dowody
+
+### Jak budujemy
+
+- **kodowanie funkcjonalności → projektowanie systemów agentowych** (coding features → designing agentic systems) — Przestajemy kodować funkcjonalności jedną po drugiej i projektujemy systemy agentowe, które je budują: specyfikacje, kontekst, umiejętności (skills) i przepływy pracy, dzięki którym agenci zamieniają intencję w działające oprogramowanie i które doskonalą się z każdą iteracją.
+  - Dowiedz się więcej: [Przewodnik PAPE](https://agenticengineering.guide/): [T2 Plan](https://agenticengineering.guide/tier-2) → [T5 Orchestrate](https://agenticengineering.guide/tier-5) → [T6 Supervise](https://agenticengineering.guide/tier-6)
+- **bramki zatwierdzeń → wbudowane zabezpieczenia** (approval gates → built-in guardrails) — Kontrole jakości w rękach strażników bramek (etapy QA, kolejki przeglądów, komitety zmian) zastępujemy zabezpieczeniami wbudowanymi w nasze systemy agentowe: testami, specyfikacjami i automatycznymi kontrolami, przez które musi przejść każda zmiana i za które odpowiadamy my, ludzie budujący produkt.
+  - Dowiedz się więcej: [Przewodnik PAPE](https://agenticengineering.guide/): poziomy Trust, [T3 Verify](https://agenticengineering.guide/tier-3) i [T4 Enforce](https://agenticengineering.guide/tier-4)
+
+### Jak współpracujemy
+
+- **własność komponentów → współtworzenie całości** (owning components → cocreating the whole) — Gdy każdy zespół jest właścicielem jednego komponentu, praca rozpada się na zależności, przekazania i spotkania w sprawie integracji. Zamiast tego współtworzymy cały produkt z naszymi agentami i ze sobą nawzajem, a gdy zmieniają się priorytety, przechodzimy tam, gdzie jest najcenniejsza praca.
+  - Dowiedz się więcej: [Outcome Agency](https://outcomeagency.org/#co-creation): zespoły Driving o płynnym składzie wspólnie odpowiadają za całą domenę klienta i przechodzą tam, gdzie jest najcenniejsza praca
+- **głuchy telefon → zero dystansu do użytkowników** (the telephone game → zero distance to users) — Kończymy z głuchym telefonem, w którym pośredniczą menedżerowie, i z erą „IT siedzącego w piwnicy”. Pracujemy z klientami i użytkownikami bez dystansu, by z pierwszej ręki wczuwać się w ich sytuację, analizować i syntetyzować.
+  - Dowiedz się więcej: [Outcome Agency](https://outcomeagency.org/#direct-customer-contact): zespoły Driving pracują z klientami bezpośrednio, nie przez pośredników, i na własne oczy widzą, czy rezultat został osiągnięty
 
 ## Jak daleko iść?
 
-Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko pójdziesz z każdą, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.
+Te zmiany to nie lista kontrolna. Nie każda organizacja potrzebuje wszystkich sześciu i nie każdej w tym samym stopniu. To, które z nich mają znaczenie oraz jak daleko i jak szybko posuniesz się w każdej z nich, zależy od tego, jak odważnie twoja organizacja chce wzmocnić swoją przewagę konkurencyjną.
 
-Wracaj do swoich wyborów w miarę, jak się uczysz. Tak kierujesz agentic shift i przeprowadzasz go na własnych warunkach, z korzyścią dla swojej firmy.
+Wracaj do swoich wyborów w miarę, jak się uczysz. Tak prowadzisz swoją zmianę i przeprowadzasz ją na własnych warunkach, z korzyścią dla swojej firmy.
 
 ---
 
