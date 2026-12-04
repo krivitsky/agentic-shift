@@ -3,12 +3,12 @@
   "name": "Norsk",
   "dir": "/no/",
   "meta": {
-    "title": "Agentic Shift — gjennomtenkt innføring av AI",
-    "description": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
-    "keywords": "agentic shift, agentic product engineering, agentisk produktutvikling, agentic engineering, AI-agenter, organisasjonsdesign, product engineering, professional agentic engineering, Alexey Krivitsky",
-    "ogTitle": "Agentic Shift — gjennomtenkt innføring av AI",
-    "ogDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
-    "schemaDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av AI.",
+    "title": "Agentic Shift — gjennomtenkt innføring av KI",
+    "description": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av KI.",
+    "keywords": "agentic shift, agentic product engineering, agentisk produktutvikling, agentic engineering, KI-agenter, organisasjonsdesign, product engineering, professional agentic engineering, Alexey Krivitsky",
+    "ogTitle": "Agentic Shift — gjennomtenkt innføring av KI",
+    "ogDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av KI.",
+    "schemaDescription": "Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av den? Skiftene vi ser i organisasjoner som får reell nytte av KI.",
     "llmsTitle": "Agentic Shift — maskinlesbar (LLM-)versjon"
   },
   "hero": {
@@ -18,10 +18,10 @@
   },
   "shiftHead": "Hvorfor skifte?",
   "shiftIntro": [
-    "Vi bruker AI-verktøy hver dag, og vi liker dem. Men AI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.",
-    "Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø AI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.",
-    "Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt AI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.",
-    "Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg."
+    "Vi bruker KI-verktøy hver dag, og vi liker dem. Men KI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.",
+    "Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø KI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.",
+    "Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt KI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.",
+    "Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av KI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg."
   ],
   "ownHead": "Gjør skiftet til ditt eget",
   "groups": [
@@ -35,7 +35,7 @@
       "group": 0,
       "from": "smale spesialister",
       "to": "allsidige håndverkere",
-      "note": "Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der AI fyller spesialisthullene og hjelper oss inn på nye fagområder.",
+      "note": "Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der KI fyller spesialisthullene og hjelper oss inn på nye fagområder.",
       "learnMore": [
         "<a href=\"https://www.orgtopologies.com/mapping\">Org Topologies-kartet</a>: den horisontale bevegelsen, mot et bredere ferdighetsomfang"
       ]
@@ -65,8 +65,8 @@
       "id": "approval-gates-built-in-guardrails",
       "group": 1,
       "from": "godkjenningsporter",
-      "to": "innebygde autovern",
-      "note": "Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med autovern bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.",
+      "to": "innebygde rekkverk",
+      "note": "Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med rekkverk bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.",
       "learnMore": [
         "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: Trust-nivåene, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> og <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
       ]

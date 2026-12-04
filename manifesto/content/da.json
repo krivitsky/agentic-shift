@@ -65,8 +65,8 @@
       "id": "approval-gates-built-in-guardrails",
       "group": 1,
       "from": "godkendelsesporte",
-      "to": "indbyggede autoværn",
-      "note": "Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med autoværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.",
+      "to": "indbyggede sikkerhedsværn",
+      "note": "Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med sikkerhedsværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.",
       "learnMore": [
         "<a href=\"https://agenticengineering.guide/\" target=\"_blank\" rel=\"noopener\">PAPE-guiden</a>: Trust-niveauerne, <a href=\"https://agenticengineering.guide/tier-3\" target=\"_blank\" rel=\"noopener\">T3 Verify</a> og <a href=\"https://agenticengineering.guide/tier-4\" target=\"_blank\" rel=\"noopener\">T4 Enforce</a>"
       ]

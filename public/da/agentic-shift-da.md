@@ -26,7 +26,7 @@ Nedenfor er de skift, vi ser i organisationer, der får reel gavn af AI. Hvert s
 
 - **kode features → designe agentiske systemer** (coding features → designing agentic systems) — Vi holder op med at kode features én ad gangen og designer i stedet de agentiske systemer, der bygger dem: de specifikationer, den kontekst, de skills og workflows, der lader agenter omsætte intention til fungerende software, og som bliver bedre for hver iteration.
   - Læs mere: [PAPE-guiden](https://agenticengineering.guide/): [T2 Plan](https://agenticengineering.guide/tier-2) → [T5 Orchestrate](https://agenticengineering.guide/tier-5) → [T6 Supervise](https://agenticengineering.guide/tier-6)
-- **godkendelsesporte → indbyggede autoværn** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med autoværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.
+- **godkendelsesporte → indbyggede sikkerhedsværn** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med sikkerhedsværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.
   - Læs mere: [PAPE-guiden](https://agenticengineering.guide/): Trust-niveauerne, [T3 Verify](https://agenticengineering.guide/tier-3) og [T4 Enforce](https://agenticengineering.guide/tier-4)
 
 ### Sådan samarbejder vi

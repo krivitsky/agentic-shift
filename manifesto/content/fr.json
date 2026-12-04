@@ -74,7 +74,7 @@
     {
       "id": "owning-components-cocreating-the-whole",
       "group": 2,
-      "from": "se répartir les composants",
+      "from": "chacun son composant",
       "to": "cocréer l’ensemble",
       "note": "Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.",
       "learnMore": [

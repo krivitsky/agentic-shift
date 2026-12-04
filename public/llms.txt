@@ -170,7 +170,7 @@ Voici les virages que nous observons dans les organisations qui tirent un réel 
 
 #### Comment nous collaborons
 
-- **se répartir les composants → cocréer l’ensemble** (owning components → cocreating the whole) — Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.
+- **chacun son composant → cocréer l’ensemble** (owning components → cocreating the whole) — Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.
   - En savoir plus: Outcome Agency (https://outcomeagency.org/#co-creation) : des équipes Driving fluides partagent la responsabilité de tout le domaine client et vont là où le travail apporte le plus de valeur
 - **le téléphone sans fil → distance zéro avec les utilisateurs** (the telephone game → zero distance to users) — Nous mettons fin au téléphone sans fil par l’intermédiaire de managers-relais, et à l’ère de « l’informatique reléguée au sous-sol ». Nous travaillons à distance zéro avec les clients et les utilisateurs, pour faire preuve d’empathie, analyser et synthétiser de première main.
   - En savoir plus: Outcome Agency (https://outcomeagency.org/#direct-customer-contact) : les équipes Driving travaillent directement avec les clients, sans intermédiaires, et constatent de première main si le résultat est bien là
@@ -429,7 +429,7 @@ Nedenfor er de skift, vi ser i organisationer, der får reel gavn af AI. Hvert s
 
 - **kode features → designe agentiske systemer** (coding features → designing agentic systems) — Vi holder op med at kode features én ad gangen og designer i stedet de agentiske systemer, der bygger dem: de specifikationer, den kontekst, de skills og workflows, der lader agenter omsætte intention til fungerende software, og som bliver bedre for hver iteration.
   - Læs mere: PAPE-guiden (https://agenticengineering.guide/): T2 Plan (https://agenticengineering.guide/tier-2) → T5 Orchestrate (https://agenticengineering.guide/tier-5) → T6 Supervise (https://agenticengineering.guide/tier-6)
-- **godkendelsesporte → indbyggede autoværn** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med autoværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.
+- **godkendelsesporte → indbyggede sikkerhedsværn** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontrol hos portvogtere (QA-faser, review-køer, ændringsråd) med sikkerhedsværn, der er bygget ind i vores agentiske systemer: tests, specifikationer og automatiske tjek, som enhver ændring skal igennem, og som ejes af os, der bygger produktet.
   - Læs mere: PAPE-guiden (https://agenticengineering.guide/): Trust-niveauerne, T3 Verify (https://agenticengineering.guide/tier-3) og T4 Enforce (https://agenticengineering.guide/tier-4)
 
 #### Sådan samarbejder vi
@@ -451,19 +451,19 @@ Revurder dine valg, efterhånden som du lærer. Sådan leder du det agentiske sk
 
 ### Hvorfor skifte?
 
-Vi bruker AI-verktøy hver dag, og vi liker dem. Men AI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.
+Vi bruker KI-verktøy hver dag, og vi liker dem. Men KI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.
 
-Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø AI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.
+Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø KI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.
 
-Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt AI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.
+Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt KI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.
 
-Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg.
+Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av KI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg.
 
 ### Gjør skiftet til ditt eget
 
 #### Slik jobber vi
 
-- **smale spesialister → allsidige håndverkere** (narrow specialists → complete craftspeople) — Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der AI fyller spesialisthullene og hjelper oss inn på nye fagområder.
+- **smale spesialister → allsidige håndverkere** (narrow specialists → complete craftspeople) — Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der KI fyller spesialisthullene og hjelper oss inn på nye fagområder.
   - Les mer: Org Topologies-kartet (https://www.orgtopologies.com/mapping): den horisontale bevegelsen, mot et bredere ferdighetsomfang
 - **telle output → eie resultater** (counting output → owning outcomes) — Vi slutter å telle output og tar eierskap til hele verdisløyfen: vi sikrer reell effekt for kundene, eksperimenterer og korrigerer kursen etter hvert som dataene kommer inn.
   - Les mer: Org Topologies-kartet (https://www.orgtopologies.com/mapping): den vertikale bevegelsen, mot et bredere arbeidsomfang
@@ -473,7 +473,7 @@ Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert s
 
 - **kode funksjoner → designe agentiske systemer** (coding features → designing agentic systems) — Vi slutter å kode funksjoner én etter én og designer i stedet de agentiske systemene som bygger dem: spesifikasjonene, konteksten, ferdighetene (skills) og arbeidsflytene som lar agenter gjøre intensjon om til fungerende programvare, og som blir bedre for hver iterasjon.
   - Les mer: PAPE-guiden (https://agenticengineering.guide/): T2 Plan (https://agenticengineering.guide/tier-2) → T5 Orchestrate (https://agenticengineering.guide/tier-5) → T6 Supervise (https://agenticengineering.guide/tier-6)
-- **godkjenningsporter → innebygde autovern** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med autovern bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.
+- **godkjenningsporter → innebygde rekkverk** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med rekkverk bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.
   - Les mer: PAPE-guiden (https://agenticengineering.guide/): Trust-nivåene, T3 Verify (https://agenticengineering.guide/tier-3) og T4 Enforce (https://agenticengineering.guide/tier-4)
 
 #### Slik samarbeider vi

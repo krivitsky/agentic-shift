@@ -4,19 +4,19 @@ _Teknologien er kommet. Men er organisasjonene våre formet for å dra nytte av 
 
 ## Hvorfor skifte?
 
-Vi bruker AI-verktøy hver dag, og vi liker dem. Men AI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.
+Vi bruker KI-verktøy hver dag, og vi liker dem. Men KI er en demokratisert teknologi: alle har den, så alene gir den ingen et fortrinn. Den forsterker det en organisasjon allerede er.
 
-Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø AI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.
+Dermed ligger det egentlige arbeidet hos lederne. Hver organisasjon må avgjøre hva skiftet betyr for den: hvilket fortrinn den vil forsterke, og hvordan strukturene, rollene og reglene må endres for å komme dit. Å strø KI over gamle strukturer fordi leverandører sprer FOMO, er ikke det arbeidet.
 
-Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt AI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.
+Og redesignet gjelder mennesker, ikke bare agenter. Å bygge rammeverk rundt KI (såkalte harnesses) er halve jobben. Den andre halvdelen er å forsterke menneskelig intelligens: hvordan mennesker lærer, vurderer og beslutter når agenter gjør mer av arbeidet.
 
-Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg.
+Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av KI. Hvert skifte er en retning, ikke et mål: hvor langt du tar det, er ditt valg.
 
 ## Gjør skiftet til ditt eget
 
 ### Slik jobber vi
 
-- **smale spesialister → allsidige håndverkere** (narrow specialists → complete craftspeople) — Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der AI fyller spesialisthullene og hjelper oss inn på nye fagområder.
+- **smale spesialister → allsidige håndverkere** (narrow specialists → complete craftspeople) — Vi går fra å være smale samlebåndsspesialister til å bli ende-til-ende-håndverkere, der KI fyller spesialisthullene og hjelper oss inn på nye fagområder.
   - Les mer: [Org Topologies-kartet](https://www.orgtopologies.com/mapping): den horisontale bevegelsen, mot et bredere ferdighetsomfang
 - **telle output → eie resultater** (counting output → owning outcomes) — Vi slutter å telle output og tar eierskap til hele verdisløyfen: vi sikrer reell effekt for kundene, eksperimenterer og korrigerer kursen etter hvert som dataene kommer inn.
   - Les mer: [Org Topologies-kartet](https://www.orgtopologies.com/mapping): den vertikale bevegelsen, mot et bredere arbeidsomfang
@@ -26,7 +26,7 @@ Nedenfor er skiftene vi ser i organisasjoner som får reell nytte av AI. Hvert s
 
 - **kode funksjoner → designe agentiske systemer** (coding features → designing agentic systems) — Vi slutter å kode funksjoner én etter én og designer i stedet de agentiske systemene som bygger dem: spesifikasjonene, konteksten, ferdighetene (skills) og arbeidsflytene som lar agenter gjøre intensjon om til fungerende programvare, og som blir bedre for hver iterasjon.
   - Les mer: [PAPE-guiden](https://agenticengineering.guide/): [T2 Plan](https://agenticengineering.guide/tier-2) → [T5 Orchestrate](https://agenticengineering.guide/tier-5) → [T6 Supervise](https://agenticengineering.guide/tier-6)
-- **godkjenningsporter → innebygde autovern** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med autovern bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.
+- **godkjenningsporter → innebygde rekkverk** (approval gates → built-in guardrails) — Vi erstatter kvalitetskontroll hos portvoktere (QA-faser, review-køer, endringsråd) med rekkverk bygget inn i de agentiske systemene våre: tester, spesifikasjoner og automatiske kontroller som hver endring må gjennom, og som eies av oss, de som bygger produktet.
   - Les mer: [PAPE-guiden](https://agenticengineering.guide/): Trust-nivåene, [T3 Verify](https://agenticengineering.guide/tier-3) og [T4 Enforce](https://agenticengineering.guide/tier-4)
 
 ### Slik samarbeider vi

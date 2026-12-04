@@ -31,7 +31,7 @@ Voici les virages que nous observons dans les organisations qui tirent un réel 
 
 ### Comment nous collaborons
 
-- **se répartir les composants → cocréer l’ensemble** (owning components → cocreating the whole) — Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.
+- **chacun son composant → cocréer l’ensemble** (owning components → cocreating the whole) — Quand chaque équipe a son composant, le travail se morcelle en dépendances, passations et réunions d’intégration. Nous, au contraire, cocréons l’ensemble du produit avec nos agents et entre nous, et nous allons là où le travail apporte le plus de valeur à mesure que les priorités changent.
   - En savoir plus: [Outcome Agency](https://outcomeagency.org/#co-creation) : des équipes Driving fluides partagent la responsabilité de tout le domaine client et vont là où le travail apporte le plus de valeur
 - **le téléphone sans fil → distance zéro avec les utilisateurs** (the telephone game → zero distance to users) — Nous mettons fin au téléphone sans fil par l’intermédiaire de managers-relais, et à l’ère de « l’informatique reléguée au sous-sol ». Nous travaillons à distance zéro avec les clients et les utilisateurs, pour faire preuve d’empathie, analyser et synthétiser de première main.
   - En savoir plus: [Outcome Agency](https://outcomeagency.org/#direct-customer-contact) : les équipes Driving travaillent directement avec les clients, sans intermédiaires, et constatent de première main si le résultat est bien là
