@@ -21,12 +21,12 @@ Below are the shifts we see in organizations that get real benefit from AI. Each
 
 ### Own your shift
 
-- **narrow specialists → complete craftspeople** — This shift enables product engineers to move from narrow, assembly-line specialists to end-to-end craftspeople — with AI filling the specialist gaps and offering upskilling for entering new domains.
-- **coordinating dependencies → extreme cocreation** — This shift replaces coordinating fragments through handoffs and integration meetings: complete craftspeople work in flow with their agents and with each other, alternating between focused work and looking at the whole product together, improving it as a whole.
-- **coding features → designing agentic systems** — This shift moves product engineers from coding features one by one to designing the agentic systems that build them — self-improving loops that turn intent into tested, working software and verify every change against tests and specs, while product engineers own the tests and the value loop.
-- **the telephone game → zero distance to users** — This shift ends the telephone game through manager-proxies and the era of “IT sitting in the basement” — putting product engineers at zero distance with customers and users, to empathize, analyze, and synthesize firsthand.
-- **counting output → owning outcomes** — This shift elevates product engineers from counting output to owning the complete value loop — ensuring real customer impact, experimenting and course-correcting as the evidence comes in.
-- **work follows people → people follow value** — This shift organizes work around value instead of existing roles and static team boundaries — product engineers move to where the most valuable work is as priorities change, which keeps the whole organization adaptable.
+- **narrow specialists → complete craftspeople** — We grow from narrow, assembly-line specialists into end-to-end craftspeople, with AI filling the specialist gaps and helping us enter new domains.
+- **counting output → owning outcomes** — We stop counting output and own the complete value loop: we ensure real customer impact, experiment, and change course as the evidence comes in.
+- **coding features → designing agentic systems** — We stop coding features one by one and design the agentic systems that build them: the specs, context, skills and workflows that let agents turn intent into working software, and that improve with every iteration.
+- **approval gates → built-in guardrails** — We replace quality checks by gatekeepers (QA stages, review queues, change boards) with guardrails built into our agentic systems: tests, specs and automated checks that every change must pass, owned by us, the people who build the product.
+- **owning components → cocreating the whole** — When each team owns a component, work breaks into dependencies, handoffs and integration meetings. Instead, we cocreate across the whole product with our agents and with each other, and move to where the most valuable work is as priorities change.
+- **the telephone game → zero distance to users** — We end the telephone game through manager-proxies and the era of “IT sitting in the basement”. We work at zero distance with customers and users, to empathize, analyze, and synthesize firsthand.
 
 ### How far to shift?
 

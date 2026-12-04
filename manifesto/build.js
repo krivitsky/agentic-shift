@@ -328,6 +328,32 @@ function sitemap() {
     + `${urls.join('\n')}\n</urlset>\n`;
 }
 
+// ── English Markdown = the live page ──────────────────────────────────
+// The README block, the English part of llms.txt and agentic-shift-en.md are
+// read from the live version page, not en.json: en.json still carries the v3
+// shifts for the translations, and other sessions copy the shift list from the
+// README (2026-12-04: an orgtopologies draft quoted two retired shifts from it).
+// Throws if the page's structure changes, so the README can't silently drift.
+function liveEn() {
+  const rel = `public/${LIVE}/index.html`;
+  const h = read(path.join(ROOT, rel));
+  const one = (re, what) => { const m = h.match(re); if (!m) throw new Error(`liveEn: ${rel} has no ${what}`); return m[1]; };
+  const paras = (html) => [...html.matchAll(/<p>([\s\S]*?)<\/p>/g)].map((m) => m[1].trim());
+  const sec = (id) => one(new RegExp(`<section class="sec" id="${id}">([\\s\\S]*?)</section>`), `#${id} section`);
+  const why = sec('why-shift'), far = sec('how-far');
+  const kicker = [...one(/<p class="kicker"[^>]*>([\s\S]*?)<\/p>/, 'kicker').matchAll(/<span class="kl">([\s\S]*?)<\/span>/g)].map((m) => m[1]).join(' ');
+  const shifts = [...h.matchAll(/<li class="row"[\s\S]*?<div class="from">([\s\S]*?)<\/div>\s*<div class="to">([\s\S]*?)<\/div>[\s\S]*?<p class="note">([\s\S]*?)<\/p>/g)]
+    .map((m) => ({ from: entities(m[1].trim()), to: entities(m[2].trim()), note: m[3].split('<span class="learn-more">')[0].trim() }));
+  const c = { ...en, hero: { ...en.hero, kicker },
+    shiftHead: one(/id="why-shift">\s*<h2>([\s\S]*?)<\/h2>/, 'Why heading'), shiftIntro: paras(why),
+    ownHead: one(/<h2 id="own-head">([\s\S]*?)<\/h2>/, 'Own heading'), shifts,
+    useHead: one(/id="how-far">\s*<h2>([\s\S]*?)<\/h2>/, 'How far heading'), use: paras(far) };
+  const rowCount = (h.match(/<li class="row"/g) || []).length;
+  if (!shifts.length || shifts.length !== rowCount || !c.shiftIntro.length || !c.use.length)
+    throw new Error(`liveEn: parsed ${shifts.length}/${rowCount} shifts, ${c.shiftIntro.length} intro and ${c.use.length} how-far paragraphs from ${rel}`);
+  return c;
+}
+
 // ── llms.txt / README manifesto blocks (between markers) ──
 const plain = (s) => inline(s, { emphasis: 'none', links: 'paren' });
 const md = (s) => inline(s, { emphasis: 'md', links: 'md' });
@@ -336,16 +362,17 @@ const md = (s) => inline(s, { emphasis: 'md', links: 'md' });
 // reading the file sees all languages. Translated pairs carry the English pair.
 function llmsBlock() {
   return LANGS.map((l) => {
-    const c = view(all[l]);
+    const c = l === 'en' ? view(liveEn()) : view(all[l]);
     return [`## Manifesto (${l === 'en' ? 'English' : c.name})`, '',
       `**Agentic Shift** — ${plain(c.hero.kicker)}`, '', pageMd(c, plain, 3)].join('\n');
   }).join('\n\n');
 }
 
 function readmeBlock() {
-  return ['> _Generated from [`manifesto/content/en.json`](manifesto/content/en.json) — edit the JSON '
-    + '(and its siblings for other languages), then run `node manifesto/build.js`. Do not edit this section by hand._', '',
-  `_${md(en.hero.kicker)}_`, '', pageMd(en, md, 2)].join('\n');
+  const c = liveEn();
+  return [`> _Generated from the live homepage source [\`public/${LIVE}/index.html\`](public/${LIVE}/index.html) by `
+    + '`node manifesto/build.js`. Do not edit this section by hand._', '',
+  `_${md(c.hero.kicker)}_`, '', pageMd(c, md, 2)].join('\n');
 }
 
 // Standalone, downloadable Markdown of one language's page.
@@ -426,7 +453,7 @@ for (const lang of LANGS) {
     written.push(path.relative(ROOT, dest));
   }
   const mdDest = path.join(path.dirname(dest), `agentic-shift-${c.lang}.md`);
-  fs.writeFileSync(mdDest, downloadMd(c));
+  fs.writeFileSync(mdDest, downloadMd(lang === 'en' ? view(liveEn()) : c));
   written.push(path.relative(ROOT, mdDest));
 }
 
