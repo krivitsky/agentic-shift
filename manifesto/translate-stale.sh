@@ -27,13 +27,13 @@ one() {
   : > "$log"
   for round in 1 2 3; do
     claude -p --settings "$NO_TG" --permission-mode acceptEdits \
-      --allowedTools "Read" "Edit" "Write" "Grep" "Glob" "Bash(node manifesto/build.js:*)" "Bash(python3:*)" \
+      --allowedTools "Read,Edit,Write,Grep,Glob,Bash(node manifesto/build.js:*),Bash(python3:*)" -- \
       "Read manifesto/i18n/translate.md and follow it. Language: $lang. Translate ONLY these keys of manifesto/content/$lang.json from manifesto/content/en.json (other keys stay as they are): $keys
 ${findings:+A reviewer back-translated your previous version and asked for these fixes; apply the ones that are right:
 $findings}
-Reply with one line per key: key · new text." >> "$log" 2>&1
-    findings=$(claude -p --settings "$NO_TG" --allowedTools "Read" "Grep" "Glob" \
-      "Read manifesto/i18n/backcheck.md and follow it. Language: $lang. Keys to check: $keys" 2>&1)
+Reply with one line per key: key · new text." < /dev/null >> "$log" 2>&1
+    findings=$(claude -p --settings "$NO_TG" --allowedTools "Read,Grep,Glob" -- \
+      "Read manifesto/i18n/backcheck.md and follow it. Language: $lang. Keys to check: $keys" < /dev/null 2>&1)
     printf '\n--- backcheck round %s ---\n%s\n' "$round" "$findings" >> "$log"
     if grep -q 'VERDICT: CLEAN' <<<"$findings"; then
       # shellcheck disable=SC2086
