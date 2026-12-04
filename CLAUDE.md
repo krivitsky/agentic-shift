@@ -29,6 +29,7 @@ agentic shift on their own terms, plus the Agentic Shift Munich meetups. Run by 
      Empty output = no Actions configured (currently the case) — say so rather than silently skipping.
   3. **Verify live, don't trust green.** Vercel `success` means the build finished, not that the CDN serves it. `curl` the affected public URL(s) and confirm a `200` **and** an expected content marker (e.g. the new string/CSS value). Only after that is the deploy "done".
 - Report the final combined state, each status/check line, the Vercel `target_url`, and the live-verify result.
+- **Ship with `bin/ship.sh`** (AK 2026-12-04): it pushes (pre-push gate), waits for Vercel, prints every status/check line and the push→success seconds, curls each changed page, then adds the changed sitemap pages to the central Google indexing queue (`~/src/aidy/cron/bin/gsc-queue.py`, `--first` for `/` and `/munich`). Never request indexing yourself. Missed a queue step: `bin/ship.sh --queue-only <from-sha> <to-sha>`.
 
 ## Routes
 - `/` → the homepage: whichever version page `manifesto/live.json` names (now **v3**: "Agentic / Shift" hero + subtitle, Why shift? · Own your shift (six shift sliders) · How far to shift? · What's Next?), served with the homepage head. See §Versions. Light theme by default with a remembered sun/moon toggle.
