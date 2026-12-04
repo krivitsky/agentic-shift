@@ -19,7 +19,7 @@ Never touch `sourceHashes`; the script stamps them after the check passes.
 - The language's own typography (quotes, dashes, French spaces before : ; ? !, CJK full-width punctuation).
 - Terminology consistent with orgtopologies.com: grep /Users/alexey/src/orgtopologies/site/src/i18n/<lang>/.
 - Native-reviewer corrections in manifesto/reviews/<lang>.md (if present) always apply.
-- Ukrainian: /Users/alexey/src/scrumua/.claude/skills/scrumua-ukrainian/SKILL.md (shared rules + §8), and run its check.py on the changed text.
+- Ukrainian: /Users/alexey/src/scrumua/.claude/skills/scrumua-blog/ukrainian.md (shared rules + §8), and run /Users/alexey/src/scrumua/.claude/skills/scrumua-blog/ukrainian/check.py on the changed text.
 - Japanese: /Users/alexey/src/aidy/.claude/skills/ot-natural-japanese/SKILL.md, quick mode + its lint script.
 
 ## Check
