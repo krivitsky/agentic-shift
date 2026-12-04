@@ -12,7 +12,6 @@
  *   public/<lang>/agentic-shift-<lang>.md  downloadable Markdown, per language (en too)
  *   public/sitemap.xml
  *   the MANIFESTO-marked region of public/llms.txt (all languages)
- *   the MANIFESTO-marked region of README.md (English)
  *
  * Everything outside the MANIFESTO markers (llms.txt's summary/Meetups/Links,
  * the README's tech details) is hand-written and left alone. The version pages
@@ -329,11 +328,11 @@ function sitemap() {
 }
 
 // ── English Markdown = the live page ──────────────────────────────────
-// The README block, the English part of llms.txt and agentic-shift-en.md are
+// The English part of llms.txt and agentic-shift-en.md are
 // read from the live version page, not en.json: en.json still carries the v3
 // shifts for the translations, and other sessions copy the shift list from the
 // README (2026-12-04: an orgtopologies draft quoted two retired shifts from it).
-// Throws if the page's structure changes, so the README can't silently drift.
+// Throws if the page's structure changes, so these can't silently drift.
 function liveEn() {
   const rel = `public/${LIVE}/index.html`;
   const h = read(path.join(ROOT, rel));
@@ -354,7 +353,7 @@ function liveEn() {
   return c;
 }
 
-// ── llms.txt / README manifesto blocks (between markers) ──
+// ── llms.txt manifesto block (between markers) ──
 const plain = (s) => inline(s, { emphasis: 'none', links: 'paren' });
 const md = (s) => inline(s, { emphasis: 'md', links: 'md' });
 
@@ -366,13 +365,6 @@ function llmsBlock() {
     return [`## Manifesto (${l === 'en' ? 'English' : c.name})`, '',
       `**Agentic Shift** — ${plain(c.hero.kicker)}`, '', pageMd(c, plain, 3)].join('\n');
   }).join('\n\n');
-}
-
-function readmeBlock() {
-  const c = liveEn();
-  return [`> _Generated from the live homepage source [\`public/${LIVE}/index.html\`](public/${LIVE}/index.html) by `
-    + '`node manifesto/build.js`. Do not edit this section by hand._', '',
-  `_${md(c.hero.kicker)}_`, '', pageMd(c, md, 2)].join('\n');
 }
 
 // Standalone, downloadable Markdown of one language's page.
@@ -464,7 +456,6 @@ fs.writeFileSync(path.join(PUBLIC, 'sitemap.xml'), sitemap());
 written.push('public/sitemap.xml');
 
 writeMarked('public/llms.txt', llmsBlock());
-writeMarked('README.md', readmeBlock());
 
 console.log(`Built ${LANGS.length} language(s):\n${written.map((w) => `  ${w}`).join('\n')}`);
 if (missing.length) {
