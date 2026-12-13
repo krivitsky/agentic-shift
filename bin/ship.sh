@@ -2,7 +2,7 @@
 # Deploy agenticshift.org — run ONLY when Alexey says "deploy" (AK 2026-12-12/13: production waits for his word).
 # Prebuilt since 2026-12-13: Git-triggered Vercel deploys are disabled on the project, so a push to main deploys nothing.
 # This script: re-translate stale keys → push main (the .githooks/pre-push gate runs) → `vercel pull` (settings) →
-# `vercel build --prod` locally → `vercel deploy --prebuilt --prod` → wait until the live home page is the built one →
+# `vercel build --prod` locally → `vercel deploy --prebuilt --prod` → wait until agenticshift.org serves that deployment →
 # browser smoke (~/src/aidy/cron/bin/site-smoke.mjs: 200, title, console, images, nav) → add the pages changed since
 # the last production deploy to the central Google indexing queue (~/.claude/CLAUDE.md § Google indexing). Never creates
 # a Vercel preview: reviews run locally (npx serve public, on the Mac mini IP), production only via this script.
@@ -72,13 +72,16 @@ vercel pull --yes --environment=production >/dev/null || { echo "✘ vercel pull
 vercel build --prod --yes >/dev/null || { echo "✘ vercel build failed — nothing deployed"; exit 1; }
 B=$(date +%s)
 OUT=$(vercel deploy --prebuilt --prod --yes 2>&1) || { echo "$OUT" | tail -15; echo "✘ deploy failed"; exit 1; }
-URL=$(echo "$OUT" | grep -oE 'https://agentic-shift-[a-z0-9-]+\.vercel\.app' | head -1)
-echo "deployed: ${URL:-?} (build $((B - T0))s incl. push+gate, upload $(( $(date +%s) - B ))s)"
+URL=$(echo "$OUT" | grep -oE 'https://agentic-shift-[a-z0-9-]+\.vercel\.app' | head -1 || true)
+[ -n "$URL" ] || { echo "$OUT" | tail -15; echo "✘ no deployment URL in the deploy output"; exit 1; }
+ID=$(vercel api "/v13/deployments/${URL#https://}" --raw 2>/dev/null | python3 -c "import json,sys; print(json.load(sys.stdin).get('id',''))")
+[ -n "$ID" ] || { echo "✘ could not read the deployment id of $URL — check it by hand (vercel inspect $URL)"; exit 1; }
+echo "deployed: $URL (push+gate+build $((B - T0))s, upload $(( $(date +%s) - B ))s)"
 
-# live = the home page on the custom domain is byte-identical to the built one
+# live = the custom domain serves this deployment (a byte compare of one file passes at once when that file did not change)
 i=0
-until curl -s "$ORIGIN/?v=$(date +%s)$i" | cmp -s - .vercel/output/static/index.html; do
-  i=$((i + 1)); [ $i -gt 60 ] && { echo "✘ $ORIGIN/ does not serve the new build after 3 min"; exit 1; }; sleep 3
+until [ "$(vercel api "/v13/deployments/agenticshift.org" --raw 2>/dev/null | python3 -c "import json,sys; print(json.load(sys.stdin).get('id',''))")" = "$ID" ]; do
+  i=$((i + 1)); [ $i -gt 40 ] && { echo "✘ agenticshift.org does not serve $ID after 2 min"; exit 1; }; sleep 3
 done
 echo "live: $ORIGIN — push → live $(( $(date +%s) - T0 ))s"
 node "$HOME/src/aidy/cron/bin/site-smoke.mjs" "$ORIGIN" "/=Agentic Shift" /munich /community \
