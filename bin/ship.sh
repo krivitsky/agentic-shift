@@ -1,11 +1,14 @@
 #!/usr/bin/env bash
-# Ship to agenticshift.org: push main, watch the Vercel deploy to live, time it,
-# then add the pages this push changed to the central Google indexing queue
-# (~/.claude/CLAUDE.md § Google indexing, AK 2026-12-04). Never requests indexing itself.
-# Before pushing, stale translations are re-translated (manifesto/translate-stale.sh).
+# Deploy agenticshift.org — run ONLY when Alexey says "deploy" (AK 2026-12-12/13: production waits for his word).
+# Prebuilt since 2026-12-13: Git-triggered Vercel deploys are disabled on the project, so a push to main deploys nothing.
+# This script: re-translate stale keys → push main (the .githooks/pre-push gate runs) → `vercel pull` (settings) →
+# `vercel build --prod` locally → `vercel deploy --prebuilt --prod` → wait until the live home page is the built one →
+# browser smoke (~/src/aidy/cron/bin/site-smoke.mjs: 200, title, console, images, nav) → add the pages changed since
+# the last production deploy to the central Google indexing queue (~/.claude/CLAUDE.md § Google indexing). Never creates
+# a Vercel preview: reviews run locally (npx serve public, on the Mac mini IP), production only via this script.
 #
-#   bin/ship.sh                  push + watch + queue
-#   bin/ship.sh --queue-only A B queue the pages changed between commits A..B (no push)
+#   bin/ship.sh                  push + build + deploy + live check + smoke + queue
+#   bin/ship.sh --queue-only A B queue the pages changed between commits A..B (no push, no deploy)
 #
 # Changed page → URL: public/index.html → /, public/<x>/index.html → /<x>/ (or /<x> when the
 # sitemap lists it without a slash), public/<x>.html → /<x>. Only URLs listed in
@@ -53,20 +56,31 @@ if ! node manifesto/build.js --stale >/dev/null; then
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
 fi
 
-BASE=$(git rev-parse '@{u}')
+[ "$(git branch --show-current)" = main ] || { echo "✘ not on main"; exit 1; }
+[ -z "$(git status --porcelain)" ] || { echo "✘ uncommitted changes — commit or revert first (the build must equal HEAD)"; exit 1; }
 T0=$(date +%s)
 git push origin main   # runs the .githooks/pre-push gate; never bypass
 SHA=$(git rev-parse HEAD)
-[ "$SHA" = "$BASE" ] && { echo "nothing to push"; exit 0; }
+[ "$SHA" = "$(git rev-parse origin/main)" ] || { echo "✘ HEAD is not on origin/main"; exit 1; }
+# the commit production serves now = the base for the indexing queue (CLI deploys carry githubCommitSha too)
+BASE=$(vercel api "/v6/deployments?projectId=agentic-shift&target=production&state=READY&limit=1" --raw 2>/dev/null \
+  | python3 -c "import json,sys; d=json.load(sys.stdin)['deployments']; print(d[0]['meta'].get('githubCommitSha','') if d else '')" || true)
+git cat-file -e "${BASE:-x}^{commit}" 2>/dev/null || BASE=$(git rev-parse "$SHA~1")
+[ "$BASE" = "$SHA" ] && echo "production already serves ${SHA:0:7} — deploying again anyway"
 
-for _ in $(seq 1 60); do
-  state=$(gh api "repos/$REPO/commits/$SHA/status" --jq .state)
-  [ "$state" != pending ] && break
-  sleep 5
+vercel pull --yes --environment=production >/dev/null || { echo "✘ vercel pull failed"; exit 1; }
+vercel build --prod --yes >/dev/null || { echo "✘ vercel build failed — nothing deployed"; exit 1; }
+B=$(date +%s)
+OUT=$(vercel deploy --prebuilt --prod --yes 2>&1) || { echo "$OUT" | tail -15; echo "✘ deploy failed"; exit 1; }
+URL=$(echo "$OUT" | grep -oE 'https://agentic-shift-[a-z0-9-]+\.vercel\.app' | head -1)
+echo "deployed: ${URL:-?} (build $((B - T0))s incl. push+gate, upload $(( $(date +%s) - B ))s)"
+
+# live = the home page on the custom domain is byte-identical to the built one
+i=0
+until curl -s "$ORIGIN/?v=$(date +%s)$i" | cmp -s - .vercel/output/static/index.html; do
+  i=$((i + 1)); [ $i -gt 60 ] && { echo "✘ $ORIGIN/ does not serve the new build after 3 min"; exit 1; }; sleep 3
 done
-gh api "repos/$REPO/commits/$SHA/status" --jq '.state, (.statuses[] | "  \(.state)  \(.context)  \(.target_url)")'
-checks=$(gh api "repos/$REPO/commits/$SHA/check-runs" --jq '.check_runs[] | "  \(.name): \(.status)/\(.conclusion)"')
-echo "${checks:-  check-runs: none (no Actions configured)}"
-[ "$state" = success ] || { echo "✘ deploy $state — nothing queued"; exit 1; }
-echo "push → Vercel success: $(( $(date +%s) - T0 ))s"
+echo "live: $ORIGIN — push → live $(( $(date +%s) - T0 ))s"
+node "$HOME/src/aidy/cron/bin/site-smoke.mjs" "$ORIGIN" "/=Agentic Shift" /munich /community \
+  || { echo "✘ browser smoke failed on production — check now"; exit 1; }
 queue "$BASE" "$SHA"

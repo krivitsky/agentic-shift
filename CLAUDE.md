@@ -19,17 +19,10 @@ agentic shift on their own terms, plus the Agentic Shift Munich meetups. Run by 
 - **The manifesto pages are generated** (zero-dep Node generator) — see §Manifesto i18n. Generated HTML is committed, so the *deploy* still runs no build; the generator is only for editing content.
 
 ## Deploy
-- Vercel, auto-deploys on push to `main`. Commit + push only when asked.
-- **When the user says "commit"/"push": commit, push, then run the full deploy check below and report it.** Don't stop at the first status line — report **all** statuses and check-runs, then confirm the change is actually live.
-  1. **Poll combined status** until terminal (`pending` → `success`/`failure`/`error`):
-     `gh api repos/krivitsky/agentic-shift/commits/<sha>/status --jq '.state, (.statuses[] | "  \(.state)  \(.context)  \(.target_url)")'`
-     Report the combined `state` **and every** status context (there's usually one, `Vercel`, but list all — a second context can be red while the first is green).
-  2. **List check-runs** (GitHub Actions, if any):
-     `gh api repos/krivitsky/agentic-shift/commits/<sha>/check-runs --jq '.check_runs[] | "  \(.name): \(.status)/\(.conclusion)"'`
-     Empty output = no Actions configured (currently the case) — say so rather than silently skipping.
-  3. **Verify live, don't trust green.** Vercel `success` means the build finished, not that the CDN serves it. `curl` the affected public URL(s) and confirm a `200` **and** an expected content marker (e.g. the new string/CSS value). Only after that is the deploy "done".
-- Report the final combined state, each status/check line, the Vercel `target_url`, and the live-verify result.
-- **Ship with `bin/ship.sh`** (AK 2026-12-04): it pushes (pre-push gate), waits for Vercel, prints every status/check line and the push→success seconds, curls each changed page, then adds the changed sitemap pages to the central Google indexing queue (`~/src/aidy/cron/bin/gsc-queue.py`, `--first` for `/` and `/munich`). Never request indexing yourself. Missed a queue step: `bin/ship.sh --queue-only <from-sha> <to-sha>`.
+- **Production deploys only when Alexey says "deploy"** (AK 2026-12-12/13). Commit + push when asked; a push to `main` no longer deploys: Git-triggered Vercel deploys are disabled on the project (`gitProviderOptions.createDeployments = disabled`, 2026-12-13).
+- **Prebuilt:** the site is built on the Mac mini and uploaded. **`bin/ship.sh`** is the one deploy path: re-translates stale keys → `git push` (the `.githooks/pre-push` gate runs; never bypass) → `vercel pull` → `vercel build --prod` → `vercel deploy --prebuilt --prod` → waits until `https://agenticshift.org/` serves the built `index.html` byte for byte → browser smoke (`~/src/aidy/cron/bin/site-smoke.mjs`: home, `/munich`, `/community`, the first nav link; HTTP 200, title, no console errors, images load) → adds the sitemap pages changed since the last production deploy to the central Google indexing queue (`--first` for `/` and `/munich`). It prints push → live seconds; report them. Never request indexing yourself. Missed a queue step: `bin/ship.sh --queue-only <from-sha> <to-sha>`.
+- **Never create a Vercel preview deploy** (AK 2026-12-13). Reviews run locally: `npx serve public -l tcp://0.0.0.0:3000`, link `http://192.168.178.56:3000/...`.
+- A red smoke after a deploy = production is broken: fix or roll back (`vercel rollback`) right away, then tell Alexey.
 
 ## Routes
 - `/` → the homepage: whichever version page `manifesto/live.json` names (now **v4**: one-line "Agentic Shift" title under a two-line kicker, Why shift? · Own your shift (six shift sliders in three groups) · How far to shift? · Events), served with the homepage head. See §Versions. Light theme by default with a remembered sun/moon toggle.
@@ -45,7 +38,7 @@ agentic shift on their own terms, plus the Agentic Shift Munich meetups. Run by 
 
 ## Versions: which page is the homepage
 - **One setting: `manifesto/live.json` → `"live": "v3"`.** `node manifesto/build.js` takes `public/<live>/index.html` and writes it to `public/index.html`, swapping only the head: robots → `index, follow`; canonical, `og:url` and the JSON-LD `url` `https://agenticshift.org/vN` → `https://agenticshift.org/`; the `<!-- LIVE:HREFLANG -->` and `<!-- LIVE:ANALYTICS -->` lines → the hreflang alternates and the Google tag. Body, styles, scripts and asset paths stay the version's own. The build stops with an error if the page lacks any of those hooks.
-- **To change the live version** ("make v4 live"): set `"live": "v4"` in `manifesto/live.json` → `node manifesto/build.js` → commit → push → verify (§Deploy). `/v4` itself stays noindex.
+- **To change the live version** ("make v4 live"): set `"live": "v4"` in `manifesto/live.json` → `node manifesto/build.js` → commit → push; it goes live with `bin/ship.sh` when Alexey says "deploy" (§Deploy). `/v4` itself stays noindex.
 - **To edit a version:** edit `public/vN/index.html` by hand; it is the source. **If that version is live, re-run the build before committing.** There is no deploy-time build, so `/` stays stale until you do. That is the one way this setup breaks.
 - **Why not a Vercel rewrite:** it would serve the version's noindex head at `/`, and `npx serve public` would have no homepage locally.
 - **A new version page needs:** exactly one `<meta name="robots" content="noindex, nofollow">`; canonical, `og:url` and JSON-LD `url` absolute on `https://agenticshift.org/vN`; the two `LIVE:` lines in its head; absolute `/vN/…` asset paths with the files copied into its folder; its own language switcher. Keep it out of `sitemap()`.
